@@ -1,6 +1,6 @@
 # Index by Type
 
-**Generated:** 2026-11-21 13:20 UTC
+**Generated:** 2026-11-22 13:10 UTC
 **Total repos:** 5345
 
 ## Cli

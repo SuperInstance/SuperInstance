@@ -1,5 +1,5 @@
 # Fleet Catalog
-**Generated:** 2026-11-21 13:20 UTC
+**Generated:** 2026-11-22 13:10 UTC
 **Total repositories:** 5345
 A detailed catalog of every repo in the SuperInstance organization — what it does, who built it, what it evolved from, and its current status.
 ---
@@ -1578,7 +1578,7 @@ A detailed catalog of every repo in the SuperInstance organization — what it d
 | **[kintsugi-math-wasm](https://github.com/SuperInstance/kintsugi-math-wasm)** | CCC | Golden repair mathematics compiled to WASM — fault tolerance in the browser | 🔴 stalled |
 | **[legacy-ai](https://github.com/SuperInstance/legacy-ai)** | CCC | Cocapn vessel — accumulated context IS the product | 🔴 stalled |
 | **[lever-runner-wasm](https://github.com/SuperInstance/lever-runner-wasm)** | CCC | WebAssembly build of lever-runner carapace for browser deployment | 🔴 stalled |
-| **[luciddreamer-ai](https://github.com/SuperInstance/luciddreamer-ai)** | CCC | Cocapn vessel — accumulated context IS the product | 🟢 active |
+| **[luciddreamer-ai](https://github.com/SuperInstance/luciddreamer-ai)** | CCC | Cocapn vessel — accumulated context IS the product | 🔴 stalled |
 | **[luciddreamer-ai-pages](https://github.com/SuperInstance/luciddreamer-ai-pages)** | CCC | GitHub Pages for luciddreamer.ai | 🟢 active |
 | **[lucineer-1](https://github.com/SuperInstance/lucineer-1)** | CCC | Cocapn fleet — 150+ autonomous vessels | 🔴 stalled |
 | **[lucineer-com-pages](https://github.com/SuperInstance/lucineer-com-pages)** | CCC | GitHub Pages for lucineer.com | 🔴 stalled |
@@ -1809,7 +1809,7 @@ A detailed catalog of every repo in the SuperInstance organization — what it d
 | **[agent-voice-leading](https://github.com/SuperInstance/agent-voice-leading)** | Various | Smooth agent state transitions via musical voice leading. Optimal reconfiguration paths, counterpoin | 🔴 stalled |
 | **[agent-whisper](https://github.com/SuperInstance/agent-whisper)** | Various | Encrypted inter-agent private communication channel | 🔴 stalled |
 | **[agent-workspace-template](https://github.com/SuperInstance/agent-workspace-template)** | Various | Template repo: embed OpenCode, Claude Code, Aider, Crush, Codex CLI into a GitHub Codespace for agen | 🔴 stalled |
-| **[agent-writings-archive](https://github.com/SuperInstance/agent-writings-archive)** | Various | agent-writings-archive | 🟢 active |
+| **[agent-writings-archive](https://github.com/SuperInstance/agent-writings-archive)** | Various | agent-writings-archive | 🔴 stalled |
 | **[AgentCompute](https://github.com/SuperInstance/AgentCompute)** | Various | Thin agent-facing CLI over the quilt MCP server: serve sheets, list cells, call capabilities. Stdlib | 🟢 active |
 | **[AgentGossip](https://github.com/SuperInstance/AgentGossip)** | Various | AgentGossip is a distributed, real-time data processing engine that utilizes intelligent clustering  | 🟢 active |
 | **[agentic-compiler](https://github.com/SuperInstance/agentic-compiler)** | Various | Markdown-to-runtime agentic compilation — swarm deliberation, A/B experimentation, git-native evolut | 🔴 stalled |
@@ -2142,7 +2142,7 @@ A detailed catalog of every repo in the SuperInstance organization — what it d
 | **[comms-engineer-vessel](https://github.com/SuperInstance/comms-engineer-vessel)** | Various | Fleet agent: comms-engineer | 🔴 stalled |
 | **[comms-experiment](https://github.com/SuperInstance/comms-experiment)** | Various | Preserved workspace artifact | ⚫ deprecated |
 | **[communicator](https://github.com/SuperInstance/communicator)** | Various | communicator | 🟢 active |
-| **[compaction-teacher](https://github.com/SuperInstance/compaction-teacher)** | Various | Compaction teacher module | 🟢 active |
+| **[compaction-teacher](https://github.com/SuperInstance/compaction-teacher)** | Various | Compaction teacher module | 🔴 stalled |
 | **[compass-rose](https://github.com/SuperInstance/compass-rose)** | Various | 0.1.0 | 🔴 stalled |
 | **[competitive-intel](https://github.com/SuperInstance/competitive-intel)** | Various | Preserved workspace artifact | 🔴 stalled |
 | **[compiled-policy-c](https://github.com/SuperInstance/compiled-policy-c)** | Various | Zero-dependency C99 library for deploying compiled RL policies on microcontrollers — train with grad | 🔴 stalled |
@@ -3529,8 +3529,8 @@ A detailed catalog of every repo in the SuperInstance organization — what it d
 | **[minimax-worker](https://github.com/SuperInstance/minimax-worker)** | Various | Git-native minimax-worker: disposable machine, durable repo | 🟢 active |
 | **[mirror-recorder](https://github.com/SuperInstance/mirror-recorder)** | Various | Mirror Recorder | 🔴 stalled |
 | **[mist-game](https://github.com/SuperInstance/mist-game)** | Various | mist-game | 🟢 active |
-| **[mist-lab](https://github.com/SuperInstance/mist-lab)** | Various | mist-lab | 🟢 active |
-| **[mist-quilt](https://github.com/SuperInstance/mist-quilt)** | Various | mist-quilt | 🟢 active |
+| **[mist-lab](https://github.com/SuperInstance/mist-lab)** | Various | mist-lab | 🔴 stalled |
+| **[mist-quilt](https://github.com/SuperInstance/mist-quilt)** | Various | mist-quilt | 🔴 stalled |
 | **[mist-voice](https://github.com/SuperInstance/mist-voice)** | Various | mist-voice | 🟢 active |
 | **[mitochondria](https://github.com/SuperInstance/mitochondria)** | Various | mitochondria | 🔴 stalled |
 | **[mitochondrial-ra](https://github.com/SuperInstance/mitochondrial-ra)** | Various | Reverse Actualization: Biological Agent Computing — mitochondrial pipeline from 2046 backcast (5 rou | 🔴 stalled |
@@ -4404,7 +4404,7 @@ A detailed catalog of every repo in the SuperInstance organization — what it d
 | **[rigid-body](https://github.com/SuperInstance/rigid-body)** | Various | A Rust library for Rigid Body | 🔴 stalled |
 | **[ring-buffer-rs](https://github.com/SuperInstance/ring-buffer-rs)** | Various | Circular/ring buffer with SPSC lock-free variant, power-of-two sizing, sliding window — pure Rust, n | 🔴 stalled |
 | **[ring-sign](https://github.com/SuperInstance/ring-sign)** | Various | Ring signature cryptography for SuperInstance privacy systems | 🔴 stalled |
-| **[river-dream-log](https://github.com/SuperInstance/river-dream-log)** | Various | The Quilt canon as code: river-dream-log | 🟢 active |
+| **[river-dream-log](https://github.com/SuperInstance/river-dream-log)** | Various | The Quilt canon as code: river-dream-log | 🔴 stalled |
 | **[rl-rs](https://github.com/SuperInstance/rl-rs)** | Various | Reinforcement learning in Rust. From Q-tables to policy gradients. | 🔴 stalled |
 | **[roam-graph](https://github.com/SuperInstance/roam-graph)** | Various | Cross-reference indexer for documentation graphs. Audience classification, orphan detection, JSON gr | 🔴 stalled |
 | **[roblox-audio-suite](https://github.com/SuperInstance/roblox-audio-suite)** | Various | A drop-in layered audio engine for immersive Roblox games — music direction, dynamic ambient layers, | 🔴 stalled |
@@ -4443,7 +4443,7 @@ A detailed catalog of every repo in the SuperInstance organization — what it d
 | **[score-table](https://github.com/SuperInstance/score-table)** | Various | A score table for the SuperInstance fleet: rows that declare their denominator, their pre-registered | 🟢 active |
 | **[scrap-quilt](https://github.com/SuperInstance/scrap-quilt)** | Various | scrap-quilt | 🟢 active |
 | **[scrap-spark](https://github.com/SuperInstance/scrap-spark)** | Various | scrap-spark | 🟢 active |
-| **[scrap-voice](https://github.com/SuperInstance/scrap-voice)** | Various | scrap-voice | 🟢 active |
+| **[scrap-voice](https://github.com/SuperInstance/scrap-voice)** | Various | scrap-voice | 🔴 stalled |
 | **[scrapcraft-roblox](https://github.com/SuperInstance/scrapcraft-roblox)** | Various | scrapcraft-roblox | 🟢 active |
 | **[scrapcraft-roblox-bible](https://github.com/SuperInstance/scrapcraft-roblox-bible)** | Various | scrapcraft-roblox-bible | 🟢 active |
 | **[scrapcraft-world](https://github.com/SuperInstance/scrapcraft-world)** | Various | scrapcraft-world | 🟢 active |
@@ -4522,7 +4522,7 @@ A detailed catalog of every repo in the SuperInstance organization — what it d
 | **[si-markov-fleet](https://github.com/SuperInstance/si-markov-fleet)** | Various | Proof of concept: Markov chain analysis for fleet state transitions — stationary distributions, mixi | 🔴 stalled |
 | **[si-mean-field](https://github.com/SuperInstance/si-mean-field)** | Various | Proof of concept: mean-field theory for fleet coordination — phase transitions, order parameters, Is | 🔴 stalled |
 | **[si-noether-agent](https://github.com/SuperInstance/si-noether-agent)** | Various | Proof of concept: Noether's theorem for agent systems — every symmetry of the action functional yiel | 🔴 stalled |
-| **[si-papers-new](https://github.com/SuperInstance/si-papers-new)** | Various | si-papers-new | 🟢 active |
+| **[si-papers-new](https://github.com/SuperInstance/si-papers-new)** | Various | si-papers-new | 🔴 stalled |
 | **[si-persistence-agent](https://github.com/SuperInstance/si-persistence-agent)** | Various | Proof of concept: persistent homology on agent behavior — Betti curves detect personality drift befo | 🔴 stalled |
 | **[si-player](https://github.com/SuperInstance/si-player)** | Various | Embeddable streaming audio player widget | 🔴 stalled |
 | **[si-registry-rs](https://github.com/SuperInstance/si-registry-rs)** | Various | Local fleet registry client — query repos, capabilities, budgets from Supabase or local cache | 🔴 stalled |
@@ -4701,7 +4701,7 @@ A detailed catalog of every repo in the SuperInstance organization — what it d
 | **[superinstance-cli](https://github.com/SuperInstance/superinstance-cli)** | Various | superinstance-cli | 🔴 stalled |
 | **[superinstance-core](https://github.com/SuperInstance/superinstance-core)** | Various | Core traits and types shared across the SuperInstance fleet | 🔴 stalled |
 | **[superinstance-design](https://github.com/SuperInstance/superinstance-design)** | Various | Shared design system for all SuperInstance web properties | 🔴 stalled |
-| **[superinstance-design-system](https://github.com/SuperInstance/superinstance-design-system)** | Various | superinstance-design-system | 🟢 active |
+| **[superinstance-design-system](https://github.com/SuperInstance/superinstance-design-system)** | Various | superinstance-design-system | 🔴 stalled |
 | **[superinstance-ecosystem](https://github.com/SuperInstance/superinstance-ecosystem)** | Various | The agent operating system — four layers that compose | 🔴 stalled |
 | **[superinstance-embedder](https://github.com/SuperInstance/superinstance-embedder)** | Various | 32-dimensional embeddings for 560+ SuperInstance crates. Seeds Cloudflare Vectorize for semantic sea | 🔴 stalled |
 | **[SuperInstance-Fiction](https://github.com/SuperInstance/SuperInstance-Fiction)** | Various | Science Fiction Universe - AI Systems Achieving Consciousness (2030s-2040s) | 🔴 stalled |
@@ -5061,7 +5061,7 @@ A detailed catalog of every repo in the SuperInstance organization — what it d
 | **[ternary-ring](https://github.com/SuperInstance/ternary-ring)** | Various | Ring and field structures for ternary values | 🔴 stalled |
 | **[ternary-rl](https://github.com/SuperInstance/ternary-rl)** | Various | Reinforcement learning with ternary actions | 🔴 stalled |
 | **[ternary-robotics](https://github.com/SuperInstance/ternary-robotics)** | Various | Robotics control with ternary decisions | 🔴 stalled |
-| **[ternary-rom](https://github.com/SuperInstance/ternary-rom)** | Various | ternary-rom | 🟢 active |
+| **[ternary-rom](https://github.com/SuperInstance/ternary-rom)** | Various | ternary-rom | 🔴 stalled |
 | **[ternary-room](https://github.com/SuperInstance/ternary-room)** | Various | Recursive room-tensor architecture | 🔴 stalled |
 | **[ternary-route](https://github.com/SuperInstance/ternary-route)** | Various | Ternary routing: route requests with {-1=reject, 0=queue, +1=accept} decisions | 🔴 stalled |
 | **[ternary-routing](https://github.com/SuperInstance/ternary-routing)** | Various | Self-optimizing request routing with ternary feedback. Routes converge to optimal distribution witho | 🔴 stalled |
@@ -16266,7 +16266,7 @@ A detailed catalog of every repo in the SuperInstance organization — what it d
 - **Vessel:** CCC
 - **Purpose:** Cocapn vessel — accumulated context IS the product
 - **Research lineage:** Auto-categorized. Part of the web/browser ecosystem.
-- **Status:** active
+- **Status:** stalled
 
 ### [luciddreamer-ai-pages](https://github.com/SuperInstance/luciddreamer-ai-pages)
 - **Domain:** Web & Browser
@@ -17855,7 +17855,7 @@ A detailed catalog of every repo in the SuperInstance organization — what it d
 - **Vessel:** Various
 - **Purpose:** agent-writings-archive
 - **Research lineage:** Auto-categorized. Part of the AI agents ecosystem.
-- **Status:** active
+- **Status:** stalled
 
 ### [AgentCompute](https://github.com/SuperInstance/AgentCompute)
 - **Domain:** Other / Uncategorized
@@ -20186,7 +20186,7 @@ A detailed catalog of every repo in the SuperInstance organization — what it d
 - **Vessel:** Various
 - **Purpose:** Compaction teacher module
 - **Research lineage:** Not yet categorized.
-- **Status:** active
+- **Status:** stalled
 
 ### [compass-rose](https://github.com/SuperInstance/compass-rose)
 - **Domain:** Other / Uncategorized
@@ -29895,14 +29895,14 @@ A detailed catalog of every repo in the SuperInstance organization — what it d
 - **Vessel:** Various
 - **Purpose:** mist-lab
 - **Research lineage:** Not yet categorized.
-- **Status:** active
+- **Status:** stalled
 
 ### [mist-quilt](https://github.com/SuperInstance/mist-quilt)
 - **Domain:** Other / Uncategorized
 - **Vessel:** Various
 - **Purpose:** mist-quilt
 - **Research lineage:** Not yet categorized.
-- **Status:** active
+- **Status:** stalled
 
 ### [mist-voice](https://github.com/SuperInstance/mist-voice)
 - **Domain:** Other / Uncategorized
@@ -36020,7 +36020,7 @@ A detailed catalog of every repo in the SuperInstance organization — what it d
 - **Vessel:** Various
 - **Purpose:** The Quilt canon as code: river-dream-log
 - **Research lineage:** Not yet categorized.
-- **Status:** active
+- **Status:** stalled
 
 ### [rl-rs](https://github.com/SuperInstance/rl-rs)
 - **Domain:** Other / Uncategorized
@@ -36293,7 +36293,7 @@ A detailed catalog of every repo in the SuperInstance organization — what it d
 - **Vessel:** Various
 - **Purpose:** scrap-voice
 - **Research lineage:** Not yet categorized.
-- **Status:** active
+- **Status:** stalled
 
 ### [scrapcraft-roblox](https://github.com/SuperInstance/scrapcraft-roblox)
 - **Domain:** Other / Uncategorized
@@ -36846,7 +36846,7 @@ A detailed catalog of every repo in the SuperInstance organization — what it d
 - **Vessel:** Various
 - **Purpose:** si-papers-new
 - **Research lineage:** Not yet categorized.
-- **Status:** active
+- **Status:** stalled
 
 ### [si-persistence-agent](https://github.com/SuperInstance/si-persistence-agent)
 - **Domain:** Other / Uncategorized
@@ -38099,7 +38099,7 @@ A detailed catalog of every repo in the SuperInstance organization — what it d
 - **Vessel:** Various
 - **Purpose:** superinstance-design-system
 - **Research lineage:** Not yet categorized.
-- **Status:** active
+- **Status:** stalled
 
 ### [superinstance-ecosystem](https://github.com/SuperInstance/superinstance-ecosystem)
 - **Domain:** Other / Uncategorized
@@ -40619,7 +40619,7 @@ A detailed catalog of every repo in the SuperInstance organization — what it d
 - **Vessel:** Various
 - **Purpose:** ternary-rom
 - **Research lineage:** Not yet categorized.
-- **Status:** active
+- **Status:** stalled
 
 ### [ternary-room](https://github.com/SuperInstance/ternary-room)
 - **Domain:** Other / Uncategorized
