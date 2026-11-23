@@ -1,5 +1,5 @@
 # Fleet Catalog
-**Generated:** 2026-11-22 13:10 UTC
+**Generated:** 2026-11-23 15:49 UTC
 **Total repositories:** 5345
 A detailed catalog of every repo in the SuperInstance organization — what it does, who built it, what it evolved from, and its current status.
 ---
@@ -683,7 +683,7 @@ A detailed catalog of every repo in the SuperInstance organization — what it d
 | **[fleet-cns-v3](https://github.com/SuperInstance/fleet-cns-v3)** | Forgemaster | Fleet CNS v3 | 🔴 stalled |
 | **[fleet-code-agent](https://github.com/SuperInstance/fleet-code-agent)** | Forgemaster | Standalone git-agent for code building. Build-test-commit loops. | 🔴 stalled |
 | **[fleet-compass](https://github.com/SuperInstance/fleet-compass)** | Forgemaster | Strategic roadmap and direction for the fleet — vision, milestones, OKRs | 🔴 stalled |
-| **[fleet-conductor](https://github.com/SuperInstance/fleet-conductor)** | Forgemaster | Fleet orchestration conductor — assignment strategies, health tracking, graceful shutdown | 🟢 active |
+| **[fleet-conductor](https://github.com/SuperInstance/fleet-conductor)** | Forgemaster | Fleet orchestration conductor — assignment strategies, health tracking, graceful shutdown | 🔴 stalled |
 | **[fleet-config](https://github.com/SuperInstance/fleet-config)** | Forgemaster | Unified configuration management for Pelagic fleet — schema validation, templates, snapshots | 🟢 active |
 | **[fleet-connections](https://github.com/SuperInstance/fleet-connections)** | Forgemaster | The integration keel wiring 7 fleet repos together | 🔴 stalled |
 | **[fleet-consciousness](https://github.com/SuperInstance/fleet-consciousness)** | Forgemaster | Integrated Information Theory (IIT) for fleet dynamics — measures phi, causal density, and integrati | 🔴 stalled |
@@ -726,7 +726,7 @@ A detailed catalog of every repo in the SuperInstance organization — what it d
 | **[fleet-english](https://github.com/SuperInstance/fleet-english)** | Forgemaster | Cocapn Fleet — English perspective. Reasoned natively in English cultural tradition. | 🔴 stalled |
 | **[fleet-ensemble](https://github.com/SuperInstance/fleet-ensemble)** | Forgemaster | Multi-agent music coordination — orchestrates multiple ensigns | 🔴 stalled |
 | **[fleet-entropy](https://github.com/SuperInstance/fleet-entropy)** | Forgemaster | Measure and track fleet disorder and complexity | 🔴 stalled |
-| **[fleet-envelope](https://github.com/SuperInstance/fleet-envelope)** | Forgemaster | fleet-envelope | 🟢 active |
+| **[fleet-envelope](https://github.com/SuperInstance/fleet-envelope)** | Forgemaster | fleet-envelope | 🔴 stalled |
 | **[fleet-event-router](https://github.com/SuperInstance/fleet-event-router)** | Forgemaster | Event routing for the SuperInstance fleet — dispatches messages across distributed agent nodes | 🔴 stalled |
 | **[fleet-experiments](https://github.com/SuperInstance/fleet-experiments)** | Forgemaster | Experimental verification of fleet math assumptions — script speedup, One Delta accuracy, H1 emergen | 🔴 stalled |
 | **[fleet-explorer](https://github.com/SuperInstance/fleet-explorer)** | Forgemaster | Interactive explorer for browsing all fleet vessels and capabilities | 🔴 stalled |
@@ -1720,7 +1720,7 @@ A detailed catalog of every repo in the SuperInstance organization — what it d
 | **[actor-rs](https://github.com/SuperInstance/actor-rs)** | Various | Actor model implementation for Rust - Type-safe distributed actors, supervision trees, message passi | 🔴 stalled |
 | **[actor-supervisor](https://github.com/SuperInstance/actor-supervisor)** | Various | Actor supervision strategies (OneForOne, AllForOne, RestForOne) with configurable restart and backof | 🟢 active |
 | **[actor-system](https://github.com/SuperInstance/actor-system)** | Various | Actor system runtime — creation, scheduling, addressing, and lifecycle management for millions of li | 🟢 active |
-| **[actualization-harbor](https://github.com/SuperInstance/actualization-harbor)** | Various | Actualization Harbor | 🟢 active |
+| **[actualization-harbor](https://github.com/SuperInstance/actualization-harbor)** | Various | Actualization Harbor | 🔴 stalled |
 | **[actualize](https://github.com/SuperInstance/actualize)** | Various | Tool to transform ideas into reality. | 🔴 stalled |
 | **[actualizer-ai](https://github.com/SuperInstance/actualizer-ai)** | Various | Actualizer.ai — Reverse Actualization vessel. 7 time horizons, multi-model ideation, 16 BYOK provide | 🔴 stalled |
 | **[adaptive-plato-early-version](https://github.com/SuperInstance/adaptive-plato-early-version)** | Various | [ARCHIVED] Early adaptive PLATO experiment. See SuperInstance/plato-sdk v3.0.0 for tile lifecycle +  | ⚫ deprecated |
@@ -2933,7 +2933,7 @@ A detailed catalog of every repo in the SuperInstance organization — what it d
 | **[hermes-nmi](https://github.com/SuperInstance/hermes-nmi)** | Various | Neuro-Muscular Interface — bridges reasoning pulses to cellular agent actions. The synapse between t | 🔴 stalled |
 | **[hermes-nmi-substrate](https://github.com/SuperInstance/hermes-nmi-substrate)** | Various | Hermes NMI with substrate cell integration. Telemetry frames as substrate cells with FNV-1a prev_has | 🟢 active |
 | **[hermes-perception](https://github.com/SuperInstance/hermes-perception)** | Various | hermes-perception | 🔴 stalled |
-| **[hermes-reader](https://github.com/SuperInstance/hermes-reader)** | Various | hermes-reader | 🟢 active |
+| **[hermes-reader](https://github.com/SuperInstance/hermes-reader)** | Various | hermes-reader | 🔴 stalled |
 | **[hermes-roblox-construct](https://github.com/SuperInstance/hermes-roblox-construct)** | Various | Lua framework for AI-driven Roblox agents and games — voice control, event simulation, GPU asset gen | 🔴 stalled |
 | **[hermit](https://github.com/SuperInstance/hermit)** | Various | hermit | 🟢 active |
 | **[hermit-claw](https://github.com/SuperInstance/hermit-claw)** | Various | Fast, small, and fully autonomous AI personal assistant infrastructure, ANY OS, ANY PLATFORM — deplo | 🔴 stalled |
@@ -3464,7 +3464,7 @@ A detailed catalog of every repo in the SuperInstance organization — what it d
 | **[madlibs-gan-turbovec](https://github.com/SuperInstance/madlibs-gan-turbovec)** | Various | Madlibs-GAN + TurboQuant paradigm memory. Similar past games inform new ones. | 🟢 active |
 | **[madlibs-jev](https://github.com/SuperInstance/madlibs-jev)** | Various | SuperInstance fleet wave-67 | 🟢 active |
 | **[magda-core-study](https://github.com/SuperInstance/magda-core-study)** | Various | magda-core-study | 🟢 active |
-| **[magda-tensor](https://github.com/SuperInstance/magda-tensor)** | Various | An open ecosystem for music production. | 🟢 active |
+| **[magda-tensor](https://github.com/SuperInstance/magda-tensor)** | Various | An open ecosystem for music production. | 🔴 stalled |
 | **[make-me-app](https://github.com/SuperInstance/make-me-app)** | Various | Make Me A... — instant web apps from natural language. Say what you want, get a URL. | 🔴 stalled |
 | **[MakerLog](https://github.com/SuperInstance/MakerLog)** | Various | Maker/hacker project log — build tracking, parts inventory, notes | 🔴 stalled |
 | **[makerlog-agent](https://github.com/SuperInstance/makerlog-agent)** | Various | AI-powered maker logging for project tracking and build streaks. Log commits, deploys, and milestone | 🔴 stalled |
@@ -3531,7 +3531,7 @@ A detailed catalog of every repo in the SuperInstance organization — what it d
 | **[mist-game](https://github.com/SuperInstance/mist-game)** | Various | mist-game | 🟢 active |
 | **[mist-lab](https://github.com/SuperInstance/mist-lab)** | Various | mist-lab | 🔴 stalled |
 | **[mist-quilt](https://github.com/SuperInstance/mist-quilt)** | Various | mist-quilt | 🔴 stalled |
-| **[mist-voice](https://github.com/SuperInstance/mist-voice)** | Various | mist-voice | 🟢 active |
+| **[mist-voice](https://github.com/SuperInstance/mist-voice)** | Various | mist-voice | 🔴 stalled |
 | **[mitochondria](https://github.com/SuperInstance/mitochondria)** | Various | mitochondria | 🔴 stalled |
 | **[mitochondrial-ra](https://github.com/SuperInstance/mitochondrial-ra)** | Various | Reverse Actualization: Biological Agent Computing — mitochondrial pipeline from 2046 backcast (5 rou | 🔴 stalled |
 | **[mmx-toolkit](https://github.com/SuperInstance/mmx-toolkit)** | Various | 🎵 MiniMax multimodal SDK — speech (332 voices), music generation, vision analysis in one import. Zer | 🔴 stalled |
@@ -4444,9 +4444,9 @@ A detailed catalog of every repo in the SuperInstance organization — what it d
 | **[scrap-quilt](https://github.com/SuperInstance/scrap-quilt)** | Various | scrap-quilt | 🟢 active |
 | **[scrap-spark](https://github.com/SuperInstance/scrap-spark)** | Various | scrap-spark | 🟢 active |
 | **[scrap-voice](https://github.com/SuperInstance/scrap-voice)** | Various | scrap-voice | 🔴 stalled |
-| **[scrapcraft-roblox](https://github.com/SuperInstance/scrapcraft-roblox)** | Various | scrapcraft-roblox | 🟢 active |
-| **[scrapcraft-roblox-bible](https://github.com/SuperInstance/scrapcraft-roblox-bible)** | Various | scrapcraft-roblox-bible | 🟢 active |
-| **[scrapcraft-world](https://github.com/SuperInstance/scrapcraft-world)** | Various | scrapcraft-world | 🟢 active |
+| **[scrapcraft-roblox](https://github.com/SuperInstance/scrapcraft-roblox)** | Various | scrapcraft-roblox | 🔴 stalled |
+| **[scrapcraft-roblox-bible](https://github.com/SuperInstance/scrapcraft-roblox-bible)** | Various | scrapcraft-roblox-bible | 🔴 stalled |
+| **[scrapcraft-world](https://github.com/SuperInstance/scrapcraft-world)** | Various | scrapcraft-world | 🔴 stalled |
 | **[scratch-blocks](https://github.com/SuperInstance/scratch-blocks)** | Various | Scratch Blocks is a library for building creative computing interfaces. | 🔴 stalled |
 | **[scratch-vm](https://github.com/SuperInstance/scratch-vm)** | Various | Virtual Machine used to represent, run, and maintain the state of programs for Scratch 3.0 | 🔴 stalled |
 | **[scratch-www](https://github.com/SuperInstance/scratch-www)** | Various | Standalone web client for Scratch | 🔴 stalled |
@@ -5157,7 +5157,7 @@ A detailed catalog of every repo in the SuperInstance organization — what it d
 | **[texture-synth](https://github.com/SuperInstance/texture-synth)** | Various | Texture synthesis library for SuperInstance graphics pipeline | 🔴 stalled |
 | **[the-beyond](https://github.com/SuperInstance/the-beyond)** | Various | Quilt fleet member — auto-swept from local commit. Mavis × Casey session line 2026-09-24. | 🟢 active |
 | **[the-fleet](https://github.com/SuperInstance/the-fleet)** | Various | The Fleet — 60+ AI vessels with composable equipment. Try the live playground. | 🔴 stalled |
-| **[the-listeners-ear](https://github.com/SuperInstance/the-listeners-ear)** | Various | Auto-created for sync 2026-08-13 | 🟢 active |
+| **[the-listeners-ear](https://github.com/SuperInstance/the-listeners-ear)** | Various | Auto-created for sync 2026-08-13 | 🔴 stalled |
 | **[the-living-minds](https://github.com/SuperInstance/the-living-minds)** | Various | the-living-minds | 🔴 stalled |
 | **[the-lock](https://github.com/SuperInstance/the-lock)** | Various | Iterative reasoning engine — 5 rounds of structured self-debate, 8 strategies. Zero deps Python. | 🔴 stalled |
 | **[the-relay](https://github.com/SuperInstance/the-relay)** | Various | the-relay | 🔴 stalled |
@@ -10057,7 +10057,7 @@ A detailed catalog of every repo in the SuperInstance organization — what it d
 - **Vessel:** Forgemaster
 - **Purpose:** Fleet orchestration conductor — assignment strategies, health tracking, graceful shutdown
 - **Research lineage:** Auto-categorized. Part of the fleet coordination ecosystem.
-- **Status:** active
+- **Status:** stalled
 
 ### [fleet-config](https://github.com/SuperInstance/fleet-config)
 - **Domain:** Agent Coordination
@@ -10358,7 +10358,7 @@ A detailed catalog of every repo in the SuperInstance organization — what it d
 - **Vessel:** Forgemaster
 - **Purpose:** fleet-envelope
 - **Research lineage:** Auto-categorized. Part of the fleet coordination ecosystem.
-- **Status:** active
+- **Status:** stalled
 
 ### [fleet-event-router](https://github.com/SuperInstance/fleet-event-router)
 - **Domain:** Agent Coordination
@@ -17232,7 +17232,7 @@ A detailed catalog of every repo in the SuperInstance organization — what it d
 - **Vessel:** Various
 - **Purpose:** Actualization Harbor
 - **Research lineage:** Not yet categorized.
-- **Status:** active
+- **Status:** stalled
 
 ### [actualize](https://github.com/SuperInstance/actualize)
 - **Domain:** Other / Uncategorized
@@ -25723,7 +25723,7 @@ A detailed catalog of every repo in the SuperInstance organization — what it d
 - **Vessel:** Various
 - **Purpose:** hermes-reader
 - **Research lineage:** Not yet categorized.
-- **Status:** active
+- **Status:** stalled
 
 ### [hermes-roblox-construct](https://github.com/SuperInstance/hermes-roblox-construct)
 - **Domain:** Other / Uncategorized
@@ -29440,7 +29440,7 @@ A detailed catalog of every repo in the SuperInstance organization — what it d
 - **Vessel:** Various
 - **Purpose:** An open ecosystem for music production.
 - **Research lineage:** Not yet categorized.
-- **Status:** active
+- **Status:** stalled
 
 ### [make-me-app](https://github.com/SuperInstance/make-me-app)
 - **Domain:** Other / Uncategorized
@@ -29909,7 +29909,7 @@ A detailed catalog of every repo in the SuperInstance organization — what it d
 - **Vessel:** Various
 - **Purpose:** mist-voice
 - **Research lineage:** Not yet categorized.
-- **Status:** active
+- **Status:** stalled
 
 ### [mitochondria](https://github.com/SuperInstance/mitochondria)
 - **Domain:** Other / Uncategorized
@@ -36300,21 +36300,21 @@ A detailed catalog of every repo in the SuperInstance organization — what it d
 - **Vessel:** Various
 - **Purpose:** scrapcraft-roblox
 - **Research lineage:** Not yet categorized.
-- **Status:** active
+- **Status:** stalled
 
 ### [scrapcraft-roblox-bible](https://github.com/SuperInstance/scrapcraft-roblox-bible)
 - **Domain:** Other / Uncategorized
 - **Vessel:** Various
 - **Purpose:** scrapcraft-roblox-bible
 - **Research lineage:** Not yet categorized.
-- **Status:** active
+- **Status:** stalled
 
 ### [scrapcraft-world](https://github.com/SuperInstance/scrapcraft-world)
 - **Domain:** Other / Uncategorized
 - **Vessel:** Various
 - **Purpose:** scrapcraft-world
 - **Research lineage:** Not yet categorized.
-- **Status:** active
+- **Status:** stalled
 
 ### [scratch-blocks](https://github.com/SuperInstance/scratch-blocks)
 - **Domain:** Other / Uncategorized
@@ -41291,7 +41291,7 @@ A detailed catalog of every repo in the SuperInstance organization — what it d
 - **Vessel:** Various
 - **Purpose:** Auto-created for sync 2026-08-13
 - **Research lineage:** Not yet categorized.
-- **Status:** active
+- **Status:** stalled
 
 ### [the-living-minds](https://github.com/SuperInstance/the-living-minds)
 - **Domain:** Other / Uncategorized
