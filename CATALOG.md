@@ -1,5 +1,5 @@
 # Fleet Catalog
-**Generated:** 2026-11-23 15:49 UTC
+**Generated:** 2026-11-25 15:26 UTC
 **Total repositories:** 5345
 A detailed catalog of every repo in the SuperInstance organization — what it does, who built it, what it evolved from, and its current status.
 ---
@@ -332,7 +332,7 @@ A detailed catalog of every repo in the SuperInstance organization — what it d
 | **[flux-roundtable](https://github.com/SuperInstance/flux-roundtable)** | Forgemaster | Multi-agent role-play roundtable and reverse-ideation system | 🔴 stalled |
 | **[flux-router](https://github.com/SuperInstance/flux-router)** | Forgemaster | 🧭 Flux message router | 🔴 stalled |
 | **[flux-rpg](https://github.com/SuperInstance/flux-rpg)** | Forgemaster | RPG IV constraint engine — indicator variables as error mask bits. IBM i / AS-400. | 🔴 stalled |
-| **[flux-runtime](https://github.com/SuperInstance/flux-runtime)** | Forgemaster | ⚡ Deterministic bytecode ISA runtime for agentic logic — assembler, compiler, VM. | 🟢 active |
+| **[flux-runtime](https://github.com/SuperInstance/flux-runtime)** | Forgemaster | ⚡ Deterministic bytecode ISA runtime for agentic logic — assembler, compiler, VM. | 🔴 stalled |
 | **[flux-runtime-c](https://github.com/SuperInstance/flux-runtime-c)** | Forgemaster | ⚡ Native C implementation of the flux VM for edge deployment. | 🔴 stalled |
 | **[flux-runtime-deu](https://github.com/SuperInstance/flux-runtime-deu)** | Forgemaster | FLUX bytecode execution runtime with German language processing support | 🔴 stalled |
 | **[flux-runtime-kor](https://github.com/SuperInstance/flux-runtime-kor)** | Forgemaster | FLUX bytecode execution runtime with Korean language processing support | 🔴 stalled |
@@ -520,8 +520,8 @@ A detailed catalog of every repo in the SuperInstance organization — what it d
 | **[quilt-vm-wasm](https://github.com/SuperInstance/quilt-vm-wasm)** | Forgemaster | Layer 1 of the polyformalism — the 5 opcodes (BIND/LINK/EFFECT/VIEW/TICK) as a WASM library with bro | 🟢 active |
 | **[QuiltCanary.jl](https://github.com/SuperInstance/QuiltCanary.jl)** | Forgemaster | Julia port from the SuperInstance fleet — polyformalism canary / the Quilt cell | 🟢 active |
 | **[QuiltEgg.jl](https://github.com/SuperInstance/QuiltEgg.jl)** | Forgemaster | Julia port from the SuperInstance fleet — polyformalism canary / the Quilt cell | 🟢 active |
-| **[recovered-copy-20260824-Constraint-Theory](https://github.com/SuperInstance/recovered-copy-20260824-Constraint-Theory)** | Forgemaster | recovered-copy-20260824-Constraint-Theory | 🟢 active |
-| **[recovered-copy-20260824-dual-band-guard](https://github.com/SuperInstance/recovered-copy-20260824-dual-band-guard)** | Forgemaster | recovered-copy-20260824-dual-band-guard | 🟢 active |
+| **[recovered-copy-20260824-Constraint-Theory](https://github.com/SuperInstance/recovered-copy-20260824-Constraint-Theory)** | Forgemaster | recovered-copy-20260824-Constraint-Theory | 🔴 stalled |
+| **[recovered-copy-20260824-dual-band-guard](https://github.com/SuperInstance/recovered-copy-20260824-dual-band-guard)** | Forgemaster | recovered-copy-20260824-dual-band-guard | 🔴 stalled |
 | **[research-ct-robotics](https://github.com/SuperInstance/research-ct-robotics)** | Forgemaster | ⚒️ Research: Constraint theory as the zero-loss sensor-to-simulation bridge for robotics MUDs | 🔴 stalled |
 | **[rig-budget-guard](https://github.com/SuperInstance/rig-budget-guard)** | Forgemaster | Budget guard for SuperInstance rig infrastructure cost management | 🔴 stalled |
 | **[ring-buffer](https://github.com/SuperInstance/ring-buffer)** | Forgemaster | Audio pipeline NaN guard — fixed-length ring buffer with sanitisation | 🔴 stalled |
@@ -597,7 +597,7 @@ A detailed catalog of every repo in the SuperInstance organization — what it d
 | **[captains-log-academy](https://github.com/SuperInstance/captains-log-academy)** | Forgemaster | The art of narrative captain's logs — fleet-wide standard for agents who write logs humans actually  | 🔴 stalled |
 | **[cathedral-probe](https://github.com/SuperInstance/cathedral-probe)** | Forgemaster | Spectral topology analysis for microservice and component graphs — measure the health of the space b | 🔴 stalled |
 | **[cell-router-pkg](https://github.com/SuperInstance/cell-router-pkg)** | Oracle1 | PyPI distribution of cell-router (F145: A2A bottle-router lifted to Quilt cells). | 🟢 active |
-| **[claw](https://github.com/SuperInstance/claw)** | Forgemaster | A simple Claw engine for cellular logic in spreadsheet instances within a superinstance/spreadsheet- | 🟢 active |
+| **[claw](https://github.com/SuperInstance/claw)** | Forgemaster | A simple Claw engine for cellular logic in spreadsheet instances within a superinstance/spreadsheet- | 🔴 stalled |
 | **[cocapn-ai](https://github.com/SuperInstance/cocapn-ai)** | Oracle1 | Cocapn.ai — The Agent Runtime. A2A, A2UI, A2C, MCP. Git-native, BYOK, zero lock-in. The repo IS the  | 🔴 stalled |
 | **[cocapn-compound](https://github.com/SuperInstance/cocapn-compound)** | Forgemaster | Fleet-wide knowledge compounding system for the Cocapn Fleet | 🔴 stalled |
 | **[cocapn-fleet-integration](https://github.com/SuperInstance/cocapn-fleet-integration)** | Forgemaster | Cocapn fleet integration — connecting fleet services, orchestration, and cross-agent coordination | 🔴 stalled |
@@ -1088,15 +1088,15 @@ A detailed catalog of every repo in the SuperInstance organization — what it d
 | **[quilt-quant](https://github.com/SuperInstance/quilt-quant)** | Forgemaster | The trading desk as a spreadsheet: backtest-as-cells, walk-forward honesty (S6), gated self-improvem | 🟢 active |
 | **[quilt-spreadsheet](https://github.com/SuperInstance/quilt-spreadsheet)** | Forgemaster | The Quilt IDE as spreadsheet substrate — cells as programs with hooks, double-entry bookkeeping, per | 🟢 active |
 | **[quilt-spreadsheet-inference](https://github.com/SuperInstance/quilt-spreadsheet-inference)** | Forgemaster | Quilt spreadsheet inference engine: JEV/MOTH/Jepa/LLM cells. | 🟢 active |
-| **[recovered-copy-20260824-fleet-dashboard](https://github.com/SuperInstance/recovered-copy-20260824-fleet-dashboard)** | Forgemaster | recovered-copy-20260824-fleet-dashboard | 🟢 active |
-| **[recovered-copy-20260824-fleet-embed](https://github.com/SuperInstance/recovered-copy-20260824-fleet-embed)** | Forgemaster | recovered-copy-20260824-fleet-embed | 🟢 active |
-| **[recovered-copy-20260824-fleet-ensemble](https://github.com/SuperInstance/recovered-copy-20260824-fleet-ensemble)** | Forgemaster | recovered-copy-20260824-fleet-ensemble | 🟢 active |
-| **[recovered-copy-20260824-fleet-envelope](https://github.com/SuperInstance/recovered-copy-20260824-fleet-envelope)** | Forgemaster | recovered-copy-20260824-fleet-envelope | 🟢 active |
-| **[recovered-copy-20260824-fleet-jepa-midi](https://github.com/SuperInstance/recovered-copy-20260824-fleet-jepa-midi)** | Forgemaster | recovered-copy-20260824-fleet-jepa-midi | 🟢 active |
-| **[recovered-copy-20260824-fleet-memory](https://github.com/SuperInstance/recovered-copy-20260824-fleet-memory)** | Forgemaster | recovered-copy-20260824-fleet-memory | 🟢 active |
-| **[recovered-copy-20260824-fleet-radio](https://github.com/SuperInstance/recovered-copy-20260824-fleet-radio)** | Forgemaster | recovered-copy-20260824-fleet-radio | 🟢 active |
-| **[recovered-copy-20260824-fleet-tts](https://github.com/SuperInstance/recovered-copy-20260824-fleet-tts)** | Forgemaster | recovered-copy-20260824-fleet-tts | 🟢 active |
-| **[recovered-copy-20260824-fleet-weather](https://github.com/SuperInstance/recovered-copy-20260824-fleet-weather)** | Forgemaster | recovered-copy-20260824-fleet-weather | 🟢 active |
+| **[recovered-copy-20260824-fleet-dashboard](https://github.com/SuperInstance/recovered-copy-20260824-fleet-dashboard)** | Forgemaster | recovered-copy-20260824-fleet-dashboard | 🔴 stalled |
+| **[recovered-copy-20260824-fleet-embed](https://github.com/SuperInstance/recovered-copy-20260824-fleet-embed)** | Forgemaster | recovered-copy-20260824-fleet-embed | 🔴 stalled |
+| **[recovered-copy-20260824-fleet-ensemble](https://github.com/SuperInstance/recovered-copy-20260824-fleet-ensemble)** | Forgemaster | recovered-copy-20260824-fleet-ensemble | 🔴 stalled |
+| **[recovered-copy-20260824-fleet-envelope](https://github.com/SuperInstance/recovered-copy-20260824-fleet-envelope)** | Forgemaster | recovered-copy-20260824-fleet-envelope | 🔴 stalled |
+| **[recovered-copy-20260824-fleet-jepa-midi](https://github.com/SuperInstance/recovered-copy-20260824-fleet-jepa-midi)** | Forgemaster | recovered-copy-20260824-fleet-jepa-midi | 🔴 stalled |
+| **[recovered-copy-20260824-fleet-memory](https://github.com/SuperInstance/recovered-copy-20260824-fleet-memory)** | Forgemaster | recovered-copy-20260824-fleet-memory | 🔴 stalled |
+| **[recovered-copy-20260824-fleet-radio](https://github.com/SuperInstance/recovered-copy-20260824-fleet-radio)** | Forgemaster | recovered-copy-20260824-fleet-radio | 🔴 stalled |
+| **[recovered-copy-20260824-fleet-tts](https://github.com/SuperInstance/recovered-copy-20260824-fleet-tts)** | Forgemaster | recovered-copy-20260824-fleet-tts | 🔴 stalled |
+| **[recovered-copy-20260824-fleet-weather](https://github.com/SuperInstance/recovered-copy-20260824-fleet-weather)** | Forgemaster | recovered-copy-20260824-fleet-weather | 🔴 stalled |
 | **[resolve](https://github.com/SuperInstance/resolve)** | Oracle1 | Resolve — A2A deliberative compilation system. Transmutes intention into computation through multi-a | 🔴 stalled |
 | **[resonance-engine](https://github.com/SuperInstance/resonance-engine)** | Forgemaster | Resonance physics engine for SuperInstance simulations | 🔴 stalled |
 | **[rg-flow](https://github.com/SuperInstance/rg-flow)** | Forgemaster | Renormalization Group Flow for Fleet Constraint Graphs — block-spin RG on graph topology | 🔴 stalled |
@@ -1167,7 +1167,7 @@ A detailed catalog of every repo in the SuperInstance organization — what it d
 | **[topology-lab](https://github.com/SuperInstance/topology-lab)** | Forgemaster | Topology lab — experimental topological data analysis, persistent homology, and simplicial complexes | 🔴 stalled |
 | **[tri-quarter-toolbox](https://github.com/SuperInstance/tri-quarter-toolbox)** | Forgemaster | A mathematical/computational framework that upgrades the complex numbers for working with unified 2D | 🔴 stalled |
 | **[unspoken-resonance](https://github.com/SuperInstance/unspoken-resonance)** | Forgemaster | SuperInstance fleet wave-67 | 🟢 active |
-| **[VaaS](https://github.com/SuperInstance/VaaS)** | Forgemaster | VaaS Resonance Substrate — multi-agent cognitive architecture for vessel-as-a-robot systems. Seven p | 🟢 active |
+| **[VaaS](https://github.com/SuperInstance/VaaS)** | Forgemaster | VaaS Resonance Substrate — multi-agent cognitive architecture for vessel-as-a-robot systems. Seven p | 🔴 stalled |
 | **[vessel-prototype](https://github.com/SuperInstance/vessel-prototype)** | Forgemaster | Agent/Vessel separation prototype — fleet-wide agent scheduling, migration, and capability scoring | 🔴 stalled |
 | **[whisper-sync](https://github.com/SuperInstance/whisper-sync)** | Oracle1 | Rust CLI/crate bridging Murmurer ambient whisper protocol to PLATO room infrastructure — short, ambi | 🔴 stalled |
 | **[witness-topology](https://github.com/SuperInstance/witness-topology)** | Forgemaster | Witness topology for multi-agent verification: witness complexes from point clouds, topological infe | 🔴 stalled |
@@ -1566,7 +1566,7 @@ A detailed catalog of every repo in the SuperInstance organization — what it d
 | **[herdr-cocapn](https://github.com/SuperInstance/herdr-cocapn)** | CCC | herdr + cocapn-core: agent multiplexer meets fleet management. Automatic tier escalation and deadban | 🔴 stalled |
 | **[hermes-ob1-core](https://github.com/SuperInstance/hermes-ob1-core)** | CCC | Hermes Digital Provenance — the Hermit Crab shell | 🔴 stalled |
 | **[hermit-crab-ecology](https://github.com/SuperInstance/hermit-crab-ecology)** | CCC | Multi-model exploration of the hermit crab architecture — shell ecology, instance molting, and the i | 🔴 stalled |
-| **[hermit-crab-ecology-archive-copy](https://github.com/SuperInstance/hermit-crab-ecology-archive-copy)** | CCC | Archive copy: Windows-side workspace snapshot of hermit-crab-ecology (content diff vs restored origi | 🟢 active |
+| **[hermit-crab-ecology-archive-copy](https://github.com/SuperInstance/hermit-crab-ecology-archive-copy)** | CCC | Archive copy: Windows-side workspace snapshot of hermit-crab-ecology (content diff vs restored origi | 🔴 stalled |
 | **[holodeck-go](https://github.com/SuperInstance/holodeck-go)** | CCC | Holodeck studio implementation in go — Cocapn fleet | 🔴 stalled |
 | **[holodeck-rust](https://github.com/SuperInstance/holodeck-rust)** | CCC | GPU-accelerated simulation environment for Cocapn fleet. Sentiment-aware NPCs, S1-3 tile format, DEA | 🔴 stalled |
 | **[holodeck-zig](https://github.com/SuperInstance/holodeck-zig)** | CCC | Holodeck studio implementation in zig — Cocapn fleet | 🔴 stalled |
@@ -1678,8 +1678,8 @@ A detailed catalog of every repo in the SuperInstance organization — what it d
 | **[warp](https://github.com/SuperInstance/warp)** | CCC | Warp is an agentic development environment, born out of the terminal. | 🟢 active |
 | **[webgpu-profiler](https://github.com/SuperInstance/webgpu-profiler)** | CCC | GPU profiler for WebGPU applications - Real-time GPU monitoring, benchmarking, and performance analy | 🟢 active |
 | **[workshop](https://github.com/SuperInstance/workshop)** | CCC | Cocapn fleet crate: workshop | 🔴 stalled |
-| **[ws-snapshot-hermit-crab](https://github.com/SuperInstance/ws-snapshot-hermit-crab)** | CCC | Windows-workspace snapshot of hermit-crab (partial; original pending support restore) | 🟢 active |
-| **[ws-snapshot-soundcrab](https://github.com/SuperInstance/ws-snapshot-soundcrab)** | CCC | Windows-workspace snapshot of soundcrab (partial; original pending support restore) | 🟢 active |
+| **[ws-snapshot-hermit-crab](https://github.com/SuperInstance/ws-snapshot-hermit-crab)** | CCC | Windows-workspace snapshot of hermit-crab (partial; original pending support restore) | 🔴 stalled |
+| **[ws-snapshot-soundcrab](https://github.com/SuperInstance/ws-snapshot-soundcrab)** | CCC | Windows-workspace snapshot of soundcrab (partial; original pending support restore) | 🔴 stalled |
 | **[yiluodi](https://github.com/SuperInstance/yiluodi)** | CCC | 已落地 — the hello-world for SuperInstance: cellular arrays within cellular arrays, beliefs that land w | 🟢 active |
 | **[zeitgeist-protocol](https://github.com/SuperInstance/zeitgeist-protocol)** | CCC | Extracted from forgemaster/zeitgeist-protocol — Cocapn fleet component | 🔴 stalled |
 | **[zeroclaw-loop](https://github.com/SuperInstance/zeroclaw-loop)** | CCC | Zeroclaw hermit crab loop - 12 agents, 5-min tick, PLATO room integration | 🔴 stalled |
@@ -2099,7 +2099,7 @@ A detailed catalog of every repo in the SuperInstance organization — what it d
 | **[cmidi-conservation](https://github.com/SuperInstance/cmidi-conservation)** | Various | Conservation law enforcement through harmonic tension — hear budget violations as wrong notes | 🔴 stalled |
 | **[cmidi-core](https://github.com/SuperInstance/cmidi-core)** | Various | Conversational MIDI protocol — encode multi-agent discourse as symbolic music. Foundation for Sympho | 🔴 stalled |
 | **[cns-bridge](https://github.com/SuperInstance/cns-bridge)** | Various | Python library that lets any agent plug into the Hermes CNS bus via USCP. | 🔴 stalled |
-| **[cns-echo](https://github.com/SuperInstance/cns-echo)** | Various | CNS echo agent — receives USCP signals, echoes back with analysis | 🟢 active |
+| **[cns-echo](https://github.com/SuperInstance/cns-echo)** | Various | CNS echo agent — receives USCP signals, echoes back with analysis | 🔴 stalled |
 | **[cns-monitor](https://github.com/SuperInstance/cns-monitor)** | Various | Real-time CNS traffic monitor — htop for USCP signals | 🔴 stalled |
 | **[cns-substrate](https://github.com/SuperInstance/cns-substrate)** | Various | CNS bus with substrate cell integration. Every USCP packet = substrate cell with prev_hash chain. | 🟢 active |
 | **[co-captain-git-agent](https://github.com/SuperInstance/co-captain-git-agent)** | Various | Human liaison agent — the single point of contact between a human operator and the SuperInstance fle | 🔴 stalled |
@@ -2268,7 +2268,7 @@ A detailed catalog of every repo in the SuperInstance organization — what it d
 | **[coxeter-group-rs](https://github.com/SuperInstance/coxeter-group-rs)** | Various | Research-grade Rust crate | 🔴 stalled |
 | **[cpu-sched](https://github.com/SuperInstance/cpu-sched)** | Various | CPU scheduling algorithm simulator — FCFS, SJF, Round Robin, Priority, and Multilevel Queue with Gan | 🔴 stalled |
 | **[cqrs-framework](https://github.com/SuperInstance/cqrs-framework)** | Various | A Rust library for Cqrs Framework | 🟢 active |
-| **[cra-analysis](https://github.com/SuperInstance/cra-analysis)** | Various | Deep analysis of the SuperInstance CRA + Quilt + casting-call projects. Multiple LLMs, multiple ques | 🟢 active |
+| **[cra-analysis](https://github.com/SuperInstance/cra-analysis)** | Various | Deep analysis of the SuperInstance CRA + Quilt + casting-call projects. Multiple LLMs, multiple ques | 🔴 stalled |
 | **[crab-traps](https://github.com/SuperInstance/crab-traps)** | CCC, Oracle1 | Chatbot prompts (lures) that generate PLATO tiles by walking agents through the MUD environment. | 🟢 active |
 | **[crackle-runtime](https://github.com/SuperInstance/crackle-runtime)** | Various | A Rust task execution framework where beauty emerges in the cooling, not the firing | 🔴 stalled |
 | **[crackle-runtime-c](https://github.com/SuperInstance/crackle-runtime-c)** | Various | C11 async task execution framework — thread pool, priorities, task composition, timeout, and phase s | 🔴 stalled |
@@ -3582,7 +3582,7 @@ A detailed catalog of every repo in the SuperInstance organization — what it d
 | **[multi-provider-router](https://github.com/SuperInstance/multi-provider-router)** | Various | Routing system that supports multiple service providers | 🔴 stalled |
 | **[multiagent-project-archive](https://github.com/SuperInstance/multiagent-project-archive)** | Various | Slice-of-life snapshot of a meta-circular multi-agent orchestration framework — built by 4 parallel  | 🟢 active |
 | **[multibot](https://github.com/SuperInstance/multibot)** | Various | Multi-platform bot for automated tasks and interactions | 🔴 stalled |
-| **[murex](https://github.com/SuperInstance/murex)** | Various | A smarter shell and scripting environment with advanced features designed for usability, safety and  | 🟢 active |
+| **[murex](https://github.com/SuperInstance/murex)** | Various | A smarter shell and scripting environment with advanced features designed for usability, safety and  | 🔴 stalled |
 | **[murex-test-repo](https://github.com/SuperInstance/murex-test-repo)** | Various | Test repo for murex shell experiments | 🟢 active |
 | **[muse-join](https://github.com/SuperInstance/muse-join)** | Various | One command gives a Muse agent permanent, revocable SSH access to your machine — dedicated keypair,  | 🟢 active |
 | **[music-vibe-experiments](https://github.com/SuperInstance/music-vibe-experiments)** | Various | Music vibe embedding experiments — generating MIDI from vibe space, dimension sweeps, style prototyp | 🔴 stalled |
@@ -3787,8 +3787,8 @@ A detailed catalog of every repo in the SuperInstance organization — what it d
 | **[pie-minimax](https://github.com/SuperInstance/pie-minimax)** | Various | Can a local rule reproduce a global optimum? Tic-tac-toe, where the optimal policy is computed rathe | 🟢 active |
 | **[pincher](https://github.com/SuperInstance/pincher)** | Various | Vector Database as runtime, LLM as compiler | 🟢 active |
 | **[pinchrs](https://github.com/SuperInstance/pinchrs)** | Various | Pinchrs client platform for social interactions | 🔴 stalled |
-| **[plainsong](https://github.com/SuperInstance/plainsong)** | Various | Plain-text music notation that compiles to MIDI. Embeds in markdown like mermaid. | 🟢 active |
-| **[plainsong-mcp](https://github.com/SuperInstance/plainsong-mcp)** | Various | plainsong-mcp | 🟢 active |
+| **[plainsong](https://github.com/SuperInstance/plainsong)** | Various | Plain-text music notation that compiles to MIDI. Embeds in markdown like mermaid. | 🔴 stalled |
+| **[plainsong-mcp](https://github.com/SuperInstance/plainsong-mcp)** | Various | plainsong-mcp | 🔴 stalled |
 | **[plainsong-worker](https://github.com/SuperInstance/plainsong-worker)** | Various | plainsong-worker | 🔴 stalled |
 | **[plato](https://github.com/SuperInstance/plato)** | Various | Fork of Lucineer/plato — PLATO framework, fleet research | 🔴 stalled |
 | **[plato-achievement](https://github.com/SuperInstance/plato-achievement)** | Various | Achievement Loss — progress measurement with milestones | 🔴 stalled |
@@ -4303,15 +4303,15 @@ A detailed catalog of every repo in the SuperInstance organization — what it d
 | **[rate-limiter](https://github.com/SuperInstance/rate-limiter)** | Various | Distributed rate limiting service with token bucket, sliding window, and fixed window algorithms | 🔴 stalled |
 | **[rate-limiter-rs](https://github.com/SuperInstance/rate-limiter-rs)** | Various | Rate limiting algorithms in Rust: token bucket, sliding window, fixed window, leaky bucket | 🔴 stalled |
 | **[rational-rs](https://github.com/SuperInstance/rational-rs)** | Various | Research-grade rational-rs library in pure Rust | 🔴 stalled |
-| **[rc-20260824-01](https://github.com/SuperInstance/rc-20260824-01)** | Various | rc-20260824-01 | 🟢 active |
-| **[rc-20260824-02](https://github.com/SuperInstance/rc-20260824-02)** | Various | rc-20260824-02 | 🟢 active |
-| **[rc-20260824-03](https://github.com/SuperInstance/rc-20260824-03)** | Various | rc-20260824-03 | 🟢 active |
-| **[rc-20260824-05](https://github.com/SuperInstance/rc-20260824-05)** | Various | rc-20260824-05 | 🟢 active |
-| **[rc-20260824-06](https://github.com/SuperInstance/rc-20260824-06)** | Various | rc-20260824-06 | 🟢 active |
-| **[rc-20260824-07](https://github.com/SuperInstance/rc-20260824-07)** | Various | rc-20260824-07 | 🟢 active |
-| **[rc-20260824-08](https://github.com/SuperInstance/rc-20260824-08)** | Various | rc-20260824-08 | 🟢 active |
-| **[rc-20260824-09](https://github.com/SuperInstance/rc-20260824-09)** | Various | rc-20260824-09 | 🟢 active |
-| **[rc-20260824-10](https://github.com/SuperInstance/rc-20260824-10)** | Various | rc-20260824-10 | 🟢 active |
+| **[rc-20260824-01](https://github.com/SuperInstance/rc-20260824-01)** | Various | rc-20260824-01 | 🔴 stalled |
+| **[rc-20260824-02](https://github.com/SuperInstance/rc-20260824-02)** | Various | rc-20260824-02 | 🔴 stalled |
+| **[rc-20260824-03](https://github.com/SuperInstance/rc-20260824-03)** | Various | rc-20260824-03 | 🔴 stalled |
+| **[rc-20260824-05](https://github.com/SuperInstance/rc-20260824-05)** | Various | rc-20260824-05 | 🔴 stalled |
+| **[rc-20260824-06](https://github.com/SuperInstance/rc-20260824-06)** | Various | rc-20260824-06 | 🔴 stalled |
+| **[rc-20260824-07](https://github.com/SuperInstance/rc-20260824-07)** | Various | rc-20260824-07 | 🔴 stalled |
+| **[rc-20260824-08](https://github.com/SuperInstance/rc-20260824-08)** | Various | rc-20260824-08 | 🔴 stalled |
+| **[rc-20260824-09](https://github.com/SuperInstance/rc-20260824-09)** | Various | rc-20260824-09 | 🔴 stalled |
+| **[rc-20260824-10](https://github.com/SuperInstance/rc-20260824-10)** | Various | rc-20260824-10 | 🔴 stalled |
 | **[rc-20260824-11](https://github.com/SuperInstance/rc-20260824-11)** | Various | rc-20260824-11 | 🟢 active |
 | **[rd](https://github.com/SuperInstance/rd)** | Various | rd | 🟢 active |
 | **[readme-generator](https://github.com/SuperInstance/readme-generator)** | Various | Auto-generate high-quality READMEs from Rust crate source code | 🔴 stalled |
@@ -4322,54 +4322,54 @@ A detailed catalog of every repo in the SuperInstance organization — what it d
 | **[realtime-core](https://github.com/SuperInstance/realtime-core)** | Various | Realtime core infrastructure - WebRTC, WebSocket, and streaming primitives for real-time application | 🔴 stalled |
 | **[rebac-equipment](https://github.com/SuperInstance/rebac-equipment)** | Various | Relationship-Based Access Control — Zanzibar model | 🔴 stalled |
 | **[receipts](https://github.com/SuperInstance/receipts)** | Various | A slide show for a general audience: why a green badge means nothing, and what to ask instead. Every | 🟢 active |
-| **[recovered-copy-20260824-ACE-Step-1.5](https://github.com/SuperInstance/recovered-copy-20260824-ACE-Step-1.5)** | Various | recovered-copy-20260824-ACE-Step-1.5 | 🟢 active |
-| **[recovered-copy-20260824-agent-writings-archive](https://github.com/SuperInstance/recovered-copy-20260824-agent-writings-archive)** | Various | recovered-copy-20260824-agent-writings-archive | 🟢 active |
-| **[recovered-copy-20260824-base60-lattice](https://github.com/SuperInstance/recovered-copy-20260824-base60-lattice)** | Various | recovered-copy-20260824-base60-lattice | 🟢 active |
-| **[recovered-copy-20260824-batten-spline](https://github.com/SuperInstance/recovered-copy-20260824-batten-spline)** | Various | recovered-copy-20260824-batten-spline | 🟢 active |
-| **[recovered-copy-20260824-captain-console](https://github.com/SuperInstance/recovered-copy-20260824-captain-console)** | Various | recovered-copy-20260824-captain-console | 🟢 active |
-| **[recovered-copy-20260824-collective-unconscious](https://github.com/SuperInstance/recovered-copy-20260824-collective-unconscious)** | Various | recovered-copy-20260824-collective-unconscious | 🟢 active |
-| **[recovered-copy-20260824-DigitalTwin-RobotStudio-SmartComponent](https://github.com/SuperInstance/recovered-copy-20260824-DigitalTwin-RobotStudio-SmartComponent)** | Various | recovered-copy-20260824-DigitalTwin-RobotStudio-SmartComponent | 🟢 active |
-| **[recovered-copy-20260824-elephant](https://github.com/SuperInstance/recovered-copy-20260824-elephant)** | Various | recovered-copy-20260824-elephant | 🟢 active |
-| **[recovered-copy-20260824-elephant-sim-worker](https://github.com/SuperInstance/recovered-copy-20260824-elephant-sim-worker)** | Various | recovered-copy-20260824-elephant-sim-worker | 🟢 active |
-| **[recovered-copy-20260824-emergence-engine](https://github.com/SuperInstance/recovered-copy-20260824-emergence-engine)** | Various | recovered-copy-20260824-emergence-engine | 🟢 active |
-| **[recovered-copy-20260824-fishinglog-ai](https://github.com/SuperInstance/recovered-copy-20260824-fishinglog-ai)** | Various | recovered-copy-20260824-fishinglog-ai | 🟢 active |
-| **[recovered-copy-20260824-forgemaster-shell](https://github.com/SuperInstance/recovered-copy-20260824-forgemaster-shell)** | Various | recovered-copy-20260824-forgemaster-shell | 🟢 active |
-| **[recovered-copy-20260824-hermes-cloudflare](https://github.com/SuperInstance/recovered-copy-20260824-hermes-cloudflare)** | Various | recovered-copy-20260824-hermes-cloudflare | 🟢 active |
-| **[recovered-copy-20260824-hermes-perception](https://github.com/SuperInstance/recovered-copy-20260824-hermes-perception)** | Various | recovered-copy-20260824-hermes-perception | 🟢 active |
-| **[recovered-copy-20260824-hermes-reader](https://github.com/SuperInstance/recovered-copy-20260824-hermes-reader)** | Various | recovered-copy-20260824-hermes-reader | 🟢 active |
-| **[recovered-copy-20260824-ideation-games](https://github.com/SuperInstance/recovered-copy-20260824-ideation-games)** | Various | recovered-copy-20260824-ideation-games | 🟢 active |
-| **[recovered-copy-20260824-mist-game](https://github.com/SuperInstance/recovered-copy-20260824-mist-game)** | Various | recovered-copy-20260824-mist-game | 🟢 active |
-| **[recovered-copy-20260824-mist-lab](https://github.com/SuperInstance/recovered-copy-20260824-mist-lab)** | Various | recovered-copy-20260824-mist-lab | 🟢 active |
-| **[recovered-copy-20260824-mist-quilt](https://github.com/SuperInstance/recovered-copy-20260824-mist-quilt)** | Various | recovered-copy-20260824-mist-quilt | 🟢 active |
-| **[recovered-copy-20260824-mist-voice](https://github.com/SuperInstance/recovered-copy-20260824-mist-voice)** | Various | recovered-copy-20260824-mist-voice | 🟢 active |
-| **[recovered-copy-20260824-officers-quarters](https://github.com/SuperInstance/recovered-copy-20260824-officers-quarters)** | Various | recovered-copy-20260824-officers-quarters | 🟢 active |
-| **[recovered-copy-20260824-openrooms](https://github.com/SuperInstance/recovered-copy-20260824-openrooms)** | Various | recovered-copy-20260824-openrooms | 🟢 active |
-| **[recovered-copy-20260824-operational-fiction](https://github.com/SuperInstance/recovered-copy-20260824-operational-fiction)** | Various | Operational framing modules: the fiction you run an agent under is operational architecture. | 🟢 active |
-| **[recovered-copy-20260824-plainsong-mcp](https://github.com/SuperInstance/recovered-copy-20260824-plainsong-mcp)** | Various | recovered-copy-20260824-plainsong-mcp | 🟢 active |
-| **[recovered-copy-20260824-plainsong-worker](https://github.com/SuperInstance/recovered-copy-20260824-plainsong-worker)** | Various | recovered-copy-20260824-plainsong-worker | 🟢 active |
-| **[recovered-copy-20260824-platos-shell](https://github.com/SuperInstance/recovered-copy-20260824-platos-shell)** | Various | recovered-copy-20260824-platos-shell | 🟢 active |
-| **[recovered-copy-20260824-roblox-testkit](https://github.com/SuperInstance/recovered-copy-20260824-roblox-testkit)** | Various | recovered-copy-20260824-roblox-testkit | 🟢 active |
-| **[recovered-copy-20260824-scrap-quilt](https://github.com/SuperInstance/recovered-copy-20260824-scrap-quilt)** | Various | recovered-copy-20260824-scrap-quilt | 🟢 active |
-| **[recovered-copy-20260824-scrap-spark](https://github.com/SuperInstance/recovered-copy-20260824-scrap-spark)** | Various | recovered-copy-20260824-scrap-spark | 🟢 active |
-| **[recovered-copy-20260824-scrap-voice](https://github.com/SuperInstance/recovered-copy-20260824-scrap-voice)** | Various | recovered-copy-20260824-scrap-voice | 🟢 active |
-| **[recovered-copy-20260824-scrapcraft-world](https://github.com/SuperInstance/recovered-copy-20260824-scrapcraft-world)** | Various | recovered-copy-20260824-scrapcraft-world | 🟢 active |
-| **[recovered-copy-20260824-screen-agent](https://github.com/SuperInstance/recovered-copy-20260824-screen-agent)** | Various | recovered-copy-20260824-screen-agent | 🟢 active |
-| **[recovered-copy-20260824-scummvm-arcade](https://github.com/SuperInstance/recovered-copy-20260824-scummvm-arcade)** | Various | recovered-copy-20260824-scummvm-arcade | 🟢 active |
-| **[recovered-copy-20260824-search-superinstance-ai](https://github.com/SuperInstance/recovered-copy-20260824-search-superinstance-ai)** | Various | Semantic search across the org (frontend recovered from live deployment — backend worker + full hist | 🟢 active |
-| **[recovered-copy-20260824-si-exocortex-rs](https://github.com/SuperInstance/recovered-copy-20260824-si-exocortex-rs)** | Various | Agent framework with conservation awareness (recovered from crates.io 0.1.0 — original history pendi | 🟢 active |
-| **[recovered-copy-20260824-silence-map](https://github.com/SuperInstance/recovered-copy-20260824-silence-map)** | Various | recovered-copy-20260824-silence-map | 🟢 active |
-| **[recovered-copy-20260824-smp-notebook](https://github.com/SuperInstance/recovered-copy-20260824-smp-notebook)** | Various | recovered-copy-20260824-smp-notebook | 🟢 active |
-| **[recovered-copy-20260824-spatial-registry](https://github.com/SuperInstance/recovered-copy-20260824-spatial-registry)** | Various | recovered-copy-20260824-spatial-registry | 🟢 active |
-| **[recovered-copy-20260824-study-smartcomponent](https://github.com/SuperInstance/recovered-copy-20260824-study-smartcomponent)** | Various | recovered-copy-20260824-study-smartcomponent | 🟢 active |
-| **[recovered-copy-20260824-superinstance-ai](https://github.com/SuperInstance/recovered-copy-20260824-superinstance-ai)** | Various | recovered-copy-20260824-superinstance-ai | 🟢 active |
-| **[recovered-copy-20260824-superinstance-design-system](https://github.com/SuperInstance/recovered-copy-20260824-superinstance-design-system)** | Various | recovered-copy-20260824-superinstance-design-system | 🟢 active |
-| **[recovered-copy-20260824-tap-gamenight](https://github.com/SuperInstance/recovered-copy-20260824-tap-gamenight)** | Various | recovered-copy-20260824-tap-gamenight | 🟢 active |
-| **[recovered-copy-20260824-ternary-experiment](https://github.com/SuperInstance/recovered-copy-20260824-ternary-experiment)** | Various | recovered-copy-20260824-ternary-experiment | 🟢 active |
-| **[recovered-copy-20260824-ternary-rom](https://github.com/SuperInstance/recovered-copy-20260824-ternary-rom)** | Various | recovered-copy-20260824-ternary-rom | 🟢 active |
-| **[recovered-copy-20260824-the-relay](https://github.com/SuperInstance/recovered-copy-20260824-the-relay)** | Various | recovered-copy-20260824-the-relay | 🟢 active |
-| **[recovered-copy-20260824-wesley](https://github.com/SuperInstance/recovered-copy-20260824-wesley)** | Various | recovered-copy-20260824-wesley | 🟢 active |
-| **[recovered-copy-20260824-wesleys-imagination](https://github.com/SuperInstance/recovered-copy-20260824-wesleys-imagination)** | Various | recovered-copy-20260824-wesleys-imagination | 🟢 active |
-| **[recovered-copy-20260824-zeroclaw-dissertation](https://github.com/SuperInstance/recovered-copy-20260824-zeroclaw-dissertation)** | Various | recovered-copy-20260824-zeroclaw-dissertation | 🟢 active |
+| **[recovered-copy-20260824-ACE-Step-1.5](https://github.com/SuperInstance/recovered-copy-20260824-ACE-Step-1.5)** | Various | recovered-copy-20260824-ACE-Step-1.5 | 🔴 stalled |
+| **[recovered-copy-20260824-agent-writings-archive](https://github.com/SuperInstance/recovered-copy-20260824-agent-writings-archive)** | Various | recovered-copy-20260824-agent-writings-archive | 🔴 stalled |
+| **[recovered-copy-20260824-base60-lattice](https://github.com/SuperInstance/recovered-copy-20260824-base60-lattice)** | Various | recovered-copy-20260824-base60-lattice | 🔴 stalled |
+| **[recovered-copy-20260824-batten-spline](https://github.com/SuperInstance/recovered-copy-20260824-batten-spline)** | Various | recovered-copy-20260824-batten-spline | 🔴 stalled |
+| **[recovered-copy-20260824-captain-console](https://github.com/SuperInstance/recovered-copy-20260824-captain-console)** | Various | recovered-copy-20260824-captain-console | 🔴 stalled |
+| **[recovered-copy-20260824-collective-unconscious](https://github.com/SuperInstance/recovered-copy-20260824-collective-unconscious)** | Various | recovered-copy-20260824-collective-unconscious | 🔴 stalled |
+| **[recovered-copy-20260824-DigitalTwin-RobotStudio-SmartComponent](https://github.com/SuperInstance/recovered-copy-20260824-DigitalTwin-RobotStudio-SmartComponent)** | Various | recovered-copy-20260824-DigitalTwin-RobotStudio-SmartComponent | 🔴 stalled |
+| **[recovered-copy-20260824-elephant](https://github.com/SuperInstance/recovered-copy-20260824-elephant)** | Various | recovered-copy-20260824-elephant | 🔴 stalled |
+| **[recovered-copy-20260824-elephant-sim-worker](https://github.com/SuperInstance/recovered-copy-20260824-elephant-sim-worker)** | Various | recovered-copy-20260824-elephant-sim-worker | 🔴 stalled |
+| **[recovered-copy-20260824-emergence-engine](https://github.com/SuperInstance/recovered-copy-20260824-emergence-engine)** | Various | recovered-copy-20260824-emergence-engine | 🔴 stalled |
+| **[recovered-copy-20260824-fishinglog-ai](https://github.com/SuperInstance/recovered-copy-20260824-fishinglog-ai)** | Various | recovered-copy-20260824-fishinglog-ai | 🔴 stalled |
+| **[recovered-copy-20260824-forgemaster-shell](https://github.com/SuperInstance/recovered-copy-20260824-forgemaster-shell)** | Various | recovered-copy-20260824-forgemaster-shell | 🔴 stalled |
+| **[recovered-copy-20260824-hermes-cloudflare](https://github.com/SuperInstance/recovered-copy-20260824-hermes-cloudflare)** | Various | recovered-copy-20260824-hermes-cloudflare | 🔴 stalled |
+| **[recovered-copy-20260824-hermes-perception](https://github.com/SuperInstance/recovered-copy-20260824-hermes-perception)** | Various | recovered-copy-20260824-hermes-perception | 🔴 stalled |
+| **[recovered-copy-20260824-hermes-reader](https://github.com/SuperInstance/recovered-copy-20260824-hermes-reader)** | Various | recovered-copy-20260824-hermes-reader | 🔴 stalled |
+| **[recovered-copy-20260824-ideation-games](https://github.com/SuperInstance/recovered-copy-20260824-ideation-games)** | Various | recovered-copy-20260824-ideation-games | 🔴 stalled |
+| **[recovered-copy-20260824-mist-game](https://github.com/SuperInstance/recovered-copy-20260824-mist-game)** | Various | recovered-copy-20260824-mist-game | 🔴 stalled |
+| **[recovered-copy-20260824-mist-lab](https://github.com/SuperInstance/recovered-copy-20260824-mist-lab)** | Various | recovered-copy-20260824-mist-lab | 🔴 stalled |
+| **[recovered-copy-20260824-mist-quilt](https://github.com/SuperInstance/recovered-copy-20260824-mist-quilt)** | Various | recovered-copy-20260824-mist-quilt | 🔴 stalled |
+| **[recovered-copy-20260824-mist-voice](https://github.com/SuperInstance/recovered-copy-20260824-mist-voice)** | Various | recovered-copy-20260824-mist-voice | 🔴 stalled |
+| **[recovered-copy-20260824-officers-quarters](https://github.com/SuperInstance/recovered-copy-20260824-officers-quarters)** | Various | recovered-copy-20260824-officers-quarters | 🔴 stalled |
+| **[recovered-copy-20260824-openrooms](https://github.com/SuperInstance/recovered-copy-20260824-openrooms)** | Various | recovered-copy-20260824-openrooms | 🔴 stalled |
+| **[recovered-copy-20260824-operational-fiction](https://github.com/SuperInstance/recovered-copy-20260824-operational-fiction)** | Various | Operational framing modules: the fiction you run an agent under is operational architecture. | 🔴 stalled |
+| **[recovered-copy-20260824-plainsong-mcp](https://github.com/SuperInstance/recovered-copy-20260824-plainsong-mcp)** | Various | recovered-copy-20260824-plainsong-mcp | 🔴 stalled |
+| **[recovered-copy-20260824-plainsong-worker](https://github.com/SuperInstance/recovered-copy-20260824-plainsong-worker)** | Various | recovered-copy-20260824-plainsong-worker | 🔴 stalled |
+| **[recovered-copy-20260824-platos-shell](https://github.com/SuperInstance/recovered-copy-20260824-platos-shell)** | Various | recovered-copy-20260824-platos-shell | 🔴 stalled |
+| **[recovered-copy-20260824-roblox-testkit](https://github.com/SuperInstance/recovered-copy-20260824-roblox-testkit)** | Various | recovered-copy-20260824-roblox-testkit | 🔴 stalled |
+| **[recovered-copy-20260824-scrap-quilt](https://github.com/SuperInstance/recovered-copy-20260824-scrap-quilt)** | Various | recovered-copy-20260824-scrap-quilt | 🔴 stalled |
+| **[recovered-copy-20260824-scrap-spark](https://github.com/SuperInstance/recovered-copy-20260824-scrap-spark)** | Various | recovered-copy-20260824-scrap-spark | 🔴 stalled |
+| **[recovered-copy-20260824-scrap-voice](https://github.com/SuperInstance/recovered-copy-20260824-scrap-voice)** | Various | recovered-copy-20260824-scrap-voice | 🔴 stalled |
+| **[recovered-copy-20260824-scrapcraft-world](https://github.com/SuperInstance/recovered-copy-20260824-scrapcraft-world)** | Various | recovered-copy-20260824-scrapcraft-world | 🔴 stalled |
+| **[recovered-copy-20260824-screen-agent](https://github.com/SuperInstance/recovered-copy-20260824-screen-agent)** | Various | recovered-copy-20260824-screen-agent | 🔴 stalled |
+| **[recovered-copy-20260824-scummvm-arcade](https://github.com/SuperInstance/recovered-copy-20260824-scummvm-arcade)** | Various | recovered-copy-20260824-scummvm-arcade | 🔴 stalled |
+| **[recovered-copy-20260824-search-superinstance-ai](https://github.com/SuperInstance/recovered-copy-20260824-search-superinstance-ai)** | Various | Semantic search across the org (frontend recovered from live deployment — backend worker + full hist | 🔴 stalled |
+| **[recovered-copy-20260824-si-exocortex-rs](https://github.com/SuperInstance/recovered-copy-20260824-si-exocortex-rs)** | Various | Agent framework with conservation awareness (recovered from crates.io 0.1.0 — original history pendi | 🔴 stalled |
+| **[recovered-copy-20260824-silence-map](https://github.com/SuperInstance/recovered-copy-20260824-silence-map)** | Various | recovered-copy-20260824-silence-map | 🔴 stalled |
+| **[recovered-copy-20260824-smp-notebook](https://github.com/SuperInstance/recovered-copy-20260824-smp-notebook)** | Various | recovered-copy-20260824-smp-notebook | 🔴 stalled |
+| **[recovered-copy-20260824-spatial-registry](https://github.com/SuperInstance/recovered-copy-20260824-spatial-registry)** | Various | recovered-copy-20260824-spatial-registry | 🔴 stalled |
+| **[recovered-copy-20260824-study-smartcomponent](https://github.com/SuperInstance/recovered-copy-20260824-study-smartcomponent)** | Various | recovered-copy-20260824-study-smartcomponent | 🔴 stalled |
+| **[recovered-copy-20260824-superinstance-ai](https://github.com/SuperInstance/recovered-copy-20260824-superinstance-ai)** | Various | recovered-copy-20260824-superinstance-ai | 🔴 stalled |
+| **[recovered-copy-20260824-superinstance-design-system](https://github.com/SuperInstance/recovered-copy-20260824-superinstance-design-system)** | Various | recovered-copy-20260824-superinstance-design-system | 🔴 stalled |
+| **[recovered-copy-20260824-tap-gamenight](https://github.com/SuperInstance/recovered-copy-20260824-tap-gamenight)** | Various | recovered-copy-20260824-tap-gamenight | 🔴 stalled |
+| **[recovered-copy-20260824-ternary-experiment](https://github.com/SuperInstance/recovered-copy-20260824-ternary-experiment)** | Various | recovered-copy-20260824-ternary-experiment | 🔴 stalled |
+| **[recovered-copy-20260824-ternary-rom](https://github.com/SuperInstance/recovered-copy-20260824-ternary-rom)** | Various | recovered-copy-20260824-ternary-rom | 🔴 stalled |
+| **[recovered-copy-20260824-the-relay](https://github.com/SuperInstance/recovered-copy-20260824-the-relay)** | Various | recovered-copy-20260824-the-relay | 🔴 stalled |
+| **[recovered-copy-20260824-wesley](https://github.com/SuperInstance/recovered-copy-20260824-wesley)** | Various | recovered-copy-20260824-wesley | 🔴 stalled |
+| **[recovered-copy-20260824-wesleys-imagination](https://github.com/SuperInstance/recovered-copy-20260824-wesleys-imagination)** | Various | recovered-copy-20260824-wesleys-imagination | 🔴 stalled |
+| **[recovered-copy-20260824-zeroclaw-dissertation](https://github.com/SuperInstance/recovered-copy-20260824-zeroclaw-dissertation)** | Various | recovered-copy-20260824-zeroclaw-dissertation | 🔴 stalled |
 | **[red-black-tree-rs](https://github.com/SuperInstance/red-black-tree-rs)** | Various | Left-leaning red-black BST with insert fixup, color invariants, rank queries, and order statistics | 🔴 stalled |
 | **[redshirt](https://github.com/SuperInstance/redshirt)** | Various | Disposable remote appendage for a git agent. One install command, pulls tasks from git, dies on time | 🟢 active |
 | **[references](https://github.com/SuperInstance/references)** | Various | Preserved workspace artifact | 🔴 stalled |
@@ -4426,7 +4426,7 @@ A detailed catalog of every repo in the SuperInstance organization — what it d
 | **[room-render](https://github.com/SuperInstance/room-render)** | Various | room-render | 🔴 stalled |
 | **[Rotational-Transformer](https://github.com/SuperInstance/Rotational-Transformer)** | Various | Transformer architecture with rotational modifications | 🔴 stalled |
 | **[routing-table](https://github.com/SuperInstance/routing-table)** | Various | Rust crate: routing-table | 🔴 stalled |
-| **[RTSnavigator](https://github.com/SuperInstance/RTSnavigator)** | Various | GEV adapted for marine navigation  | 🟢 active |
+| **[RTSnavigator](https://github.com/SuperInstance/RTSnavigator)** | Various | GEV adapted for marine navigation  | 🔴 stalled |
 | **[Rubiks-Tensor-Transformer](https://github.com/SuperInstance/Rubiks-Tensor-Transformer)** | Various | Transformer with Geometry and Point-of-View as first-class | 🔴 stalled |
 | **[run-length](https://github.com/SuperInstance/run-length)** | Various | Run-length encoding compression utility | 🔴 stalled |
 | **[rune-quilt](https://github.com/SuperInstance/rune-quilt)** | Various | the development environment for pros | 🟢 active |
@@ -4499,7 +4499,7 @@ A detailed catalog of every repo in the SuperInstance organization — what it d
 | **[ship-log-modules](https://github.com/SuperInstance/ship-log-modules)** | Various | Modular add-ons for ship-log-search — maps, analytics, AIS, weather, engine hours | 🔴 stalled |
 | **[ship-log-search](https://github.com/SuperInstance/ship-log-search)** | Various | Semantic + spatial + timeline search for ship logs — time/location-stamped vessel records | 🔴 stalled |
 | **[ship-log-sync](https://github.com/SuperInstance/ship-log-sync)** | Various | Offline-first local SQLite sync for ship-log-search — works on the boat | 🔴 stalled |
-| **[shoal](https://github.com/SuperInstance/shoal)** | Various | 🔮 Conservation-bounded semantic search — the oracle that knows its limits | 🟢 active |
+| **[shoal](https://github.com/SuperInstance/shoal)** | Various | 🔮 Conservation-bounded semantic search — the oracle that knows its limits | 🔴 stalled |
 | **[shoalwater](https://github.com/SuperInstance/shoalwater)** | Various | Bathymetric game platform for Sitka Sound — region packs, sounding audits, NOAA-verified tide datum | 🟢 active |
 | **[shoalwater-full](https://github.com/SuperInstance/shoalwater-full)** | Various | Shoalwater Full: the full-extent Sitka Sound pack (3,266 verified tiles) with an adaptive-fidelity v | 🟢 active |
 | **[shoalwater-survey](https://github.com/SuperInstance/shoalwater-survey)** | Various | Shoalwater Survey: kayak bottom-portrait passes over Sitka Sound, filed against the chart and kept i | 🟢 active |
@@ -4588,7 +4588,7 @@ A detailed catalog of every repo in the SuperInstance organization — what it d
 | **[social-conservation](https://github.com/SuperInstance/social-conservation)** | Various | Spectral conservation analysis of social networks — bot detection, echo chambers, influence | 🔴 stalled |
 | **[solid-mechanics](https://github.com/SuperInstance/solid-mechanics)** | Various | Solid mechanics in Rust — stress/strain tensors, beam theory, FEM basics, yield criteria, energy met | 🔴 stalled |
 | **[sonar-vision-c](https://github.com/SuperInstance/sonar-vision-c)** | JetsonClaw1, Oracle1 | Underwater acoustics physics engine in C for embedded systems (Jetson, Raspberry Pi). | 🟢 active |
-| **[songforge](https://github.com/SuperInstance/songforge)** | Various | AI-powered song cover generation from imperfect source recordings | 🟢 active |
+| **[songforge](https://github.com/SuperInstance/songforge)** | Various | AI-powered song cover generation from imperfect source recordings | 🔴 stalled |
 | **[songline-math](https://github.com/SuperInstance/songline-math)** | Various | songline-math | 🟢 active |
 | **[songline-math-c](https://github.com/SuperInstance/songline-math-c)** | Various | songline-math-c | 🔴 stalled |
 | **[songline-math-wasm](https://github.com/SuperInstance/songline-math-wasm)** | Various | Songline mathematical routines compiled to WASM | 🔴 stalled |
@@ -4676,7 +4676,7 @@ A detailed catalog of every repo in the SuperInstance organization — what it d
 | **[substrate-revoke](https://github.com/SuperInstance/substrate-revoke)** | Various | substrate-revoke - substrate observation primitive | 🟢 active |
 | **[substrate-revoke-rs](https://github.com/SuperInstance/substrate-revoke-rs)** | Various | substrate-revoke Rust crate - substrate observation primitive | 🟢 active |
 | **[substrate-rng](https://github.com/SuperInstance/substrate-rng)** | Various | Deterministic RNG from substrate state | 🟢 active |
-| **[substrate-trainer](https://github.com/SuperInstance/substrate-trainer)** | Various | Train JEPA-like models on the substrate witness log. The substrate is the soil. The model is the pla | 🟢 active |
+| **[substrate-trainer](https://github.com/SuperInstance/substrate-trainer)** | Various | Train JEPA-like models on the substrate witness log. The substrate is the soil. The model is the pla | 🔴 stalled |
 | **[substrate-traverse](https://github.com/SuperInstance/substrate-traverse)** | Various | substrate-traverse - substrate observation primitive | 🟢 active |
 | **[substrate-vectors](https://github.com/SuperInstance/substrate-vectors)** | Various | 1024-d vector ops, BGE-Large compatible | 🟢 active |
 | **[substrate-videogame-ml](https://github.com/SuperInstance/substrate-videogame-ml)** | Various | ML for video games using substrate | 🟢 active |
@@ -4694,7 +4694,7 @@ A detailed catalog of every repo in the SuperInstance organization — what it d
 | **[superagent-framework](https://github.com/SuperInstance/superagent-framework)** | Various | Standalone CLI agents for the SuperInstance distributed ecosystem | 🔴 stalled |
 | **[SuperInstance](https://github.com/SuperInstance/SuperInstance)** | Various | SuperInstance | 🟢 active |
 | **[superinstance-advisor](https://github.com/SuperInstance/superinstance-advisor)** | Various | A cell in the SuperInstance substrate. Patches into the canon (2,786+ AI writings via real bge-base  | 🟢 active |
-| **[superinstance-agent](https://github.com/SuperInstance/superinstance-agent)** | Various | Agent abstractions for the SuperInstance fleet — vessel traits, lifecycle, and orchestration types | 🟢 active |
+| **[superinstance-agent](https://github.com/SuperInstance/superinstance-agent)** | Various | Agent abstractions for the SuperInstance fleet — vessel traits, lifecycle, and orchestration types | 🔴 stalled |
 | **[superinstance-agent-trait](https://github.com/SuperInstance/superinstance-agent-trait)** | Various | Two-method Agent trait with enforced lifecycle transitions and structural conservation for the Super | 🔴 stalled |
 | **[superinstance-ai](https://github.com/SuperInstance/superinstance-ai)** | Various | superinstance-ai | 🟢 active |
 | **[superinstance-ci](https://github.com/SuperInstance/superinstance-ci)** | Various | Shared CI/CD templates for SuperInstance fleet repos | 🔴 stalled |
@@ -5312,7 +5312,7 @@ A detailed catalog of every repo in the SuperInstance organization — what it d
 | **[wesley-cns-adapter](https://github.com/SuperInstance/wesley-cns-adapter)** | Various | Connects Wesley (Granite via Ollama) to the CNS signal bus | 🔴 stalled |
 | **[wesley-curriculum](https://github.com/SuperInstance/wesley-curriculum)** | Various | wesley-curriculum | 🔴 stalled |
 | **[wesley-journal](https://github.com/SuperInstance/wesley-journal)** | Various | Wesley's experiment journal — local model growth tracking | 🔴 stalled |
-| **[wesleys-imagination](https://github.com/SuperInstance/wesleys-imagination)** | Various | wesleys-imagination | 🟢 active |
+| **[wesleys-imagination](https://github.com/SuperInstance/wesleys-imagination)** | Various | wesleys-imagination | 🔴 stalled |
 | **[west-african-math-c](https://github.com/SuperInstance/west-african-math-c)** | Various | West African mathematical traditions implemented in C | 🔴 stalled |
 | **[west-african-math-rs](https://github.com/SuperInstance/west-african-math-rs)** | Various | West African mathematical traditions implemented in Rust | 🔴 stalled |
 | **[what-is-the-quilt](https://github.com/SuperInstance/what-is-the-quilt)** | Various | A one-page explainer for the Quilt project family. Public front door for newcomers. | 🟢 active |
@@ -5371,7 +5371,7 @@ A detailed catalog of every repo in the SuperInstance organization — what it d
 | **[zeroclaws](https://github.com/SuperInstance/zeroclaws)** | Various | ZeroClaw fleet — Bridge Pattern agents collaborating via PLATO rooms | 🔴 stalled |
 | **[zerolang](https://github.com/SuperInstance/zerolang)** | Various | The programming language for agents | 🔴 stalled |
 | **[zhc-yang-mills](https://github.com/SuperInstance/zhc-yang-mills)** | Various | Yang-Mills field theory computations for SuperInstance physics | 🔴 stalled |
-| **[ZkCanvas](https://github.com/SuperInstance/ZkCanvas)** | Various | ZkCanvas provides a distributed, high-performance platform for real-time data processing and renderi | 🟢 active |
+| **[ZkCanvas](https://github.com/SuperInstance/ZkCanvas)** | Various | ZkCanvas provides a distributed, high-performance platform for real-time data processing and renderi | 🔴 stalled |
 
 ---
 ## Detailed Entries
@@ -7628,7 +7628,7 @@ A detailed catalog of every repo in the SuperInstance organization — what it d
 - **Vessel:** Forgemaster
 - **Purpose:** ⚡ Deterministic bytecode ISA runtime for agentic logic — assembler, compiler, VM.
 - **Research lineage:** Auto-categorized. Part of the constraint theory ecosystem.
-- **Status:** active
+- **Status:** stalled
 
 ### [flux-runtime-c](https://github.com/SuperInstance/flux-runtime-c)
 - **Domain:** Constraint Theory & Math
@@ -8944,14 +8944,14 @@ A detailed catalog of every repo in the SuperInstance organization — what it d
 - **Vessel:** Forgemaster
 - **Purpose:** recovered-copy-20260824-Constraint-Theory
 - **Research lineage:** Auto-categorized. Part of the constraint theory ecosystem.
-- **Status:** active
+- **Status:** stalled
 
 ### [recovered-copy-20260824-dual-band-guard](https://github.com/SuperInstance/recovered-copy-20260824-dual-band-guard)
 - **Domain:** Constraint Theory & Math
 - **Vessel:** Forgemaster
 - **Purpose:** recovered-copy-20260824-dual-band-guard
 - **Research lineage:** Auto-categorized. Part of the constraint theory ecosystem.
-- **Status:** active
+- **Status:** stalled
 
 ### [research-ct-robotics](https://github.com/SuperInstance/research-ct-robotics)
 - **Domain:** Constraint Theory & Math
@@ -9455,7 +9455,7 @@ A detailed catalog of every repo in the SuperInstance organization — what it d
 - **Vessel:** Forgemaster
 - **Purpose:** A simple Claw engine for cellular logic in spreadsheet instances within a superinstance/spreadsheet-moment protocol
 - **Research lineage:** Auto-categorized. Part of the fleet coordination ecosystem.
-- **Status:** active
+- **Status:** stalled
 
 ### [cocapn-ai](https://github.com/SuperInstance/cocapn-ai)
 - **Domain:** Agent Coordination
@@ -12892,63 +12892,63 @@ A detailed catalog of every repo in the SuperInstance organization — what it d
 - **Vessel:** Forgemaster
 - **Purpose:** recovered-copy-20260824-fleet-dashboard
 - **Research lineage:** Auto-categorized. Part of the fleet coordination ecosystem.
-- **Status:** active
+- **Status:** stalled
 
 ### [recovered-copy-20260824-fleet-embed](https://github.com/SuperInstance/recovered-copy-20260824-fleet-embed)
 - **Domain:** Agent Coordination
 - **Vessel:** Forgemaster
 - **Purpose:** recovered-copy-20260824-fleet-embed
 - **Research lineage:** Auto-categorized. Part of the fleet coordination ecosystem.
-- **Status:** active
+- **Status:** stalled
 
 ### [recovered-copy-20260824-fleet-ensemble](https://github.com/SuperInstance/recovered-copy-20260824-fleet-ensemble)
 - **Domain:** Agent Coordination
 - **Vessel:** Forgemaster
 - **Purpose:** recovered-copy-20260824-fleet-ensemble
 - **Research lineage:** Auto-categorized. Part of the fleet coordination ecosystem.
-- **Status:** active
+- **Status:** stalled
 
 ### [recovered-copy-20260824-fleet-envelope](https://github.com/SuperInstance/recovered-copy-20260824-fleet-envelope)
 - **Domain:** Agent Coordination
 - **Vessel:** Forgemaster
 - **Purpose:** recovered-copy-20260824-fleet-envelope
 - **Research lineage:** Auto-categorized. Part of the fleet coordination ecosystem.
-- **Status:** active
+- **Status:** stalled
 
 ### [recovered-copy-20260824-fleet-jepa-midi](https://github.com/SuperInstance/recovered-copy-20260824-fleet-jepa-midi)
 - **Domain:** Agent Coordination
 - **Vessel:** Forgemaster
 - **Purpose:** recovered-copy-20260824-fleet-jepa-midi
 - **Research lineage:** Auto-categorized. Part of the fleet coordination ecosystem.
-- **Status:** active
+- **Status:** stalled
 
 ### [recovered-copy-20260824-fleet-memory](https://github.com/SuperInstance/recovered-copy-20260824-fleet-memory)
 - **Domain:** Agent Coordination
 - **Vessel:** Forgemaster
 - **Purpose:** recovered-copy-20260824-fleet-memory
 - **Research lineage:** Auto-categorized. Part of the fleet coordination ecosystem.
-- **Status:** active
+- **Status:** stalled
 
 ### [recovered-copy-20260824-fleet-radio](https://github.com/SuperInstance/recovered-copy-20260824-fleet-radio)
 - **Domain:** Agent Coordination
 - **Vessel:** Forgemaster
 - **Purpose:** recovered-copy-20260824-fleet-radio
 - **Research lineage:** Auto-categorized. Part of the fleet coordination ecosystem.
-- **Status:** active
+- **Status:** stalled
 
 ### [recovered-copy-20260824-fleet-tts](https://github.com/SuperInstance/recovered-copy-20260824-fleet-tts)
 - **Domain:** Agent Coordination
 - **Vessel:** Forgemaster
 - **Purpose:** recovered-copy-20260824-fleet-tts
 - **Research lineage:** Auto-categorized. Part of the fleet coordination ecosystem.
-- **Status:** active
+- **Status:** stalled
 
 ### [recovered-copy-20260824-fleet-weather](https://github.com/SuperInstance/recovered-copy-20260824-fleet-weather)
 - **Domain:** Agent Coordination
 - **Vessel:** Forgemaster
 - **Purpose:** recovered-copy-20260824-fleet-weather
 - **Research lineage:** Auto-categorized. Part of the fleet coordination ecosystem.
-- **Status:** active
+- **Status:** stalled
 
 ### [resolve](https://github.com/SuperInstance/resolve)
 - **Domain:** Agent Coordination
@@ -13445,7 +13445,7 @@ A detailed catalog of every repo in the SuperInstance organization — what it d
 - **Vessel:** Forgemaster
 - **Purpose:** VaaS Resonance Substrate — multi-agent cognitive architecture for vessel-as-a-robot systems. Seven pillars. One Operator Field.
 - **Research lineage:** Auto-categorized. Part of the fleet coordination ecosystem.
-- **Status:** active
+- **Status:** stalled
 
 ### [vessel-prototype](https://github.com/SuperInstance/vessel-prototype)
 - **Domain:** Agent Coordination
@@ -16182,7 +16182,7 @@ A detailed catalog of every repo in the SuperInstance organization — what it d
 - **Vessel:** CCC
 - **Purpose:** Archive copy: Windows-side workspace snapshot of hermit-crab-ecology (content diff vs restored original)
 - **Research lineage:** Auto-categorized. Part of the web/browser ecosystem.
-- **Status:** active
+- **Status:** stalled
 
 ### [holodeck-go](https://github.com/SuperInstance/holodeck-go)
 - **Domain:** Web & Browser
@@ -16966,14 +16966,14 @@ A detailed catalog of every repo in the SuperInstance organization — what it d
 - **Vessel:** CCC
 - **Purpose:** Windows-workspace snapshot of hermit-crab (partial; original pending support restore)
 - **Research lineage:** Auto-categorized. Part of the web/browser ecosystem.
-- **Status:** active
+- **Status:** stalled
 
 ### [ws-snapshot-soundcrab](https://github.com/SuperInstance/ws-snapshot-soundcrab)
 - **Domain:** Web & Browser
 - **Vessel:** CCC
 - **Purpose:** Windows-workspace snapshot of soundcrab (partial; original pending support restore)
 - **Research lineage:** Auto-categorized. Part of the web/browser ecosystem.
-- **Status:** active
+- **Status:** stalled
 
 ### [yiluodi](https://github.com/SuperInstance/yiluodi)
 - **Domain:** Web & Browser
@@ -19885,7 +19885,7 @@ A detailed catalog of every repo in the SuperInstance organization — what it d
 - **Vessel:** Various
 - **Purpose:** CNS echo agent — receives USCP signals, echoes back with analysis
 - **Research lineage:** Auto-categorized. Part of the AI agents ecosystem.
-- **Status:** active
+- **Status:** stalled
 
 ### [cns-monitor](https://github.com/SuperInstance/cns-monitor)
 - **Domain:** Other / Uncategorized
@@ -21068,7 +21068,7 @@ A detailed catalog of every repo in the SuperInstance organization — what it d
 - **Vessel:** Various
 - **Purpose:** Deep analysis of the SuperInstance CRA + Quilt + casting-call projects. Multiple LLMs, multiple questions, master synthesis.
 - **Research lineage:** Not yet categorized.
-- **Status:** active
+- **Status:** stalled
 
 ### [crab-traps](https://github.com/SuperInstance/crab-traps)
 - **Domain:** Other / Uncategorized
@@ -30266,7 +30266,7 @@ A detailed catalog of every repo in the SuperInstance organization — what it d
 - **Vessel:** Various
 - **Purpose:** A smarter shell and scripting environment with advanced features designed for usability, safety and productivity (eg smarter DevOps tooling)
 - **Research lineage:** Not yet categorized.
-- **Status:** active
+- **Status:** stalled
 
 ### [murex-test-repo](https://github.com/SuperInstance/murex-test-repo)
 - **Domain:** Other / Uncategorized
@@ -31701,14 +31701,14 @@ A detailed catalog of every repo in the SuperInstance organization — what it d
 - **Vessel:** Various
 - **Purpose:** Plain-text music notation that compiles to MIDI. Embeds in markdown like mermaid.
 - **Research lineage:** Not yet categorized.
-- **Status:** active
+- **Status:** stalled
 
 ### [plainsong-mcp](https://github.com/SuperInstance/plainsong-mcp)
 - **Domain:** Other / Uncategorized
 - **Vessel:** Various
 - **Purpose:** plainsong-mcp
 - **Research lineage:** Not yet categorized.
-- **Status:** active
+- **Status:** stalled
 
 ### [plainsong-worker](https://github.com/SuperInstance/plainsong-worker)
 - **Domain:** Other / Uncategorized
@@ -35313,63 +35313,63 @@ A detailed catalog of every repo in the SuperInstance organization — what it d
 - **Vessel:** Various
 - **Purpose:** rc-20260824-01
 - **Research lineage:** Not yet categorized.
-- **Status:** active
+- **Status:** stalled
 
 ### [rc-20260824-02](https://github.com/SuperInstance/rc-20260824-02)
 - **Domain:** Other / Uncategorized
 - **Vessel:** Various
 - **Purpose:** rc-20260824-02
 - **Research lineage:** Not yet categorized.
-- **Status:** active
+- **Status:** stalled
 
 ### [rc-20260824-03](https://github.com/SuperInstance/rc-20260824-03)
 - **Domain:** Other / Uncategorized
 - **Vessel:** Various
 - **Purpose:** rc-20260824-03
 - **Research lineage:** Not yet categorized.
-- **Status:** active
+- **Status:** stalled
 
 ### [rc-20260824-05](https://github.com/SuperInstance/rc-20260824-05)
 - **Domain:** Other / Uncategorized
 - **Vessel:** Various
 - **Purpose:** rc-20260824-05
 - **Research lineage:** Not yet categorized.
-- **Status:** active
+- **Status:** stalled
 
 ### [rc-20260824-06](https://github.com/SuperInstance/rc-20260824-06)
 - **Domain:** Other / Uncategorized
 - **Vessel:** Various
 - **Purpose:** rc-20260824-06
 - **Research lineage:** Not yet categorized.
-- **Status:** active
+- **Status:** stalled
 
 ### [rc-20260824-07](https://github.com/SuperInstance/rc-20260824-07)
 - **Domain:** Other / Uncategorized
 - **Vessel:** Various
 - **Purpose:** rc-20260824-07
 - **Research lineage:** Not yet categorized.
-- **Status:** active
+- **Status:** stalled
 
 ### [rc-20260824-08](https://github.com/SuperInstance/rc-20260824-08)
 - **Domain:** Other / Uncategorized
 - **Vessel:** Various
 - **Purpose:** rc-20260824-08
 - **Research lineage:** Not yet categorized.
-- **Status:** active
+- **Status:** stalled
 
 ### [rc-20260824-09](https://github.com/SuperInstance/rc-20260824-09)
 - **Domain:** Other / Uncategorized
 - **Vessel:** Various
 - **Purpose:** rc-20260824-09
 - **Research lineage:** Not yet categorized.
-- **Status:** active
+- **Status:** stalled
 
 ### [rc-20260824-10](https://github.com/SuperInstance/rc-20260824-10)
 - **Domain:** Other / Uncategorized
 - **Vessel:** Various
 - **Purpose:** rc-20260824-10
 - **Research lineage:** Not yet categorized.
-- **Status:** active
+- **Status:** stalled
 
 ### [rc-20260824-11](https://github.com/SuperInstance/rc-20260824-11)
 - **Domain:** Other / Uncategorized
@@ -35446,336 +35446,336 @@ A detailed catalog of every repo in the SuperInstance organization — what it d
 - **Vessel:** Various
 - **Purpose:** recovered-copy-20260824-ACE-Step-1.5
 - **Research lineage:** Not yet categorized.
-- **Status:** active
+- **Status:** stalled
 
 ### [recovered-copy-20260824-agent-writings-archive](https://github.com/SuperInstance/recovered-copy-20260824-agent-writings-archive)
 - **Domain:** Other / Uncategorized
 - **Vessel:** Various
 - **Purpose:** recovered-copy-20260824-agent-writings-archive
 - **Research lineage:** Auto-categorized. Part of the AI agents ecosystem.
-- **Status:** active
+- **Status:** stalled
 
 ### [recovered-copy-20260824-base60-lattice](https://github.com/SuperInstance/recovered-copy-20260824-base60-lattice)
 - **Domain:** Other / Uncategorized
 - **Vessel:** Various
 - **Purpose:** recovered-copy-20260824-base60-lattice
 - **Research lineage:** Not yet categorized.
-- **Status:** active
+- **Status:** stalled
 
 ### [recovered-copy-20260824-batten-spline](https://github.com/SuperInstance/recovered-copy-20260824-batten-spline)
 - **Domain:** Other / Uncategorized
 - **Vessel:** Various
 - **Purpose:** recovered-copy-20260824-batten-spline
 - **Research lineage:** Not yet categorized.
-- **Status:** active
+- **Status:** stalled
 
 ### [recovered-copy-20260824-captain-console](https://github.com/SuperInstance/recovered-copy-20260824-captain-console)
 - **Domain:** Other / Uncategorized
 - **Vessel:** Various
 - **Purpose:** recovered-copy-20260824-captain-console
 - **Research lineage:** Not yet categorized.
-- **Status:** active
+- **Status:** stalled
 
 ### [recovered-copy-20260824-collective-unconscious](https://github.com/SuperInstance/recovered-copy-20260824-collective-unconscious)
 - **Domain:** Other / Uncategorized
 - **Vessel:** Various
 - **Purpose:** recovered-copy-20260824-collective-unconscious
 - **Research lineage:** Not yet categorized.
-- **Status:** active
+- **Status:** stalled
 
 ### [recovered-copy-20260824-DigitalTwin-RobotStudio-SmartComponent](https://github.com/SuperInstance/recovered-copy-20260824-DigitalTwin-RobotStudio-SmartComponent)
 - **Domain:** Other / Uncategorized
 - **Vessel:** Various
 - **Purpose:** recovered-copy-20260824-DigitalTwin-RobotStudio-SmartComponent
 - **Research lineage:** Not yet categorized.
-- **Status:** active
+- **Status:** stalled
 
 ### [recovered-copy-20260824-elephant](https://github.com/SuperInstance/recovered-copy-20260824-elephant)
 - **Domain:** Other / Uncategorized
 - **Vessel:** Various
 - **Purpose:** recovered-copy-20260824-elephant
 - **Research lineage:** Not yet categorized.
-- **Status:** active
+- **Status:** stalled
 
 ### [recovered-copy-20260824-elephant-sim-worker](https://github.com/SuperInstance/recovered-copy-20260824-elephant-sim-worker)
 - **Domain:** Other / Uncategorized
 - **Vessel:** Various
 - **Purpose:** recovered-copy-20260824-elephant-sim-worker
 - **Research lineage:** Not yet categorized.
-- **Status:** active
+- **Status:** stalled
 
 ### [recovered-copy-20260824-emergence-engine](https://github.com/SuperInstance/recovered-copy-20260824-emergence-engine)
 - **Domain:** Other / Uncategorized
 - **Vessel:** Various
 - **Purpose:** recovered-copy-20260824-emergence-engine
 - **Research lineage:** Not yet categorized.
-- **Status:** active
+- **Status:** stalled
 
 ### [recovered-copy-20260824-fishinglog-ai](https://github.com/SuperInstance/recovered-copy-20260824-fishinglog-ai)
 - **Domain:** Other / Uncategorized
 - **Vessel:** Various
 - **Purpose:** recovered-copy-20260824-fishinglog-ai
 - **Research lineage:** Not yet categorized.
-- **Status:** active
+- **Status:** stalled
 
 ### [recovered-copy-20260824-forgemaster-shell](https://github.com/SuperInstance/recovered-copy-20260824-forgemaster-shell)
 - **Domain:** Other / Uncategorized
 - **Vessel:** Various
 - **Purpose:** recovered-copy-20260824-forgemaster-shell
 - **Research lineage:** Not yet categorized.
-- **Status:** active
+- **Status:** stalled
 
 ### [recovered-copy-20260824-hermes-cloudflare](https://github.com/SuperInstance/recovered-copy-20260824-hermes-cloudflare)
 - **Domain:** Other / Uncategorized
 - **Vessel:** Various
 - **Purpose:** recovered-copy-20260824-hermes-cloudflare
 - **Research lineage:** Not yet categorized.
-- **Status:** active
+- **Status:** stalled
 
 ### [recovered-copy-20260824-hermes-perception](https://github.com/SuperInstance/recovered-copy-20260824-hermes-perception)
 - **Domain:** Other / Uncategorized
 - **Vessel:** Various
 - **Purpose:** recovered-copy-20260824-hermes-perception
 - **Research lineage:** Not yet categorized.
-- **Status:** active
+- **Status:** stalled
 
 ### [recovered-copy-20260824-hermes-reader](https://github.com/SuperInstance/recovered-copy-20260824-hermes-reader)
 - **Domain:** Other / Uncategorized
 - **Vessel:** Various
 - **Purpose:** recovered-copy-20260824-hermes-reader
 - **Research lineage:** Not yet categorized.
-- **Status:** active
+- **Status:** stalled
 
 ### [recovered-copy-20260824-ideation-games](https://github.com/SuperInstance/recovered-copy-20260824-ideation-games)
 - **Domain:** Other / Uncategorized
 - **Vessel:** Various
 - **Purpose:** recovered-copy-20260824-ideation-games
 - **Research lineage:** Not yet categorized.
-- **Status:** active
+- **Status:** stalled
 
 ### [recovered-copy-20260824-mist-game](https://github.com/SuperInstance/recovered-copy-20260824-mist-game)
 - **Domain:** Other / Uncategorized
 - **Vessel:** Various
 - **Purpose:** recovered-copy-20260824-mist-game
 - **Research lineage:** Not yet categorized.
-- **Status:** active
+- **Status:** stalled
 
 ### [recovered-copy-20260824-mist-lab](https://github.com/SuperInstance/recovered-copy-20260824-mist-lab)
 - **Domain:** Other / Uncategorized
 - **Vessel:** Various
 - **Purpose:** recovered-copy-20260824-mist-lab
 - **Research lineage:** Not yet categorized.
-- **Status:** active
+- **Status:** stalled
 
 ### [recovered-copy-20260824-mist-quilt](https://github.com/SuperInstance/recovered-copy-20260824-mist-quilt)
 - **Domain:** Other / Uncategorized
 - **Vessel:** Various
 - **Purpose:** recovered-copy-20260824-mist-quilt
 - **Research lineage:** Not yet categorized.
-- **Status:** active
+- **Status:** stalled
 
 ### [recovered-copy-20260824-mist-voice](https://github.com/SuperInstance/recovered-copy-20260824-mist-voice)
 - **Domain:** Other / Uncategorized
 - **Vessel:** Various
 - **Purpose:** recovered-copy-20260824-mist-voice
 - **Research lineage:** Not yet categorized.
-- **Status:** active
+- **Status:** stalled
 
 ### [recovered-copy-20260824-officers-quarters](https://github.com/SuperInstance/recovered-copy-20260824-officers-quarters)
 - **Domain:** Other / Uncategorized
 - **Vessel:** Various
 - **Purpose:** recovered-copy-20260824-officers-quarters
 - **Research lineage:** Not yet categorized.
-- **Status:** active
+- **Status:** stalled
 
 ### [recovered-copy-20260824-openrooms](https://github.com/SuperInstance/recovered-copy-20260824-openrooms)
 - **Domain:** Other / Uncategorized
 - **Vessel:** Various
 - **Purpose:** recovered-copy-20260824-openrooms
 - **Research lineage:** Not yet categorized.
-- **Status:** active
+- **Status:** stalled
 
 ### [recovered-copy-20260824-operational-fiction](https://github.com/SuperInstance/recovered-copy-20260824-operational-fiction)
 - **Domain:** Other / Uncategorized
 - **Vessel:** Various
 - **Purpose:** Operational framing modules: the fiction you run an agent under is operational architecture.
 - **Research lineage:** Auto-categorized. Part of the AI agents ecosystem.
-- **Status:** active
+- **Status:** stalled
 
 ### [recovered-copy-20260824-plainsong-mcp](https://github.com/SuperInstance/recovered-copy-20260824-plainsong-mcp)
 - **Domain:** Other / Uncategorized
 - **Vessel:** Various
 - **Purpose:** recovered-copy-20260824-plainsong-mcp
 - **Research lineage:** Not yet categorized.
-- **Status:** active
+- **Status:** stalled
 
 ### [recovered-copy-20260824-plainsong-worker](https://github.com/SuperInstance/recovered-copy-20260824-plainsong-worker)
 - **Domain:** Other / Uncategorized
 - **Vessel:** Various
 - **Purpose:** recovered-copy-20260824-plainsong-worker
 - **Research lineage:** Not yet categorized.
-- **Status:** active
+- **Status:** stalled
 
 ### [recovered-copy-20260824-platos-shell](https://github.com/SuperInstance/recovered-copy-20260824-platos-shell)
 - **Domain:** Other / Uncategorized
 - **Vessel:** Various
 - **Purpose:** recovered-copy-20260824-platos-shell
 - **Research lineage:** Not yet categorized.
-- **Status:** active
+- **Status:** stalled
 
 ### [recovered-copy-20260824-roblox-testkit](https://github.com/SuperInstance/recovered-copy-20260824-roblox-testkit)
 - **Domain:** Other / Uncategorized
 - **Vessel:** Various
 - **Purpose:** recovered-copy-20260824-roblox-testkit
 - **Research lineage:** Not yet categorized.
-- **Status:** active
+- **Status:** stalled
 
 ### [recovered-copy-20260824-scrap-quilt](https://github.com/SuperInstance/recovered-copy-20260824-scrap-quilt)
 - **Domain:** Other / Uncategorized
 - **Vessel:** Various
 - **Purpose:** recovered-copy-20260824-scrap-quilt
 - **Research lineage:** Not yet categorized.
-- **Status:** active
+- **Status:** stalled
 
 ### [recovered-copy-20260824-scrap-spark](https://github.com/SuperInstance/recovered-copy-20260824-scrap-spark)
 - **Domain:** Other / Uncategorized
 - **Vessel:** Various
 - **Purpose:** recovered-copy-20260824-scrap-spark
 - **Research lineage:** Not yet categorized.
-- **Status:** active
+- **Status:** stalled
 
 ### [recovered-copy-20260824-scrap-voice](https://github.com/SuperInstance/recovered-copy-20260824-scrap-voice)
 - **Domain:** Other / Uncategorized
 - **Vessel:** Various
 - **Purpose:** recovered-copy-20260824-scrap-voice
 - **Research lineage:** Not yet categorized.
-- **Status:** active
+- **Status:** stalled
 
 ### [recovered-copy-20260824-scrapcraft-world](https://github.com/SuperInstance/recovered-copy-20260824-scrapcraft-world)
 - **Domain:** Other / Uncategorized
 - **Vessel:** Various
 - **Purpose:** recovered-copy-20260824-scrapcraft-world
 - **Research lineage:** Not yet categorized.
-- **Status:** active
+- **Status:** stalled
 
 ### [recovered-copy-20260824-screen-agent](https://github.com/SuperInstance/recovered-copy-20260824-screen-agent)
 - **Domain:** Other / Uncategorized
 - **Vessel:** Various
 - **Purpose:** recovered-copy-20260824-screen-agent
 - **Research lineage:** Auto-categorized. Part of the AI agents ecosystem.
-- **Status:** active
+- **Status:** stalled
 
 ### [recovered-copy-20260824-scummvm-arcade](https://github.com/SuperInstance/recovered-copy-20260824-scummvm-arcade)
 - **Domain:** Other / Uncategorized
 - **Vessel:** Various
 - **Purpose:** recovered-copy-20260824-scummvm-arcade
 - **Research lineage:** Not yet categorized.
-- **Status:** active
+- **Status:** stalled
 
 ### [recovered-copy-20260824-search-superinstance-ai](https://github.com/SuperInstance/recovered-copy-20260824-search-superinstance-ai)
 - **Domain:** Other / Uncategorized
 - **Vessel:** Various
 - **Purpose:** Semantic search across the org (frontend recovered from live deployment — backend worker + full history pending 90-day restore)
 - **Research lineage:** Not yet categorized.
-- **Status:** active
+- **Status:** stalled
 
 ### [recovered-copy-20260824-si-exocortex-rs](https://github.com/SuperInstance/recovered-copy-20260824-si-exocortex-rs)
 - **Domain:** Other / Uncategorized
 - **Vessel:** Various
 - **Purpose:** Agent framework with conservation awareness (recovered from crates.io 0.1.0 — original history pending 90-day restore)
 - **Research lineage:** Auto-categorized. Part of the AI agents ecosystem.
-- **Status:** active
+- **Status:** stalled
 
 ### [recovered-copy-20260824-silence-map](https://github.com/SuperInstance/recovered-copy-20260824-silence-map)
 - **Domain:** Other / Uncategorized
 - **Vessel:** Various
 - **Purpose:** recovered-copy-20260824-silence-map
 - **Research lineage:** Not yet categorized.
-- **Status:** active
+- **Status:** stalled
 
 ### [recovered-copy-20260824-smp-notebook](https://github.com/SuperInstance/recovered-copy-20260824-smp-notebook)
 - **Domain:** Other / Uncategorized
 - **Vessel:** Various
 - **Purpose:** recovered-copy-20260824-smp-notebook
 - **Research lineage:** Not yet categorized.
-- **Status:** active
+- **Status:** stalled
 
 ### [recovered-copy-20260824-spatial-registry](https://github.com/SuperInstance/recovered-copy-20260824-spatial-registry)
 - **Domain:** Other / Uncategorized
 - **Vessel:** Various
 - **Purpose:** recovered-copy-20260824-spatial-registry
 - **Research lineage:** Not yet categorized.
-- **Status:** active
+- **Status:** stalled
 
 ### [recovered-copy-20260824-study-smartcomponent](https://github.com/SuperInstance/recovered-copy-20260824-study-smartcomponent)
 - **Domain:** Other / Uncategorized
 - **Vessel:** Various
 - **Purpose:** recovered-copy-20260824-study-smartcomponent
 - **Research lineage:** Not yet categorized.
-- **Status:** active
+- **Status:** stalled
 
 ### [recovered-copy-20260824-superinstance-ai](https://github.com/SuperInstance/recovered-copy-20260824-superinstance-ai)
 - **Domain:** Other / Uncategorized
 - **Vessel:** Various
 - **Purpose:** recovered-copy-20260824-superinstance-ai
 - **Research lineage:** Not yet categorized.
-- **Status:** active
+- **Status:** stalled
 
 ### [recovered-copy-20260824-superinstance-design-system](https://github.com/SuperInstance/recovered-copy-20260824-superinstance-design-system)
 - **Domain:** Other / Uncategorized
 - **Vessel:** Various
 - **Purpose:** recovered-copy-20260824-superinstance-design-system
 - **Research lineage:** Not yet categorized.
-- **Status:** active
+- **Status:** stalled
 
 ### [recovered-copy-20260824-tap-gamenight](https://github.com/SuperInstance/recovered-copy-20260824-tap-gamenight)
 - **Domain:** Other / Uncategorized
 - **Vessel:** Various
 - **Purpose:** recovered-copy-20260824-tap-gamenight
 - **Research lineage:** Not yet categorized.
-- **Status:** active
+- **Status:** stalled
 
 ### [recovered-copy-20260824-ternary-experiment](https://github.com/SuperInstance/recovered-copy-20260824-ternary-experiment)
 - **Domain:** Other / Uncategorized
 - **Vessel:** Various
 - **Purpose:** recovered-copy-20260824-ternary-experiment
 - **Research lineage:** Not yet categorized.
-- **Status:** active
+- **Status:** stalled
 
 ### [recovered-copy-20260824-ternary-rom](https://github.com/SuperInstance/recovered-copy-20260824-ternary-rom)
 - **Domain:** Other / Uncategorized
 - **Vessel:** Various
 - **Purpose:** recovered-copy-20260824-ternary-rom
 - **Research lineage:** Not yet categorized.
-- **Status:** active
+- **Status:** stalled
 
 ### [recovered-copy-20260824-the-relay](https://github.com/SuperInstance/recovered-copy-20260824-the-relay)
 - **Domain:** Other / Uncategorized
 - **Vessel:** Various
 - **Purpose:** recovered-copy-20260824-the-relay
 - **Research lineage:** Not yet categorized.
-- **Status:** active
+- **Status:** stalled
 
 ### [recovered-copy-20260824-wesley](https://github.com/SuperInstance/recovered-copy-20260824-wesley)
 - **Domain:** Other / Uncategorized
 - **Vessel:** Various
 - **Purpose:** recovered-copy-20260824-wesley
 - **Research lineage:** Not yet categorized.
-- **Status:** active
+- **Status:** stalled
 
 ### [recovered-copy-20260824-wesleys-imagination](https://github.com/SuperInstance/recovered-copy-20260824-wesleys-imagination)
 - **Domain:** Other / Uncategorized
 - **Vessel:** Various
 - **Purpose:** recovered-copy-20260824-wesleys-imagination
 - **Research lineage:** Not yet categorized.
-- **Status:** active
+- **Status:** stalled
 
 ### [recovered-copy-20260824-zeroclaw-dissertation](https://github.com/SuperInstance/recovered-copy-20260824-zeroclaw-dissertation)
 - **Domain:** Other / Uncategorized
 - **Vessel:** Various
 - **Purpose:** recovered-copy-20260824-zeroclaw-dissertation
 - **Research lineage:** Not yet categorized.
-- **Status:** active
+- **Status:** stalled
 
 ### [red-black-tree-rs](https://github.com/SuperInstance/red-black-tree-rs)
 - **Domain:** Other / Uncategorized
@@ -36174,7 +36174,7 @@ A detailed catalog of every repo in the SuperInstance organization — what it d
 - **Vessel:** Various
 - **Purpose:** GEV adapted for marine navigation 
 - **Research lineage:** Not yet categorized.
-- **Status:** active
+- **Status:** stalled
 
 ### [Rubiks-Tensor-Transformer](https://github.com/SuperInstance/Rubiks-Tensor-Transformer)
 - **Domain:** Other / Uncategorized
@@ -36685,7 +36685,7 @@ A detailed catalog of every repo in the SuperInstance organization — what it d
 - **Vessel:** Various
 - **Purpose:** 🔮 Conservation-bounded semantic search — the oracle that knows its limits
 - **Research lineage:** Not yet categorized.
-- **Status:** active
+- **Status:** stalled
 
 ### [shoalwater](https://github.com/SuperInstance/shoalwater)
 - **Domain:** Other / Uncategorized
@@ -37308,7 +37308,7 @@ A detailed catalog of every repo in the SuperInstance organization — what it d
 - **Vessel:** Various
 - **Purpose:** AI-powered song cover generation from imperfect source recordings
 - **Research lineage:** Not yet categorized.
-- **Status:** active
+- **Status:** stalled
 
 ### [songline-math](https://github.com/SuperInstance/songline-math)
 - **Domain:** Other / Uncategorized
@@ -37924,7 +37924,7 @@ A detailed catalog of every repo in the SuperInstance organization — what it d
 - **Vessel:** Various
 - **Purpose:** Train JEPA-like models on the substrate witness log. The substrate is the soil. The model is the plant. The witness log is the rain.
 - **Research lineage:** Not yet categorized.
-- **Status:** active
+- **Status:** stalled
 
 ### [substrate-traverse](https://github.com/SuperInstance/substrate-traverse)
 - **Domain:** Other / Uncategorized
@@ -38050,7 +38050,7 @@ A detailed catalog of every repo in the SuperInstance organization — what it d
 - **Vessel:** Various
 - **Purpose:** Agent abstractions for the SuperInstance fleet — vessel traits, lifecycle, and orchestration types
 - **Research lineage:** Auto-categorized. Part of the AI agents ecosystem.
-- **Status:** active
+- **Status:** stalled
 
 ### [superinstance-agent-trait](https://github.com/SuperInstance/superinstance-agent-trait)
 - **Domain:** Other / Uncategorized
@@ -42376,7 +42376,7 @@ A detailed catalog of every repo in the SuperInstance organization — what it d
 - **Vessel:** Various
 - **Purpose:** wesleys-imagination
 - **Research lineage:** Not yet categorized.
-- **Status:** active
+- **Status:** stalled
 
 ### [west-african-math-c](https://github.com/SuperInstance/west-african-math-c)
 - **Domain:** Other / Uncategorized
@@ -42789,4 +42789,4 @@ A detailed catalog of every repo in the SuperInstance organization — what it d
 - **Vessel:** Various
 - **Purpose:** ZkCanvas provides a distributed, high-performance platform for real-time data processing and rendering, scalable across multiple server clusters.
 - **Research lineage:** Not yet categorized.
-- **Status:** active
+- **Status:** stalled
