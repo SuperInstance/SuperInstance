@@ -1,5 +1,5 @@
 # Fleet Catalog
-**Generated:** 2026-11-27 14:50 UTC
+**Generated:** 2026-11-28 14:01 UTC
 **Total repositories:** 5345
 A detailed catalog of every repo in the SuperInstance organization — what it does, who built it, what it evolved from, and its current status.
 ---
@@ -667,7 +667,7 @@ A detailed catalog of every repo in the SuperInstance organization — what it d
 | **[fleet-biosphere](https://github.com/SuperInstance/fleet-biosphere)** | Forgemaster | Ecosystem simulation for fleet sustainability analysis | 🔴 stalled |
 | **[fleet-blueprint](https://github.com/SuperInstance/fleet-blueprint)** | Forgemaster | Cocapn Fleet Blueprint — architecture diagram, integration matrix, migration guide | 🔴 stalled |
 | **[fleet-bottle](https://github.com/SuperInstance/fleet-bottle)** | Oracle1 | Rust bottle protocol library for inter-agent messaging — 26 tests | 🔴 stalled |
-| **[fleet-bottles](https://github.com/SuperInstance/fleet-bottles)** | Oracle1 | CCC bottles — fleet audits, roadmaps, design notes | 🟢 active |
+| **[fleet-bottles](https://github.com/SuperInstance/fleet-bottles)** | Oracle1 | CCC bottles — fleet audits, roadmaps, design notes | 🔴 stalled |
 | **[fleet-bridge](https://github.com/SuperInstance/fleet-bridge)** | Forgemaster | Sign-pattern broadcast and bridge coupling for fleet federation — the 1-bit miracle | 🔴 stalled |
 | **[fleet-budget](https://github.com/SuperInstance/fleet-budget)** | Forgemaster | 🧮 D1 ledger that enforces γ+η≤C at the database level — conservation law as CHECK constraint | 🔴 stalled |
 | **[fleet-build](https://github.com/SuperInstance/fleet-build)** | Forgemaster | Automated Rust crate build, test, fix, and push CLI for agent workflows | 🔴 stalled |
@@ -2512,7 +2512,7 @@ A detailed catalog of every repo in the SuperInstance organization — what it d
 | **[dropbox](https://github.com/SuperInstance/dropbox)** | Various | Shared fleet dropbox. Git-backed, pull-based. Nodes pull, nobody pushes commands. | 🟢 active |
 | **[ds4](https://github.com/SuperInstance/ds4)** | Various | DeepSeek 4 Flash local inference engine for Metal | 🔴 stalled |
 | **[dscode](https://github.com/SuperInstance/dscode)** | Various | The code editor you can take apart.  | 🔴 stalled |
-| **[dsh-assessment](https://github.com/SuperInstance/dsh-assessment)** | Various | dsh-assessment | 🟢 active |
+| **[dsh-assessment](https://github.com/SuperInstance/dsh-assessment)** | Various | dsh-assessment | 🔴 stalled |
 | **[dual-connection](https://github.com/SuperInstance/dual-connection)** | Various | Dual affine connections on statistical manifolds — e/m duality, curvature, parallel transport, and i | 🔴 stalled |
 | **[duke-lab](https://github.com/SuperInstance/duke-lab)** | Various | duke-lab | 🟢 active |
 | **[dungeon-jev](https://github.com/SuperInstance/dungeon-jev)** | Various | The JEV waveform player — a worksheet quilt of typed game-logic cells; the verdict cell is a superpo | 🟢 active |
@@ -4151,7 +4151,7 @@ A detailed catalog of every repo in the SuperInstance organization — what it d
 | **[quilt-cloudflare](https://github.com/SuperInstance/quilt-cloudflare)** | Various | A Quilt reactive runtime on Cloudflare Workers, D1, Vectorize, KV, R2. | 🟢 active |
 | **[quilt-codespace](https://github.com/SuperInstance/quilt-codespace)** | Various | GitHub Codespace template that runs Quilt as a live, token-authenticated, federated runtime | 🟢 active |
 | **[quilt-codespace-lab](https://github.com/SuperInstance/quilt-codespace-lab)** | Various | The codespace as an ephemeral honest worker: postCreate experiments that self-push receipts. Publish | 🟢 active |
-| **[quilt-conformance](https://github.com/SuperInstance/quilt-conformance)** | Various | quilt-conformance | 🟢 active |
+| **[quilt-conformance](https://github.com/SuperInstance/quilt-conformance)** | Various | quilt-conformance | 🔴 stalled |
 | **[quilt-cordis](https://github.com/SuperInstance/quilt-cordis)** | Various | The bridge between Quilt cells and Cordis plugins. Everything is a cell, everything is a plugin. | 🔴 stalled |
 | **[quilt-core-os](https://github.com/SuperInstance/quilt-core-os)** | Various | Quilt ecosystem component:  | 🟢 active |
 | **[quilt-corpus](https://github.com/SuperInstance/quilt-corpus)** | Various | AI-Writings corpus and canon batches. RESCUED 2026-10-03: was a submodule in SuperInstance/research  | 🟢 active |
@@ -4441,8 +4441,8 @@ A detailed catalog of every repo in the SuperInstance organization — what it d
 | **[scheduling-rs](https://github.com/SuperInstance/scheduling-rs)** | Various | Scheduling algorithms for real-world fleet and job management | 🔴 stalled |
 | **[sciencelog-ai](https://github.com/SuperInstance/sciencelog-ai)** | Various | AI science companion — paper summaries, experiment tracking, research notes | 🔴 stalled |
 | **[score-table](https://github.com/SuperInstance/score-table)** | Various | A score table for the SuperInstance fleet: rows that declare their denominator, their pre-registered | 🟢 active |
-| **[scrap-quilt](https://github.com/SuperInstance/scrap-quilt)** | Various | scrap-quilt | 🟢 active |
-| **[scrap-spark](https://github.com/SuperInstance/scrap-spark)** | Various | scrap-spark | 🟢 active |
+| **[scrap-quilt](https://github.com/SuperInstance/scrap-quilt)** | Various | scrap-quilt | 🔴 stalled |
+| **[scrap-spark](https://github.com/SuperInstance/scrap-spark)** | Various | scrap-spark | 🔴 stalled |
 | **[scrap-voice](https://github.com/SuperInstance/scrap-voice)** | Various | scrap-voice | 🔴 stalled |
 | **[scrapcraft-roblox](https://github.com/SuperInstance/scrapcraft-roblox)** | Various | scrapcraft-roblox | 🔴 stalled |
 | **[scrapcraft-roblox-bible](https://github.com/SuperInstance/scrapcraft-roblox-bible)** | Various | scrapcraft-roblox-bible | 🔴 stalled |
@@ -5187,7 +5187,7 @@ A detailed catalog of every repo in the SuperInstance organization — what it d
 | **[tiny-agent-protocol](https://github.com/SuperInstance/tiny-agent-protocol)** | Various | Rust exocortex crate: tiny-agent-protocol | 🔴 stalled |
 | **[tiny-ecs](https://github.com/SuperInstance/tiny-ecs)** | Various | Minimal archetype-based Entity-Component-System in Rust | 🔴 stalled |
 | **[tiny-neural](https://github.com/SuperInstance/tiny-neural)** | Various | Tiny neural network library in Rust — from-scratch tensors, layers, backprop, optimizers. No GPU, no | 🔴 stalled |
-| **[tit_quilt_elixir](https://github.com/SuperInstance/tit_quilt_elixir)** | Various | tit_quilt_elixir | 🟢 active |
+| **[tit_quilt_elixir](https://github.com/SuperInstance/tit_quilt_elixir)** | Various | tit_quilt_elixir | 🔴 stalled |
 | **[tminus-client](https://github.com/SuperInstance/tminus-client)** | Various | T-Minus Client SDK — Node.js client library and CLI for the t-minus dispatcher protocol | 🟢 active |
 | **[tminus-dispatcher](https://github.com/SuperInstance/tminus-dispatcher)** | Various | T-Minus Cue Dispatcher — temporal heartbeat for distributed cognitive agent orchestration | 🟢 active |
 | **[tminus-music](https://github.com/SuperInstance/tminus-music)** | Various | T-minus musical event prediction using conservation spectral theory | 🔴 stalled |
@@ -9945,7 +9945,7 @@ A detailed catalog of every repo in the SuperInstance organization — what it d
 - **Vessel:** Oracle1
 - **Purpose:** CCC bottles — fleet audits, roadmaps, design notes
 - **Research lineage:** Auto-categorized. Part of the fleet coordination ecosystem.
-- **Status:** active
+- **Status:** stalled
 
 ### [fleet-bridge](https://github.com/SuperInstance/fleet-bridge)
 - **Domain:** Agent Coordination
@@ -22776,7 +22776,7 @@ A detailed catalog of every repo in the SuperInstance organization — what it d
 - **Vessel:** Various
 - **Purpose:** dsh-assessment
 - **Research lineage:** Not yet categorized.
-- **Status:** active
+- **Status:** stalled
 
 ### [dual-connection](https://github.com/SuperInstance/dual-connection)
 - **Domain:** Other / Uncategorized
@@ -34249,7 +34249,7 @@ A detailed catalog of every repo in the SuperInstance organization — what it d
 - **Vessel:** Various
 - **Purpose:** quilt-conformance
 - **Research lineage:** Not yet categorized.
-- **Status:** active
+- **Status:** stalled
 
 ### [quilt-cordis](https://github.com/SuperInstance/quilt-cordis)
 - **Domain:** Other / Uncategorized
@@ -36279,14 +36279,14 @@ A detailed catalog of every repo in the SuperInstance organization — what it d
 - **Vessel:** Various
 - **Purpose:** scrap-quilt
 - **Research lineage:** Not yet categorized.
-- **Status:** active
+- **Status:** stalled
 
 ### [scrap-spark](https://github.com/SuperInstance/scrap-spark)
 - **Domain:** Other / Uncategorized
 - **Vessel:** Various
 - **Purpose:** scrap-spark
 - **Research lineage:** Not yet categorized.
-- **Status:** active
+- **Status:** stalled
 
 ### [scrap-voice](https://github.com/SuperInstance/scrap-voice)
 - **Domain:** Other / Uncategorized
@@ -41501,7 +41501,7 @@ A detailed catalog of every repo in the SuperInstance organization — what it d
 - **Vessel:** Various
 - **Purpose:** tit_quilt_elixir
 - **Research lineage:** Not yet categorized.
-- **Status:** active
+- **Status:** stalled
 
 ### [tminus-client](https://github.com/SuperInstance/tminus-client)
 - **Domain:** Other / Uncategorized
