@@ -1,5 +1,5 @@
 # Fleet Catalog
-**Generated:** 2026-11-28 14:01 UTC
+**Generated:** 2026-11-29 14:04 UTC
 **Total repositories:** 5345
 A detailed catalog of every repo in the SuperInstance organization — what it does, who built it, what it evolved from, and its current status.
 ---
@@ -714,7 +714,7 @@ A detailed catalog of every repo in the SuperInstance organization — what it d
 | **[fleet-diary](https://github.com/SuperInstance/fleet-diary)** | Forgemaster | Automated daily log of all fleet activity and changes | 🔴 stalled |
 | **[fleet-diff](https://github.com/SuperInstance/fleet-diff)** | Forgemaster | Compare any two vessel versions side-by-side | 🔴 stalled |
 | **[fleet-diffrhythm-connector](https://github.com/SuperInstance/fleet-diffrhythm-connector)** | Forgemaster | Bridge between fleet MIDI and DiffRhythm full song generation | 🔴 stalled |
-| **[fleet-discovery](https://github.com/SuperInstance/fleet-discovery)** | Forgemaster | Automated falsification-driven research engine — the Discovery Wheel | 🟢 active |
+| **[fleet-discovery](https://github.com/SuperInstance/fleet-discovery)** | Forgemaster | Automated falsification-driven research engine — the Discovery Wheel | 🔴 stalled |
 | **[fleet-djinn](https://github.com/SuperInstance/fleet-djinn)** | Forgemaster | Wish-based fleet interaction — describe what you want, fleet builds it | 🔴 stalled |
 | **[fleet-dreamcatcher](https://github.com/SuperInstance/fleet-dreamcatcher)** | Forgemaster | Capture and analyze fleet emergent patterns during idle | 🔴 stalled |
 | **[fleet-ecology](https://github.com/SuperInstance/fleet-ecology)** | Forgemaster | Multi-fleet ecology simulator: resource competition, predator-prey dynamics, symbiosis | 🔴 stalled |
@@ -1810,7 +1810,7 @@ A detailed catalog of every repo in the SuperInstance organization — what it d
 | **[agent-whisper](https://github.com/SuperInstance/agent-whisper)** | Various | Encrypted inter-agent private communication channel | 🔴 stalled |
 | **[agent-workspace-template](https://github.com/SuperInstance/agent-workspace-template)** | Various | Template repo: embed OpenCode, Claude Code, Aider, Crush, Codex CLI into a GitHub Codespace for agen | 🔴 stalled |
 | **[agent-writings-archive](https://github.com/SuperInstance/agent-writings-archive)** | Various | agent-writings-archive | 🔴 stalled |
-| **[AgentCompute](https://github.com/SuperInstance/AgentCompute)** | Various | Thin agent-facing CLI over the quilt MCP server: serve sheets, list cells, call capabilities. Stdlib | 🟢 active |
+| **[AgentCompute](https://github.com/SuperInstance/AgentCompute)** | Various | Thin agent-facing CLI over the quilt MCP server: serve sheets, list cells, call capabilities. Stdlib | 🔴 stalled |
 | **[AgentGossip](https://github.com/SuperInstance/AgentGossip)** | Various | AgentGossip is a distributed, real-time data processing engine that utilizes intelligent clustering  | 🟢 active |
 | **[agentic-compiler](https://github.com/SuperInstance/agentic-compiler)** | Various | Markdown-to-runtime agentic compilation — swarm deliberation, A/B experimentation, git-native evolut | 🔴 stalled |
 | **[agentmark](https://github.com/SuperInstance/agentmark)** | Various | Markdown for the AI era | 🔴 stalled |
@@ -2775,7 +2775,7 @@ A detailed catalog of every repo in the SuperInstance organization — what it d
 | **[git-coordination-protocol](https://github.com/SuperInstance/git-coordination-protocol)** | Various | Git IS the coordination protocol — branches as attempts, PRs as answers | 🔴 stalled |
 | **[git-graph-rs](https://github.com/SuperInstance/git-graph-rs)** | Various | Model git repositories as graphs for agent coordination | 🔴 stalled |
 | **[git-native-agents](https://github.com/SuperInstance/git-native-agents)** | Various | Multi-agent orchestration system using git primitives — commits, branches, tags, and notes instead o | 🔴 stalled |
-| **[git-native-mud](https://github.com/SuperInstance/git-native-mud)** | Various | 🔮 The repo IS the world. Commits ARE actions. Zero server MUD. | 🟢 active |
+| **[git-native-mud](https://github.com/SuperInstance/git-native-mud)** | Various | 🔮 The repo IS the world. Commits ARE actions. Zero server MUD. | 🔴 stalled |
 | **[git-pipeline](https://github.com/SuperInstance/git-pipeline)** | Various | Git-native CI/CD pipeline engine using only git primitives | 🔴 stalled |
 | **[git-remote-agent](https://github.com/SuperInstance/git-remote-agent)** | Various | Git remote helper for agent-native version control | 🔴 stalled |
 | **[git-storage](https://github.com/SuperInstance/git-storage)** | Various | 📦 Git-backed state management for web apps — auto-commit, time-travel, branch-aware. Any framework. | 🔴 stalled |
@@ -3691,7 +3691,7 @@ A detailed catalog of every repo in the SuperInstance organization — what it d
 | **[openshell-pythagorean48](https://github.com/SuperInstance/openshell-pythagorean48)** | Various | OpenShell wrapper re-exporting pythagorean48-codes (48-directional trust encoding) | 🔴 stalled |
 | **[opensmile](https://github.com/SuperInstance/opensmile)** | Various | The Munich Open-Source Large-Scale Multimedia Feature Extractor | 🔴 stalled |
 | **[opensmile-bridge](https://github.com/SuperInstance/opensmile-bridge)** | Various | Modular OpenSMILE bridge for fleet voice feature extraction. WebSocket server, MIDI CC mapping, I2I  | 🔴 stalled |
-| **[operational-fiction](https://github.com/SuperInstance/operational-fiction)** | Various | operational-fiction | 🟢 active |
+| **[operational-fiction](https://github.com/SuperInstance/operational-fiction)** | Various | operational-fiction | 🔴 stalled |
 | **[optimal-control](https://github.com/SuperInstance/optimal-control)** | Various | Optimal control in Rust. From LQR to HJB. | 🔴 stalled |
 | **[optimal-transport-agents-rs](https://github.com/SuperInstance/optimal-transport-agents-rs)** | Various | Wasserstein distance and optimal transport between agent distributions — Sinkhorn algorithm, JKO gra | 🔴 stalled |
 | **[optimal-transport-rs](https://github.com/SuperInstance/optimal-transport-rs)** | Various | Optimal transport theory for agent systems — Sinkhorn algorithm, Wasserstein distances, barycenters, | 🔴 stalled |
@@ -4188,7 +4188,7 @@ A detailed catalog of every repo in the SuperInstance organization — what it d
 | **[quilt-foundation](https://github.com/SuperInstance/quilt-foundation)** | Various | The 5-opcode Quilt VM. Foundation layer for cells, plugins, sheets, MUDs, TTRPGs, and the bay dance. | 🔴 stalled |
 | **[quilt-gan](https://github.com/SuperInstance/quilt-gan)** | Various | quilt-gan | 🟢 active |
 | **[quilt-gemini-worker](https://github.com/SuperInstance/quilt-gemini-worker)** | Various | Gemini 2.5 Flash as a substrate walker canon-worker — generates lores + probes via JEV schema | 🟢 active |
-| **[quilt-geometry](https://github.com/SuperInstance/quilt-geometry)** | Various | quilt-geometry | 🟢 active |
+| **[quilt-geometry](https://github.com/SuperInstance/quilt-geometry)** | Various | quilt-geometry | 🔴 stalled |
 | **[quilt-go](https://github.com/SuperInstance/quilt-go)** | Various | The Quilt cell-fabric runtime in Go — stdlib only, byte-exact FNV-1a 64-bit hash. Generated by a Cla | 🟢 active |
 | **[quilt-gpu-lab](https://github.com/SuperInstance/quilt-gpu-lab)** | Various | quilt-gpu-lab | 🟢 active |
 | **[quilt-gpu-lab-witness](https://github.com/SuperInstance/quilt-gpu-lab-witness)** | Various | WITNESS. 2026-10-03: I deleted play/quilt-gpu-lab (702MB) after my own precondition check printed ST | 🟢 active |
@@ -10274,7 +10274,7 @@ A detailed catalog of every repo in the SuperInstance organization — what it d
 - **Vessel:** Forgemaster
 - **Purpose:** Automated falsification-driven research engine — the Discovery Wheel
 - **Research lineage:** Auto-categorized. Part of the fleet coordination ecosystem.
-- **Status:** active
+- **Status:** stalled
 
 ### [fleet-djinn](https://github.com/SuperInstance/fleet-djinn)
 - **Domain:** Agent Coordination
@@ -17862,7 +17862,7 @@ A detailed catalog of every repo in the SuperInstance organization — what it d
 - **Vessel:** Various
 - **Purpose:** Thin agent-facing CLI over the quilt MCP server: serve sheets, list cells, call capabilities. Stdlib-only; tested against the real Rust binary.
 - **Research lineage:** Auto-categorized. Part of the AI agents ecosystem.
-- **Status:** active
+- **Status:** stalled
 
 ### [AgentGossip](https://github.com/SuperInstance/AgentGossip)
 - **Domain:** Other / Uncategorized
@@ -24617,7 +24617,7 @@ A detailed catalog of every repo in the SuperInstance organization — what it d
 - **Vessel:** Various
 - **Purpose:** 🔮 The repo IS the world. Commits ARE actions. Zero server MUD.
 - **Research lineage:** Not yet categorized.
-- **Status:** active
+- **Status:** stalled
 
 ### [git-pipeline](https://github.com/SuperInstance/git-pipeline)
 - **Domain:** Other / Uncategorized
@@ -31029,7 +31029,7 @@ A detailed catalog of every repo in the SuperInstance organization — what it d
 - **Vessel:** Various
 - **Purpose:** operational-fiction
 - **Research lineage:** Not yet categorized.
-- **Status:** active
+- **Status:** stalled
 
 ### [optimal-control](https://github.com/SuperInstance/optimal-control)
 - **Domain:** Other / Uncategorized
@@ -34508,7 +34508,7 @@ A detailed catalog of every repo in the SuperInstance organization — what it d
 - **Vessel:** Various
 - **Purpose:** quilt-geometry
 - **Research lineage:** Not yet categorized.
-- **Status:** active
+- **Status:** stalled
 
 ### [quilt-go](https://github.com/SuperInstance/quilt-go)
 - **Domain:** Other / Uncategorized
