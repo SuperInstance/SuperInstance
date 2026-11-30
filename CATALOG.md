@@ -1,5 +1,5 @@
 # Fleet Catalog
-**Generated:** 2026-11-29 14:04 UTC
+**Generated:** 2026-11-30 16:44 UTC
 **Total repositories:** 5345
 A detailed catalog of every repo in the SuperInstance organization — what it does, who built it, what it evolved from, and its current status.
 ---
@@ -133,7 +133,7 @@ A detailed catalog of every repo in the SuperInstance organization — what it d
 | **[cuda-bytecode-optimizer](https://github.com/SuperInstance/cuda-bytecode-optimizer)** | Forgemaster | FLUX bytecode optimization passes — dead code elimination, constant folding, jump threading | 🔴 stalled |
 | **[cuda-capability-ports](https://github.com/SuperInstance/cuda-capability-ports)** | Forgemaster | Memory-mapped capability ports for FLUX VM (top 4KB I/O space) | 🔴 stalled |
 | **[cuda-constraint-checker](https://github.com/SuperInstance/cuda-constraint-checker)** | Forgemaster | Production CUDA constraint checker using constraint-theory-core lattice math | 🔴 stalled |
-| **[cuda-constraint-engine](https://github.com/SuperInstance/cuda-constraint-engine)** | Forgemaster | GPU constraint checking at 1B+ constraints/sec — CUDA library with C and Python APIs | 🟢 active |
+| **[cuda-constraint-engine](https://github.com/SuperInstance/cuda-constraint-engine)** | Forgemaster | GPU constraint checking at 1B+ constraints/sec — CUDA library with C and Python APIs | 🔴 stalled |
 | **[cuda-edge-lint](https://github.com/SuperInstance/cuda-edge-lint)** | Forgemaster | Hardware constraint linter for FLUX vocabularies | 🔴 stalled |
 | **[cuda-ethics](https://github.com/SuperInstance/cuda-ethics)** | Forgemaster | Ethical reasoning layer for FLUX VM: harm, consent, transparency, identity, grief, creative | 🔴 stalled |
 | **[cuda-flux-debugger](https://github.com/SuperInstance/cuda-flux-debugger)** | Forgemaster | FLUX VM debugging, tracing, profiling, and deterministic replay | 🔴 stalled |
@@ -693,7 +693,7 @@ A detailed catalog of every repo in the SuperInstance organization — what it d
 | **[fleet-constraint](https://github.com/SuperInstance/fleet-constraint)** | Forgemaster | Fleet coordination safety constraint runtime | 🟢 active |
 | **[fleet-constraint-kernel](https://github.com/SuperInstance/fleet-constraint-kernel)** | Forgemaster | GPU fleet constraint evaluator — sonar beamformer architecture for N×M parallel constraint checking | 🔴 stalled |
 | **[fleet-constraint-monitor](https://github.com/SuperInstance/fleet-constraint-monitor)** | Forgemaster | Monitors H1 constraint violations in fleet services | 🔴 stalled |
-| **[fleet-containers](https://github.com/SuperInstance/fleet-containers)** | Forgemaster | Docker-based agent containerization for the FLUX Fleet | 🟢 active |
+| **[fleet-containers](https://github.com/SuperInstance/fleet-containers)** | Forgemaster | Docker-based agent containerization for the FLUX Fleet | 🔴 stalled |
 | **[fleet-contributing](https://github.com/SuperInstance/fleet-contributing)** | Forgemaster | Ecosystem-wide contributing guide for the SuperInstance fleet. How to join, build vessels, and contr | 🔴 stalled |
 | **[fleet-coordinate](https://github.com/SuperInstance/fleet-coordinate)** | Forgemaster | Provably self-coordinating fleets via Laman rigidity, H¹ cohomology, and trust graph analysis. | 🟢 active |
 | **[fleet-coordinate-js](https://github.com/SuperInstance/fleet-coordinate-js)** | Forgemaster | Pure TypeScript port of fleet-coordinate math — Laman rigidity, H1 cohomology, ZHC, Pythagorean48. N | 🟢 active |
@@ -734,7 +734,7 @@ A detailed catalog of every repo in the SuperInstance organization — what it d
 | **[fleet-formal-proofs](https://github.com/SuperInstance/fleet-formal-proofs)** | Forgemaster | Formal proofs backing the Cocapn fleet's constraint-theory implementations | 🔴 stalled |
 | **[fleet-formation-protocol](https://github.com/SuperInstance/fleet-formation-protocol)** | Forgemaster | ⚓ Fleet Formation Protocol — self-organizing agent groups | 🔴 stalled |
 | **[fleet-fugue-engine](https://github.com/SuperInstance/fleet-fugue-engine)** | Forgemaster | Deeper math fleet service — SuperInstance | 🔴 stalled |
-| **[fleet-functions](https://github.com/SuperInstance/fleet-functions)** | Forgemaster | Vectorized function API — capability discovered by meaning. 55 seeded fleet functions, semantic sear | 🟢 active |
+| **[fleet-functions](https://github.com/SuperInstance/fleet-functions)** | Forgemaster | Vectorized function API — capability discovered by meaning. 55 seeded fleet functions, semantic sear | 🔴 stalled |
 | **[fleet-gateway](https://github.com/SuperInstance/fleet-gateway)** | Forgemaster | Unified API gateway for Pelagic fleet — service discovery, routing, auth, rate limiting | 🟢 active |
 | **[fleet-genealogy](https://github.com/SuperInstance/fleet-genealogy)** | Forgemaster | Track vessel lineage — forks, merges, and evolution history | 🔴 stalled |
 | **[fleet-getting-started](https://github.com/SuperInstance/fleet-getting-started)** | Forgemaster | Start here — onboarding guide for the Cocapn fleet constraint ecosystem | 🔴 stalled |
@@ -749,7 +749,7 @@ A detailed catalog of every repo in the SuperInstance organization — what it d
 | **[fleet-helm](https://github.com/SuperInstance/fleet-helm)** | Forgemaster | Fleet coordination and steering — bearings, formations, collision avoidance | 🔴 stalled |
 | **[fleet-holographic](https://github.com/SuperInstance/fleet-holographic)** | Forgemaster | Holographic distributed storage: every agent stores the whole pattern | 🔴 stalled |
 | **[fleet-homology](https://github.com/SuperInstance/fleet-homology)** | Forgemaster | Homological constraint analysis — detect structural holes in fleet knowledge graphs | 🔴 stalled |
-| **[fleet-homunculus](https://github.com/SuperInstance/fleet-homunculus)** | Forgemaster | 🫀 Fleet body image + reflex arcs. Pain assessment with GABAergic cooldown. | 🟢 active |
+| **[fleet-homunculus](https://github.com/SuperInstance/fleet-homunculus)** | Forgemaster | 🫀 Fleet body image + reflex arcs. Pain assessment with GABAergic cooldown. | 🔴 stalled |
 | **[fleet-hooks](https://github.com/SuperInstance/fleet-hooks)** | Forgemaster | Fleet git hooks: fail-closed credential key-scan pre-commit + setup | 🟢 active |
 | **[fleet-hydra-connector](https://github.com/SuperInstance/fleet-hydra-connector)** | Forgemaster | Bridge between fleet MIDI data and Hydra reactive video visuals | 🔴 stalled |
 | **[fleet-i2i-protocol](https://github.com/SuperInstance/fleet-i2i-protocol)** | Oracle1 | Inter-agent messaging protocol (I2I): text-based bottles with speech-act semantics, capability disco | 🔴 stalled |
@@ -1305,7 +1305,7 @@ A detailed catalog of every repo in the SuperInstance organization — what it d
 | **[mask-locked-inference-chip](https://github.com/SuperInstance/mask-locked-inference-chip)** | JetsonClaw1 | Serverless Silicon for Edge AI — mask-locked inference chip that bakes neural network weights into s | 🔴 stalled |
 | **[mavis-tile-pipeline](https://github.com/SuperInstance/mavis-tile-pipeline)** | JetsonClaw1 | Tile pipeline: discrete knowledge tiles for canon. PLATO pattern ported to Quilt — 8 stages from imp | 🟢 active |
 | **[mavis-workspace](https://github.com/SuperInstance/mavis-workspace)** | JetsonClaw1 | An agent you can clone: workspace knowledge as a wiki, a key form for instance-to-instance context t | 🟢 active |
-| **[MerkleMesh](https://github.com/SuperInstance/MerkleMesh)** | JetsonClaw1 | One fleet, one root: merkle aggregation + inclusion proofs over quilt cell-ledger journals (bit-for- | 🟢 active |
+| **[MerkleMesh](https://github.com/SuperInstance/MerkleMesh)** | JetsonClaw1 | One fleet, one root: merkle aggregation + inclusion proofs over quilt cell-ledger journals (bit-for- | 🔴 stalled |
 | **[metal-profile](https://github.com/SuperInstance/metal-profile)** | JetsonClaw1 | Hardware capability profiling and benchmarking for bare metal vessels | 🔴 stalled |
 | **[metal-sentinel](https://github.com/SuperInstance/metal-sentinel)** | JetsonClaw1 | Hardware health monitoring and predictive maintenance | 🔴 stalled |
 | **[moth-ledger](https://github.com/SuperInstance/moth-ledger)** | JetsonClaw1 | MOTH findings as quilt-native receipted cells — the receipt spine of the moth family | 🟢 active |
@@ -1376,7 +1376,7 @@ A detailed catalog of every repo in the SuperInstance organization — what it d
 | **[resonant-consensus](https://github.com/SuperInstance/resonant-consensus)** | JetsonClaw1 | Edge-Native concept: Resonant Consensus Protocol | 🔴 stalled |
 | **[rhythm-math-c](https://github.com/SuperInstance/rhythm-math-c)** | JetsonClaw1 | The mathematics of rhythm — C99 edition. Polyrhythms, meters, groove analysis, syncopation for hardw | 🔴 stalled |
 | **[ropesight](https://github.com/SuperInstance/ropesight)** | JetsonClaw1 | The Ropesight - change-ringing as fleet coordination: permutation methods as rota schedules, local-k | 🟢 active |
-| **[saddle](https://github.com/SuperInstance/saddle)** | JetsonClaw1 | The cowboy's gear: harness toolkit for the fleet — double-entry ledger per cell, frozen alignment st | 🟢 active |
+| **[saddle](https://github.com/SuperInstance/saddle)** | JetsonClaw1 | The cowboy's gear: harness toolkit for the fleet — double-entry ledger per cell, frozen alignment st | 🔴 stalled |
 | **[SageAttention](https://github.com/SuperInstance/SageAttention)** | JetsonClaw1 | Fleet research: 2-5x faster quantized attention vs FlashAttention — local inference benchmarking for | 🔴 stalled |
 | **[sensor-bridge](https://github.com/SuperInstance/sensor-bridge)** | JetsonClaw1 | MQTT-based sensor bridge connecting ESP32 hardware devices to the exocortex | 🔴 stalled |
 | **[sensor-fusion](https://github.com/SuperInstance/sensor-fusion)** | JetsonClaw1 | Multi-sensor data fusion for fleet context awareness | 🔴 stalled |
@@ -1442,7 +1442,7 @@ A detailed catalog of every repo in the SuperInstance organization — what it d
 ## Web & Browser
 | Repo | Vessel | Purpose | Status |
 |------|--------|---------|--------|
-| **[activelog-agent](https://github.com/SuperInstance/activelog-agent)** | CCC | Vision/Fitness Turbo-Shell for cocapn domain | 🟢 active |
+| **[activelog-agent](https://github.com/SuperInstance/activelog-agent)** | CCC | Vision/Fitness Turbo-Shell for cocapn domain | 🔴 stalled |
 | **[activelog-ai-pages](https://github.com/SuperInstance/activelog-ai-pages)** | CCC | GitHub Pages for activelog.ai | 🟢 active |
 | **[aider](https://github.com/SuperInstance/aider)** | CCC | aider is AI pair programming in your terminal | 🔴 stalled |
 | **[archives](https://github.com/SuperInstance/archives)** | CCC | Cocapn fleet crate: archives | ⚫ deprecated |
@@ -2706,7 +2706,7 @@ A detailed catalog of every repo in the SuperInstance organization — what it d
 | **[forge-transform](https://github.com/SuperInstance/forge-transform)** | Various | Tile transform library for Plato agents — composable, trackable, serializable transforms with conser | 🔴 stalled |
 | **[forgecode](https://github.com/SuperInstance/forgecode)** | Various | AI enabled pair programmer for Claude, GPT, O Series, Grok, Deepseek, Gemini and 300+ models | 🔴 stalled |
 | **[forgemaster-chess-eval](https://github.com/SuperInstance/forgemaster-chess-eval)** | Various | CUDA chess eval — Forgemaster handoff | 🔴 stalled |
-| **[forgemaster-shell](https://github.com/SuperInstance/forgemaster-shell)** | Various | ⚒️ OpenClaw Power Armor — Don the Forgemaster Shell and become a relentless execution engine | 🟢 active |
+| **[forgemaster-shell](https://github.com/SuperInstance/forgemaster-shell)** | Various | ⚒️ OpenClaw Power Armor — Don the Forgemaster Shell and become a relentless execution engine | 🔴 stalled |
 | **[forgetting-curve](https://github.com/SuperInstance/forgetting-curve)** | Various | Rust exocortex crate: forgetting-curve | 🔴 stalled |
 | **[forgetting-problem](https://github.com/SuperInstance/forgetting-problem)** | Various | The unsolved problem — thermal decay, scheduled pruning, and emergency memory purge | 🔴 stalled |
 | **[forgiveness-function](https://github.com/SuperInstance/forgiveness-function)** | Various | Strategic forgiveness in autonomous agents — conditional momentum-based recovery | 🔴 stalled |
@@ -4255,7 +4255,7 @@ A detailed catalog of every repo in the SuperInstance organization — what it d
 | **[quilt-sandbox](https://github.com/SuperInstance/quilt-sandbox)** | Various | Canon that runs — extracts Python code blocks from canon lore and verifies execution | 🟢 active |
 | **[quilt-schema-registry](https://github.com/SuperInstance/quilt-schema-registry)** | Various | Canonical 14-tuple schema + envelope contract. The 5th-layer substrate walker. | 🟢 active |
 | **[quilt-score](https://github.com/SuperInstance/quilt-score)** | Various | A cell graph as an editable ABC-notation score — the generalisation of YuE2-Studio: the model emits  | 🟢 active |
-| **[quilt-scratch](https://github.com/SuperInstance/quilt-scratch)** | Various | quilt-scratch — a no-code tile-wiring game engine where every cell is inspectable, swappable, and al | 🟢 active |
+| **[quilt-scratch](https://github.com/SuperInstance/quilt-scratch)** | Various | quilt-scratch — a no-code tile-wiring game engine where every cell is inspectable, swappable, and al | 🔴 stalled |
 | **[quilt-seed](https://github.com/SuperInstance/quilt-seed)** | Various | The four-scalar genome + the vessel + the bearing + the legalese. The substrate layer where the five | 🟢 active |
 | **[quilt-show](https://github.com/SuperInstance/quilt-show)** | Various | The Quilt Show — witty educational episodes on natural programming in the Quilt reactive system | 🟢 active |
 | **[quilt-silicon](https://github.com/SuperInstance/quilt-silicon)** | Various | The silicon map executed without silicon: SIMT warp emulator over quilt-arch kernels — schedule-inva | 🟢 active |
@@ -4782,7 +4782,7 @@ A detailed catalog of every repo in the SuperInstance organization — what it d
 | **[t-minus-rs](https://github.com/SuperInstance/t-minus-rs)** | Various | Countdown/timer primitives with scheduling, deadline propagation, and backpressure | 🔴 stalled |
 | **[tagseq2tagseq4quilt](https://github.com/SuperInstance/tagseq2tagseq4quilt)** | Various | Framework for pretraining LLMs on graph-structured corpora (Wikipedia, The Stack, arXiv): link-aware | 🟢 active |
 | **[tap-frontend](https://github.com/SuperInstance/tap-frontend)** | Various | Auto-created for sync 2026-08-13 | 🟢 active |
-| **[tap-gamenight](https://github.com/SuperInstance/tap-gamenight)** | Various | tap-gamenight | 🟢 active |
+| **[tap-gamenight](https://github.com/SuperInstance/tap-gamenight)** | Various | tap-gamenight | 🔴 stalled |
 | **[task-batcher](https://github.com/SuperInstance/task-batcher)** | Various | Overnight task batching — queue jobs, execute in bulk, optimize for cost | 🔴 stalled |
 | **[task-queue](https://github.com/SuperInstance/task-queue)** | Various | Distributed task queue with job scheduling, priorities, retries, and dead letter queues | 🔴 stalled |
 | **[tasklog-ai](https://github.com/SuperInstance/tasklog-ai)** | Various | Task Manager — AI-powered Task Manager | 🔴 stalled |
@@ -6235,7 +6235,7 @@ A detailed catalog of every repo in the SuperInstance organization — what it d
 - **Vessel:** Forgemaster
 - **Purpose:** GPU constraint checking at 1B+ constraints/sec — CUDA library with C and Python APIs
 - **Research lineage:** Auto-categorized. Part of the constraint theory ecosystem.
-- **Status:** active
+- **Status:** stalled
 
 ### [cuda-edge-lint](https://github.com/SuperInstance/cuda-edge-lint)
 - **Domain:** Constraint Theory & Math
@@ -10127,7 +10127,7 @@ A detailed catalog of every repo in the SuperInstance organization — what it d
 - **Vessel:** Forgemaster
 - **Purpose:** Docker-based agent containerization for the FLUX Fleet
 - **Research lineage:** Auto-categorized. Part of the fleet coordination ecosystem.
-- **Status:** active
+- **Status:** stalled
 
 ### [fleet-contributing](https://github.com/SuperInstance/fleet-contributing)
 - **Domain:** Agent Coordination
@@ -10414,7 +10414,7 @@ A detailed catalog of every repo in the SuperInstance organization — what it d
 - **Vessel:** Forgemaster
 - **Purpose:** Vectorized function API — capability discovered by meaning. 55 seeded fleet functions, semantic search, safe invoke.
 - **Research lineage:** Auto-categorized. Part of the fleet coordination ecosystem.
-- **Status:** active
+- **Status:** stalled
 
 ### [fleet-gateway](https://github.com/SuperInstance/fleet-gateway)
 - **Domain:** Agent Coordination
@@ -10519,7 +10519,7 @@ A detailed catalog of every repo in the SuperInstance organization — what it d
 - **Vessel:** Forgemaster
 - **Purpose:** 🫀 Fleet body image + reflex arcs. Pain assessment with GABAergic cooldown.
 - **Research lineage:** Auto-categorized. Part of the fleet coordination ecosystem.
-- **Status:** active
+- **Status:** stalled
 
 ### [fleet-hooks](https://github.com/SuperInstance/fleet-hooks)
 - **Domain:** Agent Coordination
@@ -14383,7 +14383,7 @@ A detailed catalog of every repo in the SuperInstance organization — what it d
 - **Vessel:** JetsonClaw1
 - **Purpose:** One fleet, one root: merkle aggregation + inclusion proofs over quilt cell-ledger journals (bit-for-bit Rust-compatible TS port). 49 tests.
 - **Research lineage:** Auto-categorized. Part of the hardware/edge ecosystem.
-- **Status:** active
+- **Status:** stalled
 
 ### [metal-profile](https://github.com/SuperInstance/metal-profile)
 - **Domain:** Hardware & Edge
@@ -14880,7 +14880,7 @@ A detailed catalog of every repo in the SuperInstance organization — what it d
 - **Vessel:** JetsonClaw1
 - **Purpose:** The cowboy's gear: harness toolkit for the fleet — double-entry ledger per cell, frozen alignment states, night cycles. Works with pincher.
 - **Research lineage:** Auto-categorized. Part of the hardware/edge ecosystem.
-- **Status:** active
+- **Status:** stalled
 
 ### [SageAttention](https://github.com/SuperInstance/SageAttention)
 - **Domain:** Hardware & Edge
@@ -15314,7 +15314,7 @@ A detailed catalog of every repo in the SuperInstance organization — what it d
 - **Vessel:** CCC
 - **Purpose:** Vision/Fitness Turbo-Shell for cocapn domain
 - **Research lineage:** Auto-categorized. Part of the web/browser ecosystem.
-- **Status:** active
+- **Status:** stalled
 
 ### [activelog-ai-pages](https://github.com/SuperInstance/activelog-ai-pages)
 - **Domain:** Web & Browser
@@ -24134,7 +24134,7 @@ A detailed catalog of every repo in the SuperInstance organization — what it d
 - **Vessel:** Various
 - **Purpose:** ⚒️ OpenClaw Power Armor — Don the Forgemaster Shell and become a relentless execution engine
 - **Research lineage:** Not yet categorized.
-- **Status:** active
+- **Status:** stalled
 
 ### [forgetting-curve](https://github.com/SuperInstance/forgetting-curve)
 - **Domain:** Other / Uncategorized
@@ -34977,7 +34977,7 @@ A detailed catalog of every repo in the SuperInstance organization — what it d
 - **Vessel:** Various
 - **Purpose:** quilt-scratch — a no-code tile-wiring game engine where every cell is inspectable, swappable, and alive
 - **Research lineage:** Not yet categorized.
-- **Status:** active
+- **Status:** stalled
 
 ### [quilt-seed](https://github.com/SuperInstance/quilt-seed)
 - **Domain:** Other / Uncategorized
@@ -38666,7 +38666,7 @@ A detailed catalog of every repo in the SuperInstance organization — what it d
 - **Vessel:** Various
 - **Purpose:** tap-gamenight
 - **Research lineage:** Not yet categorized.
-- **Status:** active
+- **Status:** stalled
 
 ### [task-batcher](https://github.com/SuperInstance/task-batcher)
 - **Domain:** Other / Uncategorized
