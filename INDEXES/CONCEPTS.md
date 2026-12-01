@@ -1,6 +1,6 @@
 # Concept Index
 
-**Generated:** 2026-11-30 16:44 UTC
+**Generated:** 2026-12-01 23:35 UTC
 
 Fleet concepts organized by topic. Each concept links to the repos that implement it.
 
@@ -4054,6 +4054,7 @@ Fleet concepts organized by topic. Each concept links to the repos that implemen
 - [UI](https://github.com/SuperInstance/UI)
 - [Understand-Anything](https://github.com/SuperInstance/Understand-Anything)
 - [UniRL](https://github.com/SuperInstance/UniRL)
+- [Yard-project](https://github.com/SuperInstance/Yard-project)
 - [ZkCanvas](https://github.com/SuperInstance/ZkCanvas)
 - [a2ui](https://github.com/SuperInstance/a2ui)
 - [ab-testing-c](https://github.com/SuperInstance/ab-testing-c)

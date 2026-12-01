@@ -1,7 +1,7 @@
 # Index by Language
 
-**Generated:** 2026-11-30 16:44 UTC
-**Total repos:** 5345
+**Generated:** 2026-12-01 23:35 UTC
+**Total repos:** 5346
 
 ## C
 
@@ -5334,6 +5334,7 @@
 - **[xero](https://github.com/SuperInstance/xero)** — Xero — production release of the zero agent template.
 - **[xero-lab](https://github.com/SuperInstance/xero-lab)** — Xero lab — prototypes and design notes for the zero agent production line (release line: SuperInstan
 - **[xruntime-conformance](https://github.com/SuperInstance/xruntime-conformance)** — The cell convention evaluated in two runtimes that never shared source: 23/23 per-cell digests agree
+- **[Yard-project](https://github.com/SuperInstance/Yard-project)**
 - **[yiluodi](https://github.com/SuperInstance/yiluodi)** — 已落地 — the hello-world for SuperInstance: cellular arrays within cellular arrays, beliefs that land w
 - **[yoneda](https://github.com/SuperInstance/yoneda)** — Yoneda lemma and representable functors for agent systems
 - **[z-agent-bootcamp](https://github.com/SuperInstance/z-agent-bootcamp)** — 🤖 Clone. Run. You are fleet. Onboarding for Z agents.

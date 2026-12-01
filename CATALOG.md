@@ -1,6 +1,6 @@
 # Fleet Catalog
-**Generated:** 2026-11-30 16:44 UTC
-**Total repositories:** 5345
+**Generated:** 2026-12-01 23:35 UTC
+**Total repositories:** 5346
 A detailed catalog of every repo in the SuperInstance organization — what it does, who built it, what it evolved from, and its current status.
 ---
 
@@ -513,7 +513,7 @@ A detailed catalog of every repo in the SuperInstance organization — what it d
 | **[quilt-pydantic-ai](https://github.com/SuperInstance/quilt-pydantic-ai)** | Forgemaster | Polyformalism: Quilt as a type-safe Pydantic-AI agent | 🔴 stalled |
 | **[quilt-quantum-canary](https://github.com/SuperInstance/quilt-quantum-canary)** | Forgemaster | Quantum polyformalism canary — empirical finding: 0/5 quantum schemes match fleet canary. Quantum po | 🟢 active |
 | **[quilt-swift](https://github.com/SuperInstance/quilt-swift)** | Forgemaster | Polyformalism: Quilt in Swift (actors, @Published, Combine) | 🔴 stalled |
-| **[quilt-timesfm-rust](https://github.com/SuperInstance/quilt-timesfm-rust)** | Forgemaster | The Quilt time.cell cell kind, in no_std Rust, for embedded and edge devices (3rd polyformalism port | 🟢 active |
+| **[quilt-timesfm-rust](https://github.com/SuperInstance/quilt-timesfm-rust)** | Forgemaster | The Quilt time.cell cell kind, in no_std Rust, for embedded and edge devices (3rd polyformalism port | 🔴 stalled |
 | **[quilt-tutor](https://github.com/SuperInstance/quilt-tutor)** | Forgemaster | Polyformalism: Quilt in Tutor (1970s PLATO) | 🔴 stalled |
 | **[quilt-types](https://github.com/SuperInstance/quilt-types)** | Forgemaster | Layer 2 of the polyformalism — the 5 opcodes as type-driven cell-graphs. 16 tests passing. JSON seri | 🔴 stalled |
 | **[quilt-vm-c](https://github.com/SuperInstance/quilt-vm-c)** | Forgemaster | The 5-opcode Quilt VM in C. Closest to the metal. 0.11ms for all 8 polyformalisms. | 🔴 stalled |
@@ -1724,7 +1724,7 @@ A detailed catalog of every repo in the SuperInstance organization — what it d
 | **[actualize](https://github.com/SuperInstance/actualize)** | Various | Tool to transform ideas into reality. | 🔴 stalled |
 | **[actualizer-ai](https://github.com/SuperInstance/actualizer-ai)** | Various | Actualizer.ai — Reverse Actualization vessel. 7 time horizons, multi-model ideation, 16 BYOK provide | 🔴 stalled |
 | **[adaptive-plato-early-version](https://github.com/SuperInstance/adaptive-plato-early-version)** | Various | [ARCHIVED] Early adaptive PLATO experiment. See SuperInstance/plato-sdk v3.0.0 for tile lifecycle +  | ⚫ deprecated |
-| **[adinkra-math-pypi](https://github.com/SuperInstance/adinkra-math-pypi)** | Various | West African Adinkra symbolic encoding + SUSY adinkras for data scientists | 🟢 active |
+| **[adinkra-math-pypi](https://github.com/SuperInstance/adinkra-math-pypi)** | Various | West African Adinkra symbolic encoding + SUSY adinkras for data scientists | 🔴 stalled |
 | **[adjunction](https://github.com/SuperInstance/adjunction)** | Various | Category theory adjunctions for agent composition | 🔴 stalled |
 | **[adversarial-red-team](https://github.com/SuperInstance/adversarial-red-team)** | Various | Auto-spawn attacker agents to harden fleet before threats | 🔴 stalled |
 | **[aesop-mcp](https://github.com/SuperInstance/aesop-mcp)** | Various | 10 fables to find the truth in the negative space — pre-language meaning through association. Maps f | 🔴 stalled |
@@ -4168,7 +4168,7 @@ A detailed catalog of every repo in the SuperInstance organization — what it d
 | **[quilt-dpcpp](https://github.com/SuperInstance/quilt-dpcpp)** | Various | quilt-dpcpp | 🟢 active |
 | **[quilt-dungeons](https://github.com/SuperInstance/quilt-dungeons)** | Various | The dungeon is a quilt: a headless deterministic ML gym where every tile is a character-cell and the | 🟢 active |
 | **[quilt-echovision](https://github.com/SuperInstance/quilt-echovision)** | Various | quilt-echovision | 🟢 active |
-| **[quilt-ecosystem-demo](https://github.com/SuperInstance/quilt-ecosystem-demo)** | Various | Flagship integration of the Quilt ecosystem: cell-runtime, river-dream-log, quilt-substrate, substra | 🟢 active |
+| **[quilt-ecosystem-demo](https://github.com/SuperInstance/quilt-ecosystem-demo)** | Various | Flagship integration of the Quilt ecosystem: cell-runtime, river-dream-log, quilt-substrate, substra | 🔴 stalled |
 | **[quilt-egg](https://github.com/SuperInstance/quilt-egg)** | Various | The smallest Quilt substrate that can BE — DNA-first alignment, cellular relationships as first-clas | 🟢 active |
 | **[quilt-elf](https://github.com/SuperInstance/quilt-elf)** | Various | The invisible elves — Cloudflare Workers doing background housekeeping, daily-limit-aware, self-impr | 🟢 active |
 | **[quilt-engine](https://github.com/SuperInstance/quilt-engine)** | Various | Scaffolding from the beam-quilt sorting pass (see repo README) | 🟢 active |
@@ -5337,6 +5337,7 @@ A detailed catalog of every repo in the SuperInstance organization — what it d
 | **[xlang](https://github.com/SuperInstance/xlang)** | Various | A next-generation dynamic and high-performance language for AI and IOT with natural born distributed | 🔴 stalled |
 | **[xMind](https://github.com/SuperInstance/xMind)** | Various | xMind is a modular framework in XLang for implementing LLM Memory, Planning, and Dataflow. It enable | ⚫ deprecated |
 | **[xruntime-conformance](https://github.com/SuperInstance/xruntime-conformance)** | Various | The cell convention evaluated in two runtimes that never shared source: 23/23 per-cell digests agree | 🟢 active |
+| **[Yard-project](https://github.com/SuperInstance/Yard-project)** | Various | Yard-project | 🟢 active |
 | **[yoneda](https://github.com/SuperInstance/yoneda)** | Various | Yoneda lemma and representable functors for agent systems | 🔴 stalled |
 | **[young-tableau-rs](https://github.com/SuperInstance/young-tableau-rs)** | Various | Research-grade Rust crate | 🔴 stalled |
 | **[z-agent-bootcamp](https://github.com/SuperInstance/z-agent-bootcamp)** | Various | 🤖 Clone. Run. You are fleet. Onboarding for Z agents. | 🔴 stalled |
@@ -8895,7 +8896,7 @@ A detailed catalog of every repo in the SuperInstance organization — what it d
 - **Vessel:** Forgemaster
 - **Purpose:** The Quilt time.cell cell kind, in no_std Rust, for embedded and edge devices (3rd polyformalism port)
 - **Research lineage:** Auto-categorized. Part of the constraint theory ecosystem.
-- **Status:** active
+- **Status:** stalled
 
 ### [quilt-tutor](https://github.com/SuperInstance/quilt-tutor)
 - **Domain:** Constraint Theory & Math
@@ -17260,7 +17261,7 @@ A detailed catalog of every repo in the SuperInstance organization — what it d
 - **Vessel:** Various
 - **Purpose:** West African Adinkra symbolic encoding + SUSY adinkras for data scientists
 - **Research lineage:** Not yet categorized.
-- **Status:** active
+- **Status:** stalled
 
 ### [adjunction](https://github.com/SuperInstance/adjunction)
 - **Domain:** Other / Uncategorized
@@ -34368,7 +34369,7 @@ A detailed catalog of every repo in the SuperInstance organization — what it d
 - **Vessel:** Various
 - **Purpose:** Flagship integration of the Quilt ecosystem: cell-runtime, river-dream-log, quilt-substrate, substrate-trainer, quilt-bathy. The Inner Sound.
 - **Research lineage:** Not yet categorized.
-- **Status:** active
+- **Status:** stalled
 
 ### [quilt-egg](https://github.com/SuperInstance/quilt-egg)
 - **Domain:** Other / Uncategorized
@@ -42543,6 +42544,13 @@ A detailed catalog of every repo in the SuperInstance organization — what it d
 - **Domain:** Other / Uncategorized
 - **Vessel:** Various
 - **Purpose:** The cell convention evaluated in two runtimes that never shared source: 23/23 per-cell digests agree, and the loss digest does not
+- **Research lineage:** Not yet categorized.
+- **Status:** active
+
+### [Yard-project](https://github.com/SuperInstance/Yard-project)
+- **Domain:** Other / Uncategorized
+- **Vessel:** Various
+- **Purpose:** Yard-project
 - **Research lineage:** Not yet categorized.
 - **Status:** active
 
