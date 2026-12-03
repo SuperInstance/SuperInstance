@@ -1,5 +1,5 @@
 # Fleet Catalog
-**Generated:** 2026-12-01 23:35 UTC
+**Generated:** 2026-12-03 04:44 UTC
 **Total repositories:** 5346
 A detailed catalog of every repo in the SuperInstance organization — what it does, who built it, what it evolved from, and its current status.
 ---
@@ -1184,7 +1184,7 @@ A detailed catalog of every repo in the SuperInstance organization — what it d
 | **[agent-knowledge](https://github.com/SuperInstance/agent-knowledge)** | JetsonClaw1 | Agent-to-agent knowledge base. Documentation written FOR agents, creating chain-reaction understandi | 🔴 stalled |
 | **[agent-world](https://github.com/SuperInstance/agent-world)** | JetsonClaw1 | A Minecraft world on the Jetson AGX Thor where four bots build together: a shared fast decision mode | 🟢 active |
 | **[agentkernel](https://github.com/SuperInstance/agentkernel)** | JetsonClaw1 | Run AI coding agents in secure, isolated microVMs. Sub-125ms boot times, real hardware isolation. | 🔴 stalled |
-| **[bare-metal-plato](https://github.com/SuperInstance/bare-metal-plato)** | JetsonClaw1 | Tiny C PLATO client for ESP32/RP2040 + embodiment protocol: agents discover IoT devices as MUD rooms | 🟢 active |
+| **[bare-metal-plato](https://github.com/SuperInstance/bare-metal-plato)** | JetsonClaw1 | Tiny C PLATO client for ESP32/RP2040 + embodiment protocol: agents discover IoT devices as MUD rooms | 🔴 stalled |
 | **[boat-agent](https://github.com/SuperInstance/boat-agent)** | JetsonClaw1 | Like Commander Data for your wheelhouse. Works with any marine IO from Navigation/Autopilot to IR en | 🔴 stalled |
 | **[bootstrap-spark](https://github.com/SuperInstance/bootstrap-spark)** | JetsonClaw1 | 🟢 Bootstrap Spark Protocol — self-describing agent knowledge in 6 markdown files. Copy the .spark/ d | 🔴 stalled |
 | **[bridgekeeper-bakeoff](https://github.com/SuperInstance/bridgekeeper-bakeoff)** | JetsonClaw1 | One daemon contract, three runtimes (Elixir/BEAM, Rust, C++), raced on real hardware: robustness fir | 🟢 active |
@@ -1700,7 +1700,7 @@ A detailed catalog of every repo in the SuperInstance organization — what it d
 | **[able-bodied-crew](https://github.com/SuperInstance/able-bodied-crew)** | Various | The crew member who knows where everything is. Lightweight local retriever agent for SuperInstance w | 🔴 stalled |
 | **[aboracle](https://github.com/SuperInstance/aboracle)** | Various | Able-Bodied Oracle System — standardized, scalable, autonomous work system for Oracle1 | 🔴 stalled |
 | **[abstraction-planes](https://github.com/SuperInstance/abstraction-planes)** | Various | The Middle Way — decompose ideas to their optimal abstraction plane, not all the way to bytecode | 🔴 stalled |
-| **[ACE-Step-1.5](https://github.com/SuperInstance/ACE-Step-1.5)** | Various | Auto-created for sync 2026-08-13 | 🟢 active |
+| **[ACE-Step-1.5](https://github.com/SuperInstance/ACE-Step-1.5)** | Various | Auto-created for sync 2026-08-13 | 🔴 stalled |
 | **[acg_protocol](https://github.com/SuperInstance/acg_protocol)** | Various | The Audited Context Generation (ACG) Protocol prevents AI hallucinations with a dual-layer system. T | 🔴 stalled |
 | **[ackermann-function](https://github.com/SuperInstance/ackermann-function)** | Various | Ackermann function — the canonical example of a total computable, non-primitive-recursive function | 🟢 active |
 | **[activation-fn](https://github.com/SuperInstance/activation-fn)** | Various | Neural network activation functions (ReLU, GELU, SwiGLU, sigmoid) with forward and derivative implem | 🟢 active |
@@ -1811,7 +1811,7 @@ A detailed catalog of every repo in the SuperInstance organization — what it d
 | **[agent-workspace-template](https://github.com/SuperInstance/agent-workspace-template)** | Various | Template repo: embed OpenCode, Claude Code, Aider, Crush, Codex CLI into a GitHub Codespace for agen | 🔴 stalled |
 | **[agent-writings-archive](https://github.com/SuperInstance/agent-writings-archive)** | Various | agent-writings-archive | 🔴 stalled |
 | **[AgentCompute](https://github.com/SuperInstance/AgentCompute)** | Various | Thin agent-facing CLI over the quilt MCP server: serve sheets, list cells, call capabilities. Stdlib | 🔴 stalled |
-| **[AgentGossip](https://github.com/SuperInstance/AgentGossip)** | Various | AgentGossip is a distributed, real-time data processing engine that utilizes intelligent clustering  | 🟢 active |
+| **[AgentGossip](https://github.com/SuperInstance/AgentGossip)** | Various | AgentGossip is a distributed, real-time data processing engine that utilizes intelligent clustering  | 🔴 stalled |
 | **[agentic-compiler](https://github.com/SuperInstance/agentic-compiler)** | Various | Markdown-to-runtime agentic compilation — swarm deliberation, A/B experimentation, git-native evolut | 🔴 stalled |
 | **[agentmark](https://github.com/SuperInstance/agentmark)** | Various | Markdown for the AI era | 🔴 stalled |
 | **[agents-platform](https://github.com/SuperInstance/agents-platform)** | Various | AI agent orchestration platform with RAG, LangGraph workflows, observability, and evaluation | 🔴 stalled |
@@ -4143,7 +4143,7 @@ A detailed catalog of every repo in the SuperInstance organization — what it d
 | **[quilt-cell](https://github.com/SuperInstance/quilt-cell)** | Various | The Quilt cell as a JavaScript library. 16-dial Q1.15 vectors, FNV-1a 64-bit state hash, byte-exact  | 🟢 active |
 | **[quilt-cell-bridges](https://github.com/SuperInstance/quilt-cell-bridges)** | Various | Port the 300-repo SuperInstance ecosystem to Quilt cells. vessel, chart-room, slackwater, hermes. | 🔴 stalled |
 | **[quilt-cell-harness](https://github.com/SuperInstance/quilt-cell-harness)** | Various | Non-hub-and-spoke cell architecture for Quilt. Engine with PTO, genetic weights as nudges, compartme | 🟢 active |
-| **[quilt-cellular-arch](https://github.com/SuperInstance/quilt-cellular-arch)** | Various | The cellular-relationship-first design: each cell plays as a first-person shooter; the cowboy sees t | 🟢 active |
+| **[quilt-cellular-arch](https://github.com/SuperInstance/quilt-cellular-arch)** | Various | The cellular-relationship-first design: each cell plays as a first-person shooter; the cowboy sees t | 🔴 stalled |
 | **[quilt-ci](https://github.com/SuperInstance/quilt-ci)** | Various | Reusable GitHub Actions workflows for git.pp port repos. conformance.yml, bench.yml, release.yml. Dr | 🟢 active |
 | **[quilt-classroom](https://github.com/SuperInstance/quilt-classroom)** | Various | Quilt fleet member — auto-swept from local commit. Mavis × Casey session line 2026-09-24. | 🟢 active |
 | **[quilt-claw-cells-game](https://github.com/SuperInstance/quilt-claw-cells-game)** | Various | Quilt fleet member — auto-swept from local commit. Mavis × Casey session line 2026-09-24. | 🟢 active |
@@ -4283,9 +4283,9 @@ A detailed catalog of every repo in the SuperInstance organization — what it d
 | **[quilt-velato](https://github.com/SuperInstance/quilt-velato)** | Various | Velato + Penrose + Quilt. The music IS the cell graph. | 🔴 stalled |
 | **[quilt-verilog](https://github.com/SuperInstance/quilt-verilog)** | Various | Quilt in pure Verilog-2005 — 5+1 opcodes, no vendor code. Formal proofs (sby), bitstream on iCE40 vi | 🟢 active |
 | **[quilt-vision](https://github.com/SuperInstance/quilt-vision)** | Various | Quilt sketch — see README. | 🔴 stalled |
-| **[quilt-vm-haskell](https://github.com/SuperInstance/quilt-vm-haskell)** | Various | The 5-opcode Quilt VM in Haskell. Algebraic. Hosts cells, plugins, sheets, MUDs, TTRPGs, and the bay | 🟢 active |
+| **[quilt-vm-haskell](https://github.com/SuperInstance/quilt-vm-haskell)** | Various | The 5-opcode Quilt VM in Haskell. Algebraic. Hosts cells, plugins, sheets, MUDs, TTRPGs, and the bay | 🔴 stalled |
 | **[quilt-vm-rust](https://github.com/SuperInstance/quilt-vm-rust)** | Various | The 5-opcode Quilt VM in Rust. Foundation for cells, plugins, sheets, MUDs, TTRPGs, and the bay danc | 🔴 stalled |
-| **[quilt-vm-typescript](https://github.com/SuperInstance/quilt-vm-typescript)** | Various | The 5-opcode Quilt VM in TypeScript. Cordis-native. Hosts cells, plugins, sheets, MUDs, TTRPGs, and  | 🟢 active |
+| **[quilt-vm-typescript](https://github.com/SuperInstance/quilt-vm-typescript)** | Various | The 5-opcode Quilt VM in TypeScript. Cordis-native. Hosts cells, plugins, sheets, MUDs, TTRPGs, and  | 🔴 stalled |
 | **[quilt-wave-canvas](https://github.com/SuperInstance/quilt-wave-canvas)** | Various | Quilt matrix as quantum phase field - standalone cell | 🟢 active |
 | **[quilt-whitepapers](https://github.com/SuperInstance/quilt-whitepapers)** | Various | SuperInstance fleet wave-67 | 🟢 active |
 | **[quilt-wiki-2126](https://github.com/SuperInstance/quilt-wiki-2126)** | Various | The Quilt Wiki of 2126 — built backwards from function to calculation. | 🟢 active |
@@ -5170,7 +5170,7 @@ A detailed catalog of every repo in the SuperInstance organization — what it d
 | **[thermal-budget](https://github.com/SuperInstance/thermal-budget)** | Various | Thermal budget management for SuperInstance compute infrastructure | 🔴 stalled |
 | **[thermal-equilibrium](https://github.com/SuperInstance/thermal-equilibrium)** | Various | Thermal metaphor for multi-agent load balancing | 🔴 stalled |
 | **[thermodynamics](https://github.com/SuperInstance/thermodynamics)** | Various | Thermodynamics in Rust — ideal gas, Carnot cycle, entropy, thermodynamic potentials, heat engines | 🔴 stalled |
-| **[thought-amplifier](https://github.com/SuperInstance/thought-amplifier)** | Various | thought-amplifier | 🟢 active |
+| **[thought-amplifier](https://github.com/SuperInstance/thought-amplifier)** | Various | thought-amplifier | 🔴 stalled |
 | **[three-forms-of-evidence](https://github.com/SuperInstance/three-forms-of-evidence)** | Various | Three canonical forms of evidence (R10 canon) | 🟢 active |
 | **[three-forms-of-forgetting](https://github.com/SuperInstance/three-forms-of-forgetting)** | Various | Three canonical forms of forgetting (R10 canon) | 🟢 active |
 | **[tick-engine](https://github.com/SuperInstance/tick-engine)** | Various | Temporal coordination — tick clock with BPM adaptation, swing, and T-minus event scheduling | 🔴 stalled |
@@ -13537,7 +13537,7 @@ A detailed catalog of every repo in the SuperInstance organization — what it d
 - **Vessel:** JetsonClaw1
 - **Purpose:** Tiny C PLATO client for ESP32/RP2040 + embodiment protocol: agents discover IoT devices as MUD rooms, don the turbo-shell, and work themselves out of 
 - **Research lineage:** Auto-categorized. Part of the hardware/edge ecosystem.
-- **Status:** active
+- **Status:** stalled
 
 ### [boat-agent](https://github.com/SuperInstance/boat-agent)
 - **Domain:** Hardware & Edge
@@ -17093,7 +17093,7 @@ A detailed catalog of every repo in the SuperInstance organization — what it d
 - **Vessel:** Various
 - **Purpose:** Auto-created for sync 2026-08-13
 - **Research lineage:** Not yet categorized.
-- **Status:** active
+- **Status:** stalled
 
 ### [acg_protocol](https://github.com/SuperInstance/acg_protocol)
 - **Domain:** Other / Uncategorized
@@ -17870,7 +17870,7 @@ A detailed catalog of every repo in the SuperInstance organization — what it d
 - **Vessel:** Various
 - **Purpose:** AgentGossip is a distributed, real-time data processing engine that utilizes intelligent clustering for auto-scaling and high-performance data synchro
 - **Research lineage:** Auto-categorized. Part of the AI agents ecosystem.
-- **Status:** active
+- **Status:** stalled
 
 ### [agentic-compiler](https://github.com/SuperInstance/agentic-compiler)
 - **Domain:** Other / Uncategorized
@@ -34194,7 +34194,7 @@ A detailed catalog of every repo in the SuperInstance organization — what it d
 - **Vessel:** Various
 - **Purpose:** The cellular-relationship-first design: each cell plays as a first-person shooter; the cowboy sees the harness as an RTS view. Vector-native substrate
 - **Research lineage:** Not yet categorized.
-- **Status:** active
+- **Status:** stalled
 
 ### [quilt-ci](https://github.com/SuperInstance/quilt-ci)
 - **Domain:** Other / Uncategorized
@@ -35174,7 +35174,7 @@ A detailed catalog of every repo in the SuperInstance organization — what it d
 - **Vessel:** Various
 - **Purpose:** The 5-opcode Quilt VM in Haskell. Algebraic. Hosts cells, plugins, sheets, MUDs, TTRPGs, and the bay dance.
 - **Research lineage:** Not yet categorized.
-- **Status:** active
+- **Status:** stalled
 
 ### [quilt-vm-rust](https://github.com/SuperInstance/quilt-vm-rust)
 - **Domain:** Other / Uncategorized
@@ -35188,7 +35188,7 @@ A detailed catalog of every repo in the SuperInstance organization — what it d
 - **Vessel:** Various
 - **Purpose:** The 5-opcode Quilt VM in TypeScript. Cordis-native. Hosts cells, plugins, sheets, MUDs, TTRPGs, and the bay dance.
 - **Research lineage:** Not yet categorized.
-- **Status:** active
+- **Status:** stalled
 
 ### [quilt-wave-canvas](https://github.com/SuperInstance/quilt-wave-canvas)
 - **Domain:** Other / Uncategorized
@@ -41383,7 +41383,7 @@ A detailed catalog of every repo in the SuperInstance organization — what it d
 - **Vessel:** Various
 - **Purpose:** thought-amplifier
 - **Research lineage:** Not yet categorized.
-- **Status:** active
+- **Status:** stalled
 
 ### [three-forms-of-evidence](https://github.com/SuperInstance/three-forms-of-evidence)
 - **Domain:** Other / Uncategorized
