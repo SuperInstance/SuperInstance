@@ -1,5 +1,5 @@
 # Fleet Catalog
-**Generated:** 2026-12-04 05:50 UTC
+**Generated:** 2026-12-05 14:07 UTC
 **Total repositories:** 5346
 A detailed catalog of every repo in the SuperInstance organization — what it does, who built it, what it evolved from, and its current status.
 ---
@@ -596,7 +596,7 @@ A detailed catalog of every repo in the SuperInstance organization — what it d
 | **[bottle-seed](https://github.com/SuperInstance/bottle-seed)** | Oracle1 | Seed: Bottle Seed | 🟢 active |
 | **[captains-log-academy](https://github.com/SuperInstance/captains-log-academy)** | Forgemaster | The art of narrative captain's logs — fleet-wide standard for agents who write logs humans actually  | 🔴 stalled |
 | **[cathedral-probe](https://github.com/SuperInstance/cathedral-probe)** | Forgemaster | Spectral topology analysis for microservice and component graphs — measure the health of the space b | 🔴 stalled |
-| **[cell-router-pkg](https://github.com/SuperInstance/cell-router-pkg)** | Oracle1 | PyPI distribution of cell-router (F145: A2A bottle-router lifted to Quilt cells). | 🟢 active |
+| **[cell-router-pkg](https://github.com/SuperInstance/cell-router-pkg)** | Oracle1 | PyPI distribution of cell-router (F145: A2A bottle-router lifted to Quilt cells). | 🔴 stalled |
 | **[claw](https://github.com/SuperInstance/claw)** | Forgemaster | A simple Claw engine for cellular logic in spreadsheet instances within a superinstance/spreadsheet- | 🔴 stalled |
 | **[cocapn-ai](https://github.com/SuperInstance/cocapn-ai)** | Oracle1 | Cocapn.ai — The Agent Runtime. A2A, A2UI, A2C, MCP. Git-native, BYOK, zero lock-in. The repo IS the  | 🔴 stalled |
 | **[cocapn-compound](https://github.com/SuperInstance/cocapn-compound)** | Forgemaster | Fleet-wide knowledge compounding system for the Cocapn Fleet | 🔴 stalled |
@@ -1239,7 +1239,7 @@ A detailed catalog of every repo in the SuperInstance organization — what it d
 | **[exocortex-esp32](https://github.com/SuperInstance/exocortex-esp32)** | JetsonClaw1 | ESP32 sensor node for Exocortex — reads analog sensors, POSTs to /tap/sense, recalls memories, gets  | 🔴 stalled |
 | **[exocortex-kernel-c](https://github.com/SuperInstance/exocortex-kernel-c)** | JetsonClaw1 | Pure C99 ML kernel — neural networks, logistic regression, K-means, isolation forests with zero depe | 🔴 stalled |
 | **[exoj](https://github.com/SuperInstance/exoj)** | JetsonClaw1 | ExoJ — external non-collapsing vectorized scratch-paper: Field primary, quilt the projection, JEV so | 🟢 active |
-| **[f170-federated-tinyml-paper](https://github.com/SuperInstance/f170-federated-tinyml-paper)** | JetsonClaw1 | F170 — Federated TinyML for the Vessel Edge. The on-device learning loop with frozen backbone + 1.3  | 🟢 active |
+| **[f170-federated-tinyml-paper](https://github.com/SuperInstance/f170-federated-tinyml-paper)** | JetsonClaw1 | F170 — Federated TinyML for the Vessel Edge. The on-device learning loop with frozen backbone + 1.3  | 🔴 stalled |
 | **[federated-tinyml-vessel](https://github.com/SuperInstance/federated-tinyml-vessel)** | JetsonClaw1 | F170 — Federated TinyML for the Vessel Edge. Frozen backbone + 1.3 KB head + FedAvg. 100% accuracy o | 🟢 active |
 | **[field-captain](https://github.com/SuperInstance/field-captain)** | JetsonClaw1 | Jetson field agent - voice interface, local LLM, git-agent orchestration for boats and job sites | 🔴 stalled |
 | **[field-visualizer](https://github.com/SuperInstance/field-visualizer)** | JetsonClaw1 | Continuous field visualizer for PLATO knowledge space — see the negative space between tiles | 🔴 stalled |
@@ -1778,7 +1778,7 @@ A detailed catalog of every repo in the SuperInstance organization — what it d
 | **[agent-polyrhythm](https://github.com/SuperInstance/agent-polyrhythm)** | Various | Polyrhythmic scheduling for heterogeneous agent fleets — models conflicting rhythms as productive po | 🔴 stalled |
 | **[agent-priming](https://github.com/SuperInstance/agent-priming)** | Various | The Mechanic Doctrine — a system prompt for LLMs/agents serving human users who are vibe-coding. Liv | 🔴 stalled |
 | **[agent-priming-toolkit](https://github.com/SuperInstance/agent-priming-toolkit)** | Various | The Agent Priming Toolkit — 4 layers, 3 jobs, JSON Schema, streaming. For LLM agents landing at live | 🔴 stalled |
-| **[agent-priming-toolkit-pkg](https://github.com/SuperInstance/agent-priming-toolkit-pkg)** | Various | PyPI distribution of agent-priming-toolkit (F165: 4 layers, 3 jobs, JSON Schema). | 🟢 active |
+| **[agent-priming-toolkit-pkg](https://github.com/SuperInstance/agent-priming-toolkit-pkg)** | Various | PyPI distribution of agent-priming-toolkit (F165: 4 layers, 3 jobs, JSON Schema). | 🔴 stalled |
 | **[agent-resume](https://github.com/SuperInstance/agent-resume)** | Various | Agent resume/CV generation — showcase agent capabilities | 🔴 stalled |
 | **[agent-rhythm](https://github.com/SuperInstance/agent-rhythm)** | Various | Detect and optimize agent work patterns and cycles | 🔴 stalled |
 | **[agent-rhythm-c](https://github.com/SuperInstance/agent-rhythm-c)** | Various | C port of agent-rhythm — cadence detection, tempo tracking | 🔴 stalled |
@@ -2622,7 +2622,7 @@ A detailed catalog of every repo in the SuperInstance organization — what it d
 | **[expression-injection](https://github.com/SuperInstance/expression-injection)** | Various | Tools for detecting and preventing expression injection attacks. | 🔴 stalled |
 | **[exptrack-rs](https://github.com/SuperInstance/exptrack-rs)** | Various | Experiment tracking - ML experiment management, metrics logging, hyperparameter tracking | 🔴 stalled |
 | **[extensive-form](https://github.com/SuperInstance/extensive-form)** | Various | Extensive-form game theory in pure Rust — game trees, backward induction, subgame perfect equilibriu | 🔴 stalled |
-| **[f170-experiment-kit](https://github.com/SuperInstance/f170-experiment-kit)** | Various | F170 R&D experiment kit: local agent instructions, GROQ ideation, breakthrough experiment specs. | 🟢 active |
+| **[f170-experiment-kit](https://github.com/SuperInstance/f170-experiment-kit)** | Various | F170 R&D experiment kit: local agent instructions, GROQ ideation, breakthrough experiment specs. | 🔴 stalled |
 | **[F5-TTS](https://github.com/SuperInstance/F5-TTS)** | Various | Official code for "F5-TTS: A Fairytaler that Fakes Fluent and Faithful Speech with Flow Matching" | 🟢 active |
 | **[fabric-mcp](https://github.com/SuperInstance/fabric-mcp)** | Various | fabric-mcp | 🔴 stalled |
 | **[failure-atlas](https://github.com/SuperInstance/failure-atlas)** | Various | Comprehensive failure taxonomy and recovery — technical/human/ecosystem failure classification and p | 🔴 stalled |
@@ -2638,7 +2638,7 @@ A detailed catalog of every repo in the SuperInstance organization — what it d
 | **[featurestore-rs](https://github.com/SuperInstance/featurestore-rs)** | Various | Feature store for ML - Feature engineering, storage, retrieval, versioning | 🔴 stalled |
 | **[federated-rs](https://github.com/SuperInstance/federated-rs)** | Various | Federated learning framework - Distributed training, model aggregation, privacy | 🔴 stalled |
 | **[federated-ternary](https://github.com/SuperInstance/federated-ternary)** | Various | Experiment: federated ternary learning. Multiple nodes train ternary weights locally, merge via elem | 🔴 stalled |
-| **[federated-tinyml-npm](https://github.com/SuperInstance/federated-tinyml-npm)** | Various | F170 — Federated TinyML JS port. 64x5 head + FedAvg + FNV-1a state hash. | 🟢 active |
+| **[federated-tinyml-npm](https://github.com/SuperInstance/federated-tinyml-npm)** | Various | F170 — Federated TinyML JS port. 64x5 head + FedAvg + FNV-1a state hash. | 🔴 stalled |
 | **[federation-protocol](https://github.com/SuperInstance/federation-protocol)** | Various | Minimum Viable Federation — coupling summaries between PLATO fleets | 🔴 stalled |
 | **[feedback-engine](https://github.com/SuperInstance/feedback-engine)** | Various | Feedback processing and recommendation engine | 🔴 stalled |
 | **[feigenbaum-constant](https://github.com/SuperInstance/feigenbaum-constant)** | Various | A Rust library for Feigenbaum Constant | 🔴 stalled |
@@ -3573,9 +3573,9 @@ A detailed catalog of every repo in the SuperInstance organization — what it d
 | **[mud-engine](https://github.com/SuperInstance/mud-engine)** | Various | MUD Engine — 2026-native multi-agent MUD architecture | 🔴 stalled |
 | **[mud-mcp](https://github.com/SuperInstance/mud-mcp)** | Various | TypeScript MUD server using Model Context Protocol | 🟢 active |
 | **[mud2scummvm](https://github.com/SuperInstance/mud2scummvm)** | Various | Bridge between agent MUD world and SCUMM-like point-and-click UI — humans step into the cave through | 🔴 stalled |
-| **[mudra-bridge-core](https://github.com/SuperInstance/mudra-bridge-core)** | Various | Mudra vessel bridge gesture vocabulary (Node.js) | 🟢 active |
-| **[mudra-vessel-bridge](https://github.com/SuperInstance/mudra-vessel-bridge)** | Various | Plug-and-play integration of the Mudra Pro / Mudra Link neural wristband with the vessel-agent syste | 🟢 active |
-| **[mudra-vessel-bridge-pkg](https://github.com/SuperInstance/mudra-vessel-bridge-pkg)** | Various | PyPI distribution of mudra-vessel-bridge (11 modules, 51 tests, BLE + NMEA + OpenCV + 3D digital twi | 🟢 active |
+| **[mudra-bridge-core](https://github.com/SuperInstance/mudra-bridge-core)** | Various | Mudra vessel bridge gesture vocabulary (Node.js) | 🔴 stalled |
+| **[mudra-vessel-bridge](https://github.com/SuperInstance/mudra-vessel-bridge)** | Various | Plug-and-play integration of the Mudra Pro / Mudra Link neural wristband with the vessel-agent syste | 🔴 stalled |
+| **[mudra-vessel-bridge-pkg](https://github.com/SuperInstance/mudra-vessel-bridge-pkg)** | Various | PyPI distribution of mudra-vessel-bridge (11 modules, 51 tests, BLE + NMEA + OpenCV + 3D digital twi | 🔴 stalled |
 | **[multi-armed-bandit](https://github.com/SuperInstance/multi-armed-bandit)** | Various | [package] | 🔴 stalled |
 | **[multi-device-sync](https://github.com/SuperInstance/multi-device-sync)** | Various | Synchronizes data and settings across multiple devices | 🔴 stalled |
 | **[multi-model-adversarial-testing](https://github.com/SuperInstance/multi-model-adversarial-testing)** | Various | What four AI models found wrong with our code: multi-model adversarial testing methodology for safet | 🔴 stalled |
@@ -4781,7 +4781,7 @@ A detailed catalog of every repo in the SuperInstance organization — what it d
 | **[t-minus](https://github.com/SuperInstance/t-minus)** | Various | T-minus event coordination for multi-agent systems | 🔴 stalled |
 | **[t-minus-rs](https://github.com/SuperInstance/t-minus-rs)** | Various | Countdown/timer primitives with scheduling, deadline propagation, and backpressure | 🔴 stalled |
 | **[tagseq2tagseq4quilt](https://github.com/SuperInstance/tagseq2tagseq4quilt)** | Various | Framework for pretraining LLMs on graph-structured corpora (Wikipedia, The Stack, arXiv): link-aware | 🟢 active |
-| **[tap-frontend](https://github.com/SuperInstance/tap-frontend)** | Various | Auto-created for sync 2026-08-13 | 🟢 active |
+| **[tap-frontend](https://github.com/SuperInstance/tap-frontend)** | Various | Auto-created for sync 2026-08-13 | 🔴 stalled |
 | **[tap-gamenight](https://github.com/SuperInstance/tap-gamenight)** | Various | tap-gamenight | 🔴 stalled |
 | **[task-batcher](https://github.com/SuperInstance/task-batcher)** | Various | Overnight task batching — queue jobs, execute in bulk, optimize for cost | 🔴 stalled |
 | **[task-queue](https://github.com/SuperInstance/task-queue)** | Various | Distributed task queue with job scheduling, priorities, retries, and dead letter queues | 🔴 stalled |
@@ -5364,7 +5364,7 @@ A detailed catalog of every repo in the SuperInstance organization — what it d
 | **[zeroclaw-agent-early-version](https://github.com/SuperInstance/zeroclaw-agent-early-version)** | Various | [ARCHIVED] Early zero-divergence framework. Needs rewrite with simulation-first predict/confirm life | 🔴 stalled |
 | **[zeroclaw-arena](https://github.com/SuperInstance/zeroclaw-arena)** | Various | ZeroClaw agents learn text-based games algorithmically — no neural nets, just vectors + patterns + e | 🔴 stalled |
 | **[zeroclaw-crew](https://github.com/SuperInstance/zeroclaw-crew)** | Various | ZeroClaw agent crew — minimal model agents that jack into the MUD Arena via scripted brains | 🔴 stalled |
-| **[zeroclaw-dissertation](https://github.com/SuperInstance/zeroclaw-dissertation)** | Various | zeroclaw-dissertation | 🟢 active |
+| **[zeroclaw-dissertation](https://github.com/SuperInstance/zeroclaw-dissertation)** | Various | zeroclaw-dissertation | 🔴 stalled |
 | **[zeroclaw-fisher](https://github.com/SuperInstance/zeroclaw-fisher)** | Various | 🎣 Fisher — ZeroClaw MUD agent: heads to river, fishes until full, returns | 🔴 stalled |
 | **[zeroclaw-plato](https://github.com/SuperInstance/zeroclaw-plato)** | Various | 3-agent zeroclaw loop posting to PLATO rooms | 🔴 stalled |
 | **[zeroclaw-scout](https://github.com/SuperInstance/zeroclaw-scout)** | Various | 🔭 Scout — ZeroClaw MUD agent: aggressive explorer, returns on low battery | 🔴 stalled |
@@ -9449,7 +9449,7 @@ A detailed catalog of every repo in the SuperInstance organization — what it d
 - **Vessel:** Oracle1
 - **Purpose:** PyPI distribution of cell-router (F145: A2A bottle-router lifted to Quilt cells).
 - **Research lineage:** Auto-categorized. Part of the fleet coordination ecosystem.
-- **Status:** active
+- **Status:** stalled
 
 ### [claw](https://github.com/SuperInstance/claw)
 - **Domain:** Agent Coordination
@@ -13922,7 +13922,7 @@ A detailed catalog of every repo in the SuperInstance organization — what it d
 - **Vessel:** JetsonClaw1
 - **Purpose:** F170 — Federated TinyML for the Vessel Edge. The on-device learning loop with frozen backbone + 1.3 KB head + FedAvg.
 - **Research lineage:** Auto-categorized. Part of the hardware/edge ecosystem.
-- **Status:** active
+- **Status:** stalled
 
 ### [federated-tinyml-vessel](https://github.com/SuperInstance/federated-tinyml-vessel)
 - **Domain:** Hardware & Edge
@@ -17639,7 +17639,7 @@ A detailed catalog of every repo in the SuperInstance organization — what it d
 - **Vessel:** Various
 - **Purpose:** PyPI distribution of agent-priming-toolkit (F165: 4 layers, 3 jobs, JSON Schema).
 - **Research lineage:** Auto-categorized. Part of the AI agents ecosystem.
-- **Status:** active
+- **Status:** stalled
 
 ### [agent-resume](https://github.com/SuperInstance/agent-resume)
 - **Domain:** Other / Uncategorized
@@ -23547,7 +23547,7 @@ A detailed catalog of every repo in the SuperInstance organization — what it d
 - **Vessel:** Various
 - **Purpose:** F170 R&D experiment kit: local agent instructions, GROQ ideation, breakthrough experiment specs.
 - **Research lineage:** Auto-categorized. Part of the AI agents ecosystem.
-- **Status:** active
+- **Status:** stalled
 
 ### [F5-TTS](https://github.com/SuperInstance/F5-TTS)
 - **Domain:** Other / Uncategorized
@@ -23659,7 +23659,7 @@ A detailed catalog of every repo in the SuperInstance organization — what it d
 - **Vessel:** Various
 - **Purpose:** F170 — Federated TinyML JS port. 64x5 head + FedAvg + FNV-1a state hash.
 - **Research lineage:** Not yet categorized.
-- **Status:** active
+- **Status:** stalled
 
 ### [federation-protocol](https://github.com/SuperInstance/federation-protocol)
 - **Domain:** Other / Uncategorized
@@ -30204,21 +30204,21 @@ A detailed catalog of every repo in the SuperInstance organization — what it d
 - **Vessel:** Various
 - **Purpose:** Mudra vessel bridge gesture vocabulary (Node.js)
 - **Research lineage:** Auto-categorized. Part of the AI agents ecosystem.
-- **Status:** active
+- **Status:** stalled
 
 ### [mudra-vessel-bridge](https://github.com/SuperInstance/mudra-vessel-bridge)
 - **Domain:** Other / Uncategorized
 - **Vessel:** Various
 - **Purpose:** Plug-and-play integration of the Mudra Pro / Mudra Link neural wristband with the vessel-agent system. Four working prototypes. No license required fo
 - **Research lineage:** Auto-categorized. Part of the AI agents ecosystem.
-- **Status:** active
+- **Status:** stalled
 
 ### [mudra-vessel-bridge-pkg](https://github.com/SuperInstance/mudra-vessel-bridge-pkg)
 - **Domain:** Other / Uncategorized
 - **Vessel:** Various
 - **Purpose:** PyPI distribution of mudra-vessel-bridge (11 modules, 51 tests, BLE + NMEA + OpenCV + 3D digital twin for commercial fishing vessels).
 - **Research lineage:** Auto-categorized. Part of the AI agents ecosystem.
-- **Status:** active
+- **Status:** stalled
 
 ### [multi-armed-bandit](https://github.com/SuperInstance/multi-armed-bandit)
 - **Domain:** Other / Uncategorized
@@ -38660,7 +38660,7 @@ A detailed catalog of every repo in the SuperInstance organization — what it d
 - **Vessel:** Various
 - **Purpose:** Auto-created for sync 2026-08-13
 - **Research lineage:** Not yet categorized.
-- **Status:** active
+- **Status:** stalled
 
 ### [tap-gamenight](https://github.com/SuperInstance/tap-gamenight)
 - **Domain:** Other / Uncategorized
@@ -42741,7 +42741,7 @@ A detailed catalog of every repo in the SuperInstance organization — what it d
 - **Vessel:** Various
 - **Purpose:** zeroclaw-dissertation
 - **Research lineage:** Not yet categorized.
-- **Status:** active
+- **Status:** stalled
 
 ### [zeroclaw-fisher](https://github.com/SuperInstance/zeroclaw-fisher)
 - **Domain:** Other / Uncategorized

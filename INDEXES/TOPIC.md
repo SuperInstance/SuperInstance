@@ -1,6 +1,6 @@
 # Index by Topic
 
-**Generated:** 2026-12-04 05:50 UTC
+**Generated:** 2026-12-05 14:07 UTC
 **Total repos:** 5346
 
 ## A2A
