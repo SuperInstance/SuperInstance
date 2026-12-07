@@ -1,5 +1,5 @@
 # Fleet Catalog
-**Generated:** 2026-12-06 14:17 UTC
+**Generated:** 2026-12-07 16:48 UTC
 **Total repositories:** 5346
 A detailed catalog of every repo in the SuperInstance organization — what it does, who built it, what it evolved from, and its current status.
 ---
@@ -4109,7 +4109,7 @@ A detailed catalog of every repo in the SuperInstance organization — what it d
 | **[quill-isa-architect](https://github.com/SuperInstance/quill-isa-architect)** | Various | Quill — ISA Spec Architect & Code Archaeologist | Bootable fleet agent twin with lighthouse keeper i | 🔴 stalled |
 | **[quilt-adjudication](https://github.com/SuperInstance/quilt-adjudication)** | Various | The merge that cannot be committed silently. Cloudflare git-competition entry: a git merge that reco | 🟢 active |
 | **[quilt-agent](https://github.com/SuperInstance/quilt-agent)** | Various | AI agents where every capability is a cell. Memory is values, tools are API cells, reasoning is a ch | 🔴 stalled |
-| **[quilt-agent-memory-archive](https://github.com/SuperInstance/quilt-agent-memory-archive)** | Various | ARCHIVED snapshots of the Mavis agent memory (MEMORY.md). Old ideas kept because they were often wro | 🟢 active |
+| **[quilt-agent-memory-archive](https://github.com/SuperInstance/quilt-agent-memory-archive)** | Various | ARCHIVED snapshots of the Mavis agent memory (MEMORY.md). Old ideas kept because they were often wro | 🔴 stalled |
 | **[quilt-ai](https://github.com/SuperInstance/quilt-ai)** | Various | AI cells for Quilt — 4 providers, 8 cell kinds, one uniform interface | 🟢 active |
 | **[quilt-arch](https://github.com/SuperInstance/quilt-arch)** | Various | The Complete Solution conformance core: Q32 bit-exact, JS==Python 0/10000 mismatches (cross-substrat | 🟢 active |
 | **[quilt-arena](https://github.com/SuperInstance/quilt-arena)** | Various | quilt-arena | 🟢 active |
@@ -33956,7 +33956,7 @@ A detailed catalog of every repo in the SuperInstance organization — what it d
 - **Vessel:** Various
 - **Purpose:** ARCHIVED snapshots of the Mavis agent memory (MEMORY.md). Old ideas kept because they were often wrong here but useful somewhere else. See README.md.
 - **Research lineage:** Auto-categorized. Part of the AI agents ecosystem.
-- **Status:** active
+- **Status:** stalled
 
 ### [quilt-ai](https://github.com/SuperInstance/quilt-ai)
 - **Domain:** Other / Uncategorized
