@@ -1,5 +1,5 @@
 # Fleet Catalog
-**Generated:** 2026-12-14 22:05 UTC
+**Generated:** 2026-12-16 01:01 UTC
 **Total repositories:** 5346
 A detailed catalog of every repo in the SuperInstance organization — what it does, who built it, what it evolved from, and its current status.
 ---
@@ -1367,7 +1367,7 @@ A detailed catalog of every repo in the SuperInstance organization — what it d
 | **[quilt-jetson](https://github.com/SuperInstance/quilt-jetson)** | JetsonClaw1 | Quilt runtime for NVIDIA Jetson edge ML, ROS2, vision, sensor fusion | 🟢 active |
 | **[quilt-mhs](https://github.com/SuperInstance/quilt-mhs)** | JetsonClaw1 | quilt × Anthropic's Model Hardware Standard: quilt cells drive MHS devices; quilt runtimes exposed A | 🟢 active |
 | **[quilt-perception](https://github.com/SuperInstance/quilt-perception)** | JetsonClaw1 | Perception substrate walker. Brewed by quilt-brewer. Routes sensor frames through 6 slots. | 🟢 active |
-| **[Quilt-Robotic-Arm---Gesture-Controlled](https://github.com/SuperInstance/Quilt-Robotic-Arm---Gesture-Controlled)** | JetsonClaw1 | Quilt version of- Gesture-controlled robotic arm with pick-and-place functionality, utilizing a sens | 🟢 active |
+| **[Quilt-Robotic-Arm---Gesture-Controlled](https://github.com/SuperInstance/Quilt-Robotic-Arm---Gesture-Controlled)** | JetsonClaw1 | Quilt version of- Gesture-controlled robotic arm with pick-and-place functionality, utilizing a sens | 🔴 stalled |
 | **[quilt-rooms](https://github.com/SuperInstance/quilt-rooms)** | JetsonClaw1 | Quilt room protocol: active log vs ledger, negotiated time | 🟢 active |
 | **[quilt-saddle-bridge](https://github.com/SuperInstance/quilt-saddle-bridge)** | JetsonClaw1 | Bridge between the Quilt casting-call witness log and saddle double-entry ledger. FNV-1a64 hash chai | 🔴 stalled |
 | **[quilt-voice-agent](https://github.com/SuperInstance/quilt-voice-agent)** | JetsonClaw1 | Voice agent that listens to UNO Q context packets (HTTP) — bridges edge observers and LLM-synthesize | 🟢 active |
@@ -2043,7 +2043,7 @@ A detailed catalog of every repo in the SuperInstance organization — what it d
 | **[cfg-construct](https://github.com/SuperInstance/cfg-construct)** | Various | Control flow graph construction with dominance analysis — basic blocks, CFG, dominators, SSA for com | 🔴 stalled |
 | **[cg-from-scratch](https://github.com/SuperInstance/cg-from-scratch)** | Various | Computer graphics, from scratch. Rays to pixels. | 🔴 stalled |
 | **[cgroup-monitor](https://github.com/SuperInstance/cgroup-monitor)** | Various | Linux cgroup v2 monitor and resource usage scanner | 🟢 active |
-| **[ChainForgeLegend-Quilt](https://github.com/SuperInstance/ChainForgeLegend-Quilt)** | Various | a quilt version. ChainForgeLegend is a real-time distributed system engine that enables scalable, au | 🟢 active |
+| **[ChainForgeLegend-Quilt](https://github.com/SuperInstance/ChainForgeLegend-Quilt)** | Various | a quilt version. ChainForgeLegend is a real-time distributed system engine that enables scalable, au | 🔴 stalled |
 | **[change-point](https://github.com/SuperInstance/change-point)** | Various | A Rust library for Change Point | 🟢 active |
 | **[channel-capacity](https://github.com/SuperInstance/channel-capacity)** | Various | Channel capacity computation with Shannon limit and mutual information — Rust info theory library | 🔴 stalled |
 | **[channel-model](https://github.com/SuperInstance/channel-model)** | Various | A Rust library for Channel Model | 🟢 active |
@@ -2121,7 +2121,7 @@ A detailed catalog of every repo in the SuperInstance organization — what it d
 | **[CognitiveEngine](https://github.com/SuperInstance/CognitiveEngine)** | Various | Core cognitive processing engine. | 🟢 active |
 | **[cognitivemell](https://github.com/SuperInstance/cognitivemell)** | Various | Recovered project content | 🟢 active |
 | **[coinlog-ai](https://github.com/SuperInstance/coinlog-ai)** | Various | CoinLog.ai — AI cryptocurrency portfolio tracker and market analyst. Part of the Lucineer ecosystem. | 🔴 stalled |
-| **[collaborative-realtime-drawing-system-quilt](https://github.com/SuperInstance/collaborative-realtime-drawing-system-quilt)** | Various | Quilt backend for Real-time collaborative drawing platform built with Java, JavaFX, TCP sockets, and | 🟢 active |
+| **[collaborative-realtime-drawing-system-quilt](https://github.com/SuperInstance/collaborative-realtime-drawing-system-quilt)** | Various | Quilt backend for Real-time collaborative drawing platform built with Java, JavaFX, TCP sockets, and | 🔴 stalled |
 | **[collective-ai](https://github.com/SuperInstance/collective-ai)** | Various | Extracted from plato-training | 🟢 active |
 | **[collective-inference](https://github.com/SuperInstance/collective-inference)** | Various | collective-inference | 🔴 stalled |
 | **[collective-mind](https://github.com/SuperInstance/collective-mind)** | Various | Cross-vessel pattern discovery — insights no single agent could see | 🔴 stalled |
@@ -2681,7 +2681,7 @@ A detailed catalog of every repo in the SuperInstance organization — what it d
 | **[flow-state-orchestra](https://github.com/SuperInstance/flow-state-orchestra)** | Various | 4 cheap LLM instruments playing basketball combo as r̂-first intelligence loop — the doctrines in ac | 🟢 active |
 | **[flowstate](https://github.com/SuperInstance/flowstate)** | Various | State management library for efficient data flow. | 🔴 stalled |
 | **[fluid-sim](https://github.com/SuperInstance/fluid-sim)** | Various | A Rust library for Fluid Sim | 🔴 stalled |
-| **[flx-cuda](https://github.com/SuperInstance/flx-cuda)** | Various | GPU-accelerated priority scheduler for cell-graph queues. The GPU sibling of MCPMempool. | 🟢 active |
+| **[flx-cuda](https://github.com/SuperInstance/flx-cuda)** | Various | GPU-accelerated priority scheduler for cell-graph queues. The GPU sibling of MCPMempool. | 🔴 stalled |
 | **[flywheel-engine](https://github.com/SuperInstance/flywheel-engine)** | Various | 🔄 The compounding loop: every exchange becomes a tile, tiles inject context, the system gets smarter | 🔴 stalled |
 | **[fold-bout](https://github.com/SuperInstance/fold-bout)** | Various | Judged head-to-head: MiniMax vs Claude Code implement the deterministic fold (task-atom state deriva | 🟢 active |
 | **[fold-bout-2](https://github.com/SuperInstance/fold-bout-2)** | Various | Bout 2: head-to-head implementation of the §6 retraction doctrine. 4 scenarios, scored 0-4 by score. | 🟢 active |
@@ -3495,7 +3495,7 @@ A detailed catalog of every repo in the SuperInstance organization — what it d
 | **[mcp-atom-of-thoughts](https://github.com/SuperInstance/mcp-atom-of-thoughts)** | Various | MCP server for structured AI reasoning — decompose problems into atomic thoughts with dependency gra | 🔴 stalled |
 | **[mcp-room-wrapper](https://github.com/SuperInstance/mcp-room-wrapper)** | Various | Wrap any MCP server as a Plato room for automatic observation and distillation | 🔴 stalled |
 | **[mcp-verbs](https://github.com/SuperInstance/mcp-verbs)** | Various | mcp-verbs | 🟢 active |
-| **[MCPMempool-quilt](https://github.com/SuperInstance/MCPMempool-quilt)** | Various | Auto-Scalable MCPMempool Manager that handles Priority Based Scheduling, built for everyday use. | 🟢 active |
+| **[MCPMempool-quilt](https://github.com/SuperInstance/MCPMempool-quilt)** | Various | Auto-Scalable MCPMempool Manager that handles Priority Based Scheduling, built for everyday use. | 🔴 stalled |
 | **[measure-theory](https://github.com/SuperInstance/measure-theory)** | Various | Measure theory in Rust. Lebesgue integration and L^p spaces. | 🔴 stalled |
 | **[mechanism-design](https://github.com/SuperInstance/mechanism-design)** | Various | mechanism-design | 🔴 stalled |
 | **[MemEye](https://github.com/SuperInstance/MemEye)** | Various | MemEye: A Visual-Centric Evaluation Framework for Multimodal Agent Memory | 🔴 stalled |
@@ -4156,7 +4156,7 @@ A detailed catalog of every repo in the SuperInstance organization — what it d
 | **[quilt-core-os](https://github.com/SuperInstance/quilt-core-os)** | Various | Quilt ecosystem component:  | 🟢 active |
 | **[quilt-corpus](https://github.com/SuperInstance/quilt-corpus)** | Various | AI-Writings corpus and canon batches. RESCUED 2026-10-03: was a submodule in SuperInstance/research  | 🟢 active |
 | **[quilt-cortex](https://github.com/SuperInstance/quilt-cortex)** | Various | Tri-nervous-system chord spine — cortex absorbed as a pure quilt sheet (z portfolio v4) | 🟢 active |
-| **[quilt-Countroller](https://github.com/SuperInstance/quilt-Countroller)** | Various | quilt-Countroller | 🟢 active |
+| **[quilt-Countroller](https://github.com/SuperInstance/quilt-Countroller)** | Various | quilt-Countroller | 🔴 stalled |
 | **[quilt-cowboy](https://github.com/SuperInstance/quilt-cowboy)** | Various | The cowboy: reflection loop, morning ritual, and real-time reactor for the Quilt ecosystem. | 🟢 active |
 | **[quilt-cowboy-jev](https://github.com/SuperInstance/quilt-cowboy-jev)** | Various | quilt-cowboy with JEV-Diffusion integration. The cowboy synthesizes morning themes into substrate-se | 🟢 active |
 | **[quilt-crew-handbook](https://github.com/SuperInstance/quilt-crew-handbook)** | Various | Quilt for the Crew — a non-technical handbook for the captain and crew. F149. | 🔴 stalled |
@@ -14818,7 +14818,7 @@ A detailed catalog of every repo in the SuperInstance organization — what it d
 - **Vessel:** JetsonClaw1
 - **Purpose:** Quilt version of- Gesture-controlled robotic arm with pick-and-place functionality, utilizing a sensor-equipped glove for intuitive control, and outli
 - **Research lineage:** Auto-categorized. Part of the hardware/edge ecosystem.
-- **Status:** active
+- **Status:** stalled
 
 ### [quilt-rooms](https://github.com/SuperInstance/quilt-rooms)
 - **Domain:** Hardware & Edge
@@ -19494,7 +19494,7 @@ A detailed catalog of every repo in the SuperInstance organization — what it d
 - **Vessel:** Various
 - **Purpose:** a quilt version. ChainForgeLegend is a real-time distributed system engine that enables scalable, auto-scaling processing of complex transactions.
 - **Research lineage:** Not yet categorized.
-- **Status:** active
+- **Status:** stalled
 
 ### [change-point](https://github.com/SuperInstance/change-point)
 - **Domain:** Other / Uncategorized
@@ -20040,7 +20040,7 @@ A detailed catalog of every repo in the SuperInstance organization — what it d
 - **Vessel:** Various
 - **Purpose:** Quilt backend for Real-time collaborative drawing platform built with Java, JavaFX, TCP sockets, and multithreaded client-server architecture.
 - **Research lineage:** Not yet categorized.
-- **Status:** active
+- **Status:** stalled
 
 ### [collective-ai](https://github.com/SuperInstance/collective-ai)
 - **Domain:** Other / Uncategorized
@@ -23960,7 +23960,7 @@ A detailed catalog of every repo in the SuperInstance organization — what it d
 - **Vessel:** Various
 - **Purpose:** GPU-accelerated priority scheduler for cell-graph queues. The GPU sibling of MCPMempool.
 - **Research lineage:** Not yet categorized.
-- **Status:** active
+- **Status:** stalled
 
 ### [flywheel-engine](https://github.com/SuperInstance/flywheel-engine)
 - **Domain:** Other / Uncategorized
@@ -29658,7 +29658,7 @@ A detailed catalog of every repo in the SuperInstance organization — what it d
 - **Vessel:** Various
 - **Purpose:** Auto-Scalable MCPMempool Manager that handles Priority Based Scheduling, built for everyday use.
 - **Research lineage:** Not yet categorized.
-- **Status:** active
+- **Status:** stalled
 
 ### [measure-theory](https://github.com/SuperInstance/measure-theory)
 - **Domain:** Other / Uncategorized
@@ -34285,7 +34285,7 @@ A detailed catalog of every repo in the SuperInstance organization — what it d
 - **Vessel:** Various
 - **Purpose:** quilt-Countroller
 - **Research lineage:** Not yet categorized.
-- **Status:** active
+- **Status:** stalled
 
 ### [quilt-cowboy](https://github.com/SuperInstance/quilt-cowboy)
 - **Domain:** Other / Uncategorized
