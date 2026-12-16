@@ -1,6 +1,6 @@
 # Concept Index
 
-**Generated:** 2026-12-16 01:01 UTC
+**Generated:** 2026-12-16 15:55 UTC
 
 Fleet concepts organized by topic. Each concept links to the repos that implement it.
 
@@ -4677,6 +4677,7 @@ Fleet concepts organized by topic. Each concept links to the repos that implemen
 - [fredholm-equation](https://github.com/SuperInstance/fredholm-equation)
 - [free-energy](https://github.com/SuperInstance/free-energy)
 - [free-probability](https://github.com/SuperInstance/free-probability)
+- [freefall-thor](https://github.com/SuperInstance/freefall-thor)
 - [frobenius-norm](https://github.com/SuperInstance/frobenius-norm)
 - [frontends](https://github.com/SuperInstance/frontends)
 - [frozen-model-rl](https://github.com/SuperInstance/frozen-model-rl)
@@ -4701,6 +4702,7 @@ Fleet concepts organized by topic. Each concept links to the repos that implemen
 - [gauss-markov](https://github.com/SuperInstance/gauss-markov)
 - [gc-pid-bridge](https://github.com/SuperInstance/gc-pid-bridge)
 - [gen-llvm](https://github.com/SuperInstance/gen-llvm)
+- [gen3d-thor](https://github.com/SuperInstance/gen3d-thor)
 - [genetic-search](https://github.com/SuperInstance/genetic-search)
 - [geohash-encoder](https://github.com/SuperInstance/geohash-encoder)
 - [gesture-kit](https://github.com/SuperInstance/gesture-kit)
@@ -6266,6 +6268,7 @@ Fleet concepts organized by topic. Each concept links to the repos that implemen
 - [the-technician-courses](https://github.com/SuperInstance/the-technician-courses)
 - [thermal-budget](https://github.com/SuperInstance/thermal-budget)
 - [thermodynamics](https://github.com/SuperInstance/thermodynamics)
+- [thor-night-programme](https://github.com/SuperInstance/thor-night-programme)
 - [thought-amplifier](https://github.com/SuperInstance/thought-amplifier)
 - [three-forms-of-evidence](https://github.com/SuperInstance/three-forms-of-evidence)
 - [three-forms-of-forgetting](https://github.com/SuperInstance/three-forms-of-forgetting)

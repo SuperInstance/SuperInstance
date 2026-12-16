@@ -1,6 +1,6 @@
 # Fleet Catalog
-**Generated:** 2026-12-16 01:01 UTC
-**Total repositories:** 5346
+**Generated:** 2026-12-16 15:55 UTC
+**Total repositories:** 5349
 A detailed catalog of every repo in the SuperInstance organization — what it does, who built it, what it evolved from, and its current status.
 ---
 
@@ -2722,6 +2722,7 @@ A detailed catalog of every repo in the SuperInstance organization — what it d
 | **[free-probability](https://github.com/SuperInstance/free-probability)** | Various | Free probability theory in Rust — free convolution, R-transform, free entropy, random matrices. The  | 🔴 stalled |
 | **[free-probability-c](https://github.com/SuperInstance/free-probability-c)** | Various | Free probability theory in C — R-transform, Marchenko-Pastur distribution, and random matrix analysi | 🔴 stalled |
 | **[free-probability-rs](https://github.com/SuperInstance/free-probability-rs)** | Various | Free probability theory in Rust — R-transform, S-transform, and random matrix analysis for the Super | 🔴 stalled |
+| **[freefall-thor](https://github.com/SuperInstance/freefall-thor)** | Various | freefall-thor | 🟢 active |
 | **[friendly-fox](https://github.com/SuperInstance/friendly-fox)** | Various | Argentine ant model for cooperative agent fleets | 🔴 stalled |
 | **[frobenius-norm](https://github.com/SuperInstance/frobenius-norm)** | Various | A Rust library for Frobenius Norm | 🟢 active |
 | **[from-fleet](https://github.com/SuperInstance/from-fleet)** | Various | Preserved workspace artifact | 🔴 stalled |
@@ -2751,6 +2752,7 @@ A detailed catalog of every repo in the SuperInstance organization — what it d
 | **[gauss-markov](https://github.com/SuperInstance/gauss-markov)** | Various | A Rust library for Gauss Markov | 🟢 active |
 | **[gc-pid-bridge](https://github.com/SuperInstance/gc-pid-bridge)** | Various | Rust bridge between gc-intelligent.sh and ternary-pid — host-level disk PID controller | 🔴 stalled |
 | **[gen-llvm](https://github.com/SuperInstance/gen-llvm)** | Various | A playground to learn Inkwell  | ⚫ deprecated |
+| **[gen3d-thor](https://github.com/SuperInstance/gen3d-thor)** | Various | gen3d-thor | 🟢 active |
 | **[genetic-search](https://github.com/SuperInstance/genetic-search)** | Various | Genetic algorithms with selection, crossover, mutation operators — Rust optimization library | 🔴 stalled |
 | **[GeoFlood](https://github.com/SuperInstance/GeoFlood)** | Various | The code GeoFlood is a new distributed parallel adaptive computational model for overland flows base | ⚫ deprecated |
 | **[geohash-encoder](https://github.com/SuperInstance/geohash-encoder)** | Various | A Rust library for Geohash Encoder | 🔴 stalled |
@@ -5170,6 +5172,7 @@ A detailed catalog of every repo in the SuperInstance organization — what it d
 | **[thermal-budget](https://github.com/SuperInstance/thermal-budget)** | Various | Thermal budget management for SuperInstance compute infrastructure | 🔴 stalled |
 | **[thermal-equilibrium](https://github.com/SuperInstance/thermal-equilibrium)** | Various | Thermal metaphor for multi-agent load balancing | 🔴 stalled |
 | **[thermodynamics](https://github.com/SuperInstance/thermodynamics)** | Various | Thermodynamics in Rust — ideal gas, Carnot cycle, entropy, thermodynamic potentials, heat engines | 🔴 stalled |
+| **[thor-night-programme](https://github.com/SuperInstance/thor-night-programme)** | Various | thor-night-programme | 🟢 active |
 | **[thought-amplifier](https://github.com/SuperInstance/thought-amplifier)** | Various | thought-amplifier | 🔴 stalled |
 | **[three-forms-of-evidence](https://github.com/SuperInstance/three-forms-of-evidence)** | Various | Three canonical forms of evidence (R10 canon) | 🟢 active |
 | **[three-forms-of-forgetting](https://github.com/SuperInstance/three-forms-of-forgetting)** | Various | Three canonical forms of forgetting (R10 canon) | 🟢 active |
@@ -24242,6 +24245,13 @@ A detailed catalog of every repo in the SuperInstance organization — what it d
 - **Research lineage:** Not yet categorized.
 - **Status:** stalled
 
+### [freefall-thor](https://github.com/SuperInstance/freefall-thor)
+- **Domain:** Other / Uncategorized
+- **Vessel:** Various
+- **Purpose:** freefall-thor
+- **Research lineage:** Not yet categorized.
+- **Status:** active
+
 ### [friendly-fox](https://github.com/SuperInstance/friendly-fox)
 - **Domain:** Other / Uncategorized
 - **Vessel:** Various
@@ -24444,6 +24454,13 @@ A detailed catalog of every repo in the SuperInstance organization — what it d
 - **Purpose:** A playground to learn Inkwell 
 - **Research lineage:** Not yet categorized.
 - **Status:** deprecated
+
+### [gen3d-thor](https://github.com/SuperInstance/gen3d-thor)
+- **Domain:** Other / Uncategorized
+- **Vessel:** Various
+- **Purpose:** gen3d-thor
+- **Research lineage:** Not yet categorized.
+- **Status:** active
 
 ### [genetic-search](https://github.com/SuperInstance/genetic-search)
 - **Domain:** Other / Uncategorized
@@ -41377,6 +41394,13 @@ A detailed catalog of every repo in the SuperInstance organization — what it d
 - **Purpose:** Thermodynamics in Rust — ideal gas, Carnot cycle, entropy, thermodynamic potentials, heat engines
 - **Research lineage:** Not yet categorized.
 - **Status:** stalled
+
+### [thor-night-programme](https://github.com/SuperInstance/thor-night-programme)
+- **Domain:** Other / Uncategorized
+- **Vessel:** Various
+- **Purpose:** thor-night-programme
+- **Research lineage:** Not yet categorized.
+- **Status:** active
 
 ### [thought-amplifier](https://github.com/SuperInstance/thought-amplifier)
 - **Domain:** Other / Uncategorized
