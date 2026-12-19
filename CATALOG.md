@@ -1,6 +1,6 @@
 # Fleet Catalog
-**Generated:** 2026-12-18 11:02 UTC
-**Total repositories:** 5349
+**Generated:** 2026-12-19 10:34 UTC
+**Total repositories:** 5350
 A detailed catalog of every repo in the SuperInstance organization — what it does, who built it, what it evolved from, and its current status.
 ---
 
@@ -1311,6 +1311,7 @@ A detailed catalog of every repo in the SuperInstance organization — what it d
 | **[moth-ledger](https://github.com/SuperInstance/moth-ledger)** | JetsonClaw1 | MOTH findings as quilt-native receipted cells — the receipt spine of the moth family | 🟢 active |
 | **[negative-knowledge](https://github.com/SuperInstance/negative-knowledge)** | JetsonClaw1 | Negative knowledge as the primary computational resource — knowing where violations are NOT is cheap | 🔴 stalled |
 | **[negative-space-interpolator](https://github.com/SuperInstance/negative-space-interpolator)** | JetsonClaw1 | Continuous field theory for PLATO knowledge tiles — gap detection, RBF interpolation, emergence prec | 🔴 stalled |
+| **[neon-brass-thor](https://github.com/SuperInstance/neon-brass-thor)** | JetsonClaw1 | Neon Brass model league on a Jetson Thor + rendered ProArt seat: bot profiles, league runner, LAN da | 🟢 active |
 | **[nerve-agent](https://github.com/SuperInstance/nerve-agent)** | JetsonClaw1 | Čech nerve and nerve theorem for sensor/agent network coverage | 🔴 stalled |
 | **[nexus-edge-runtime](https://github.com/SuperInstance/nexus-edge-runtime)** | JetsonClaw1 | Edge runtime for autonomous agents — bytecode VM, INCREMENTS trust, wire protocol, safety system, in | 🔴 stalled |
 | **[nexus-git-agent](https://github.com/SuperInstance/nexus-git-agent)** | JetsonClaw1 | Cloud-side brain for edge intelligence fleets. Jetson + ESP32 + Cocapn coordination. | 🔴 stalled |
@@ -2111,7 +2112,7 @@ A detailed catalog of every repo in the SuperInstance organization — what it d
 | **[codegen-llvm](https://github.com/SuperInstance/codegen-llvm)** | Various | A Rust library for Codegen Llvm | 🟢 active |
 | **[codelog-ai](https://github.com/SuperInstance/codelog-ai)** | Various | CodeLog.ai — AI coding assistant and project tracker. Part of the Lucineer ecosystem. | 🔴 stalled |
 | **[codespace-worker](https://github.com/SuperInstance/codespace-worker)** | Various | 🚀 GitHub Codespaces worker utilities — run commands remotely in ephemeral x86_64 codespaces, pipelin | 🟢 active |
-| **[coding-3d](https://github.com/SuperInstance/coding-3d)** | Various | Repository test sur AI-Factory | 🟢 active |
+| **[coding-3d](https://github.com/SuperInstance/coding-3d)** | Various | Repository test sur AI-Factory | 🔴 stalled |
 | **[coev](https://github.com/SuperInstance/coev)** | Various | Adversarial coevolution engine with champion-integrity auditing. Zero-dep Node. Extracted from pong- | 🟢 active |
 | **[coff-parser](https://github.com/SuperInstance/coff-parser)** | Various | A Rust library for Coff Parser | 🔴 stalled |
 | **[cog-lab](https://github.com/SuperInstance/cog-lab)** | Various | The Cog Thesis, tested: are cellular-system cells trainable from simulated I/O? Determinacy + transf | 🟢 active |
@@ -3589,7 +3590,7 @@ A detailed catalog of every repo in the SuperInstance organization — what it d
 | **[muse-join](https://github.com/SuperInstance/muse-join)** | Various | One command gives a Muse agent permanent, revocable SSH access to your machine — dedicated keypair,  | 🟢 active |
 | **[music-vibe-experiments](https://github.com/SuperInstance/music-vibe-experiments)** | Various | Music vibe embedding experiments — generating MIDI from vibe space, dimension sweeps, style prototyp | 🔴 stalled |
 | **[musicdb-to-json](https://github.com/SuperInstance/musicdb-to-json)** | Various | Extract track, artist, album and playlist data from an Apple Music musicdb file. | 🔴 stalled |
-| **[musician-soul](https://github.com/SuperInstance/musician-soul)** | Various | Vector DB personas that learn musicians through MIDI digestion and develop emergent musical soul thr | 🟢 active |
+| **[musician-soul](https://github.com/SuperInstance/musician-soul)** | Various | Vector DB personas that learn musicians through MIDI digestion and develop emergent musical soul thr | 🔴 stalled |
 | **[musician-soul-v2](https://github.com/SuperInstance/musician-soul-v2)** | Various | musician-soul-v2 - SuperInstance ecosystem crate | 🔴 stalled |
 | **[musiclog-ai](https://github.com/SuperInstance/musiclog-ai)** | Various | AI music companion — mood playlists, genre exploration, artist discovery, listening history | 🔴 stalled |
 | **[mux-demux](https://github.com/SuperInstance/mux-demux)** | Various | Rust crate: mux-demux | 🔴 stalled |
@@ -4799,7 +4800,7 @@ A detailed catalog of every repo in the SuperInstance organization — what it d
 | **[temporal-logic](https://github.com/SuperInstance/temporal-logic)** | Various | temporal-logic | 🔴 stalled |
 | **[temporal-pattern](https://github.com/SuperInstance/temporal-pattern)** | Various | Temporal pattern library for agent specification — response, precedence, existence, absence, scope,  | 🔴 stalled |
 | **[tender](https://github.com/SuperInstance/tender)** | Various | Mobile fleet provisioning and logistics for AI agent operations | 🔴 stalled |
-| **[tensor-midi](https://github.com/SuperInstance/tensor-midi)** | Various | Tensor-based MIDI timing for musical agent dialogue cadence | 🟢 active |
+| **[tensor-midi](https://github.com/SuperInstance/tensor-midi)** | Various | Tensor-based MIDI timing for musical agent dialogue cadence | 🔴 stalled |
 | **[ternary-accumulator](https://github.com/SuperInstance/ternary-accumulator)** | Various | Ternary gradient accumulation for sign-based training. Majority vote, momentum, entropy, checkpoint/ | 🔴 stalled |
 | **[ternary-activation](https://github.com/SuperInstance/ternary-activation)** | Various | ternary-activation - SuperInstance ecosystem crate | 🔴 stalled |
 | **[ternary-active-inference](https://github.com/SuperInstance/ternary-active-inference)** | Various | Active Inference with ternary {-1,0,+1} actions: generative models, variational Bayes, expected free | 🔴 stalled |
@@ -14424,6 +14425,13 @@ A detailed catalog of every repo in the SuperInstance organization — what it d
 - **Research lineage:** Auto-categorized. Part of the hardware/edge ecosystem.
 - **Status:** stalled
 
+### [neon-brass-thor](https://github.com/SuperInstance/neon-brass-thor)
+- **Domain:** Hardware & Edge
+- **Vessel:** JetsonClaw1
+- **Purpose:** Neon Brass model league on a Jetson Thor + rendered ProArt seat: bot profiles, league runner, LAN dashboard
+- **Research lineage:** Auto-categorized. Part of the hardware/edge ecosystem.
+- **Status:** active
+
 ### [nerve-agent](https://github.com/SuperInstance/nerve-agent)
 - **Domain:** Hardware & Edge
 - **Vessel:** JetsonClaw1
@@ -19973,7 +19981,7 @@ A detailed catalog of every repo in the SuperInstance organization — what it d
 - **Vessel:** Various
 - **Purpose:** Repository test sur AI-Factory
 - **Research lineage:** Not yet categorized.
-- **Status:** active
+- **Status:** stalled
 
 ### [coev](https://github.com/SuperInstance/coev)
 - **Domain:** Other / Uncategorized
@@ -30319,7 +30327,7 @@ A detailed catalog of every repo in the SuperInstance organization — what it d
 - **Vessel:** Various
 - **Purpose:** Vector DB personas that learn musicians through MIDI digestion and develop emergent musical soul through jam sessions. Influence → What-Works → Soul.
 - **Research lineage:** Not yet categorized.
-- **Status:** active
+- **Status:** stalled
 
 ### [musician-soul-v2](https://github.com/SuperInstance/musician-soul-v2)
 - **Domain:** Other / Uncategorized
@@ -38789,7 +38797,7 @@ A detailed catalog of every repo in the SuperInstance organization — what it d
 - **Vessel:** Various
 - **Purpose:** Tensor-based MIDI timing for musical agent dialogue cadence
 - **Research lineage:** Auto-categorized. Part of the AI agents ecosystem.
-- **Status:** active
+- **Status:** stalled
 
 ### [ternary-accumulator](https://github.com/SuperInstance/ternary-accumulator)
 - **Domain:** Other / Uncategorized

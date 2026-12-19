@@ -1,6 +1,6 @@
 # Concept Index
 
-**Generated:** 2026-12-18 11:02 UTC
+**Generated:** 2026-12-19 10:34 UTC
 
 Fleet concepts organized by topic. Each concept links to the repos that implement it.
 
@@ -5277,6 +5277,7 @@ Fleet concepts organized by topic. Each concept links to the repos that implemen
 - [negative-space-core-python](https://github.com/SuperInstance/negative-space-core-python)
 - [negative-space-testing](https://github.com/SuperInstance/negative-space-testing)
 - [negctl](https://github.com/SuperInstance/negctl)
+- [neon-brass-thor](https://github.com/SuperInstance/neon-brass-thor)
 - [network-flow](https://github.com/SuperInstance/network-flow)
 - [network-science](https://github.com/SuperInstance/network-science)
 - [next.js](https://github.com/SuperInstance/next.js)
