@@ -1,6 +1,6 @@
 # Concept Index
 
-**Generated:** 2026-12-19 10:34 UTC
+**Generated:** 2026-12-20 10:41 UTC
 
 Fleet concepts organized by topic. Each concept links to the repos that implement it.
 
@@ -2756,6 +2756,7 @@ Fleet concepts organized by topic. Each concept links to the repos that implemen
 - [platoclaw](https://github.com/SuperInstance/platoclaw)
 - [playerlog-agent](https://github.com/SuperInstance/playerlog-agent)
 - [plugin-dashboard](https://github.com/SuperInstance/plugin-dashboard)
+- [pm-ar](https://github.com/SuperInstance/pm-ar)
 - [polln](https://github.com/SuperInstance/polln)
 - [poly-gan-shipyard](https://github.com/SuperInstance/poly-gan-shipyard)
 - [polychora-temporal](https://github.com/SuperInstance/polychora-temporal)
@@ -5277,6 +5278,7 @@ Fleet concepts organized by topic. Each concept links to the repos that implemen
 - [negative-space-core-python](https://github.com/SuperInstance/negative-space-core-python)
 - [negative-space-testing](https://github.com/SuperInstance/negative-space-testing)
 - [negctl](https://github.com/SuperInstance/negctl)
+- [neon-brass](https://github.com/SuperInstance/neon-brass)
 - [neon-brass-thor](https://github.com/SuperInstance/neon-brass-thor)
 - [network-flow](https://github.com/SuperInstance/network-flow)
 - [network-science](https://github.com/SuperInstance/network-science)
