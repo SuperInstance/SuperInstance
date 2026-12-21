@@ -1,14 +1,14 @@
 {
- "generated": "2026-12-14T09:41:29Z",
+ "generated": "2026-12-21T00:44:06Z",
  "source": "CATALOG.md",
- "catalogGenerated": "2026-12-13",
- "catalogTotal": 5346,
- "parsed": 5346,
+ "catalogGenerated": "2026-12-20",
+ "catalogTotal": 5352,
+ "parsed": 5352,
  "catalogMissing": [],
  "tier3Note": "tier-3 (orphan+stale) populates once the CATALOG generator fetches pushedAt/isArchived (meta repo PR #19, catalog-v2); until then every row reads active",
  "tiers": {
   "1": 27,
-  "2": 5319,
+  "2": 5325,
   "3": 0
  },
  "vessels": [
@@ -18130,6 +18130,15 @@
    "tier": 2
   },
   {
+   "name": "freefall-thor",
+   "family": "other-uncategorized",
+   "vessel": "Various",
+   "mission": "freefall-thor",
+   "state": "active",
+   "bornFrom": [],
+   "tier": 2
+  },
+  {
    "name": "friendly-fox",
    "family": "other-uncategorized",
    "vessel": "Various",
@@ -18467,6 +18476,15 @@
    "family": "other-uncategorized",
    "vessel": "Various",
    "mission": "A playground to learn Inkwell",
+   "state": "active",
+   "bornFrom": [],
+   "tier": 2
+  },
+  {
+   "name": "gen3d-thor",
+   "family": "other-uncategorized",
+   "vessel": "Various",
+   "mission": "gen3d-thor",
    "state": "active",
    "bornFrom": [],
    "tier": 2
@@ -27886,6 +27904,24 @@
    "tier": 2
   },
   {
+   "name": "neon-brass",
+   "family": "other-uncategorized",
+   "vessel": "Various",
+   "mission": "Steampunk-neon 1v1 RTS in Godot where any player can be a local LLM, with a high-speed data-collecti",
+   "state": "active",
+   "bornFrom": [],
+   "tier": 2
+  },
+  {
+   "name": "neon-brass-thor",
+   "family": "hardware-edge",
+   "vessel": "JetsonClaw1",
+   "mission": "Neon Brass model league on a Jetson Thor + rendered ProArt seat: bot profiles, league runner, LAN da",
+   "state": "active",
+   "bornFrom": [],
+   "tier": 2
+  },
+  {
    "name": "nerve-agent",
    "family": "hardware-edge",
    "vessel": "JetsonClaw1",
@@ -32786,6 +32822,15 @@
    "family": "other-uncategorized",
    "vessel": "Various",
    "mission": "Plugin runtime for OpenShell — sandboxed execution and lifecycle",
+   "state": "active",
+   "bornFrom": [],
+   "tier": 2
+  },
+  {
+   "name": "pm-ar",
+   "family": "other-uncategorized",
+   "vessel": "Various",
+   "mission": "Precision-Mapped Agentic Runtime (PM-AR): GPIP/MS-HBM/hyperalignment adaptation runtime, tested on t",
    "state": "active",
    "bornFrom": [],
    "tier": 2
@@ -45782,6 +45827,15 @@
    "family": "other-uncategorized",
    "vessel": "Various",
    "mission": "Thermodynamics in Rust — ideal gas, Carnot cycle, entropy, thermodynamic potentials, heat engines",
+   "state": "active",
+   "bornFrom": [],
+   "tier": 2
+  },
+  {
+   "name": "thor-night-programme",
+   "family": "other-uncategorized",
+   "vessel": "Various",
+   "mission": "thor-night-programme",
    "state": "active",
    "bornFrom": [],
    "tier": 2
