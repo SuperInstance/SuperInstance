@@ -1,5 +1,5 @@
 # Fleet Catalog
-**Generated:** 2026-12-20 10:41 UTC
+**Generated:** 2026-12-21 12:45 UTC
 **Total repositories:** 5352
 A detailed catalog of every repo in the SuperInstance organization — what it does, who built it, what it evolved from, and its current status.
 ---
@@ -4238,7 +4238,7 @@ A detailed catalog of every repo in the SuperInstance organization — what it d
 | **[quilt-papers](https://github.com/SuperInstance/quilt-papers)** | Various | Convert canon lore to academic paper format — title, abstract, body, bibtex | 🟢 active |
 | **[quilt-picker](https://github.com/SuperInstance/quilt-picker)** | Various | Learned opener selection (Wilson + heuristic prior) for the Quilt substrate. | 🔴 stalled |
 | **[quilt-pincher](https://github.com/SuperInstance/quilt-pincher)** | Various | A reflex engine built entirely from Quilt cells. Federates across cloud, workstation, and ESP32. | 🟢 active |
-| **[quilt-playground](https://github.com/SuperInstance/quilt-playground)** | Various | A 3-tab sandbox for kids/teens/designers: compose music, discover cells, play cooperative fiction. U | 🟢 active |
+| **[quilt-playground](https://github.com/SuperInstance/quilt-playground)** | Various | A 3-tab sandbox for kids/teens/designers: compose music, discover cells, play cooperative fiction. U | 🔴 stalled |
 | **[quilt-playtest](https://github.com/SuperInstance/quilt-playtest)** | Various | Engine investigation: 12 playtest patches against SuperInstance/quilt, 36/36 upstream engine tests g | 🟢 active |
 | **[quilt-port](https://github.com/SuperInstance/quilt-port)** | Various | The user's port to their quilts. Open-source SDK + cost-plus hosted service. Four projections (ESP32 | 🟢 active |
 | **[quilt-precommit](https://github.com/SuperInstance/quilt-precommit)** | Various | A git pre-commit hook for git.pp record.json files. Validates against git.pp-doctor. Blocks the comm | 🟢 active |
@@ -34865,7 +34865,7 @@ A detailed catalog of every repo in the SuperInstance organization — what it d
 - **Vessel:** Various
 - **Purpose:** A 3-tab sandbox for kids/teens/designers: compose music, discover cells, play cooperative fiction. Updated with Cells Discovery mode.
 - **Research lineage:** Not yet categorized.
-- **Status:** active
+- **Status:** stalled
 
 ### [quilt-playtest](https://github.com/SuperInstance/quilt-playtest)
 - **Domain:** Other / Uncategorized
