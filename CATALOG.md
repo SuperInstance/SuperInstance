@@ -1,6 +1,6 @@
 # Fleet Catalog
-**Generated:** 2026-12-21 12:45 UTC
-**Total repositories:** 5352
+**Generated:** 2026-12-22 12:32 UTC
+**Total repositories:** 5353
 A detailed catalog of every repo in the SuperInstance organization — what it does, who built it, what it evolved from, and its current status.
 ---
 
@@ -48,7 +48,7 @@ A detailed catalog of every repo in the SuperInstance organization — what it d
 | **[superinstance-api](https://github.com/SuperInstance/superinstance-api)** | Oracle1 | The fleet's growing context brain: tiles + meaning + reflex + field + growth, with MCP tooling | 🟢 active |
 | **[SuperInstance-archive](https://github.com/SuperInstance/SuperInstance-archive)** | Oracle1 | SuperInstance portfolio snapshot: 6000+ files of operational scripts, multi-bot coordination, multi- | 🟢 active |
 | **[superinstance-harness](https://github.com/SuperInstance/superinstance-harness)** | Oracle1 | Self-optimizing development harness using γ + η = C conservation law — 25 build/quality patterns, CL | 🔴 stalled |
-| **[synesis-research](https://github.com/SuperInstance/synesis-research)** | Oracle1 | Design research for ~58 planned Rust crates: actor-rs, allocator-rs, async-rs, ... zkp-rs. Each subf | 🟢 active |
+| **[synesis-research](https://github.com/SuperInstance/synesis-research)** | Oracle1 | Design research for ~58 planned Rust crates: actor-rs, allocator-rs, async-rs, ... zkp-rs. Each subf | 🔴 stalled |
 | **[terax-gateway](https://github.com/SuperInstance/terax-gateway)** | Oracle1 | Terax REST API gateway — shell, filesystem, and fleet operations | 🔴 stalled |
 | **[token-vault](https://github.com/SuperInstance/token-vault)** | Oracle1 | Secure token storage system with AES-256-GCM encryption-at-rest for API keys, secrets, and credentia | 🔴 stalled |
 | **[training-architecture](https://github.com/SuperInstance/training-architecture)** | Oracle1 | Five training systems that compound: Boot Camp, Dojo, Keeper, Crystal Graph, Dead Reckoning | 🔴 stalled |
@@ -486,37 +486,37 @@ A detailed catalog of every repo in the SuperInstance organization — what it d
 | **[proof-vector-search](https://github.com/SuperInstance/proof-vector-search)** | Forgemaster | ⚒️ Float vs Constraint Theory: Vector similarity search benchmark. Quantization recall, memory, late | 🔴 stalled |
 | **[ptx-room](https://github.com/SuperInstance/ptx-room)** | Forgemaster | PLATO PTX room — CUDA assembly + constraint tightening + git-native. Edge synergy for Jetson. | 🔴 stalled |
 | **[pythagorean-quantize](https://github.com/SuperInstance/pythagorean-quantize)** | Forgemaster | Pythagorean triples, Eisenstein integers, eigenvalue quantization. Integer Laplacians snap to algebr | 🔴 stalled |
-| **[quf-vhdl](https://github.com/SuperInstance/quf-vhdl)** | Forgemaster | VHDL-2008 port of the Quilt Universal Format (QUF) — 5th substrate in the polyformalism, byte-exact  | 🔴 stalled |
+| **[quf-vhdl](https://github.com/SuperInstance/quf-vhdl)** | Forgemaster | VHDL-2008 port of the Quilt Universal Format (QUF) — 5th substrate in the polyformalism, byte-exact  | 🟢 active |
 | **[quilt-apps](https://github.com/SuperInstance/quilt-apps)** | Forgemaster | Production Quilt apps: portable inventory guardian, offline event signage, exam-integrity notepad, h | 🟢 active |
 | **[quilt-c](https://github.com/SuperInstance/quilt-c)** | Forgemaster | Polyformalism: Quilt in C (bare metal, the mathematical core) | 🟢 active |
 | **[quilt-canary](https://github.com/SuperInstance/quilt-canary)** | Forgemaster | FNV-1a 64-bit canary — the minimum polyformalism artifact in 5 languages | 🟢 active |
 | **[quilt-canary-port](https://github.com/SuperInstance/quilt-canary-port)** | Forgemaster | Polyformalism canary reference implementations in 5+ languages | 🟢 active |
 | **[quilt-cells](https://github.com/SuperInstance/quilt-cells)** | Forgemaster | The quilt cell specification: INPUT → OUTPUT + WHY + COST. Seeds, not constraints. | 🟢 active |
-| **[quilt-chapel](https://github.com/SuperInstance/quilt-chapel)** | Forgemaster | Polyformalism: Quilt in Chapel (distributed cell evaluation) | 🔴 stalled |
-| **[quilt-claude-charts](https://github.com/SuperInstance/quilt-claude-charts)** | Forgemaster | Claude-compatible artifacts for the Quilt polyformalism — cell taxonomy, fabric simulator, language  | 🔴 stalled |
-| **[quilt-cpp](https://github.com/SuperInstance/quilt-cpp)** | Forgemaster | Polyformalism: Quilt in C++ (templates reveal the cell kind lattice) | 🔴 stalled |
-| **[quilt-csharp](https://github.com/SuperInstance/quilt-csharp)** | Forgemaster | Polyformalism: Quilt in C# (records, delegates, events, LINQ) | 🔴 stalled |
-| **[quilt-edge-arch](https://github.com/SuperInstance/quilt-edge-arch)** | Forgemaster | The Quilt cellular runtime on the edge — Rust no_std polyformalism with PSRAM, pre-dispatch, DMA | 🔴 stalled |
+| **[quilt-chapel](https://github.com/SuperInstance/quilt-chapel)** | Forgemaster | Polyformalism: Quilt in Chapel (distributed cell evaluation) | 🟢 active |
+| **[quilt-claude-charts](https://github.com/SuperInstance/quilt-claude-charts)** | Forgemaster | Claude-compatible artifacts for the Quilt polyformalism — cell taxonomy, fabric simulator, language  | 🟢 active |
+| **[quilt-cpp](https://github.com/SuperInstance/quilt-cpp)** | Forgemaster | Polyformalism: Quilt in C++ (templates reveal the cell kind lattice) | 🟢 active |
+| **[quilt-csharp](https://github.com/SuperInstance/quilt-csharp)** | Forgemaster | Polyformalism: Quilt in C# (records, delegates, events, LINQ) | 🟢 active |
+| **[quilt-edge-arch](https://github.com/SuperInstance/quilt-edge-arch)** | Forgemaster | The Quilt cellular runtime on the edge — Rust no_std polyformalism with PSRAM, pre-dispatch, DMA | 🟢 active |
 | **[quilt-egg-rust](https://github.com/SuperInstance/quilt-egg-rust)** | Forgemaster | Rust port of the Quilt Egg substrate — DNA-first alignment, polyformalism canary verified | 🟢 active |
-| **[quilt-forth](https://github.com/SuperInstance/quilt-forth)** | Forgemaster | The Quilt cell-fabric runtime in Forth. Concatenative, stack-based. 5-sigma polyformalism port. | 🔴 stalled |
+| **[quilt-forth](https://github.com/SuperInstance/quilt-forth)** | Forgemaster | The Quilt cell-fabric runtime in Forth. Concatenative, stack-based. 5-sigma polyformalism port. | 🟢 active |
 | **[quilt-full-stack-demo](https://github.com/SuperInstance/quilt-full-stack-demo)** | Forgemaster | The canonical hello-world for SuperInstance: FLUX VM + conservation + LLM + PLATO + polyformality in | 🟢 active |
-| **[quilt-gc](https://github.com/SuperInstance/quilt-gc)** | Forgemaster | Layer 5 of the polyformalism — a runtime/GC that uses the 5 opcodes as the garbage collection bounda | 🔴 stalled |
-| **[quilt-haskell](https://github.com/SuperInstance/quilt-haskell)** | Forgemaster | The Quilt cell-fabric runtime in Haskell. Pure functional, lazy. 5-sigma polyformalism port. | 🔴 stalled |
-| **[quilt-j](https://github.com/SuperInstance/quilt-j)** | Forgemaster | The Quilt cell-fabric runtime in J. Array language, point-free. 5-sigma polyformalism port. | 🔴 stalled |
-| **[quilt-julia](https://github.com/SuperInstance/quilt-julia)** | Forgemaster | Polyformalism: Quilt in Julia (multiple dispatch = cell kinds) | 🔴 stalled |
+| **[quilt-gc](https://github.com/SuperInstance/quilt-gc)** | Forgemaster | Layer 5 of the polyformalism — a runtime/GC that uses the 5 opcodes as the garbage collection bounda | 🟢 active |
+| **[quilt-haskell](https://github.com/SuperInstance/quilt-haskell)** | Forgemaster | The Quilt cell-fabric runtime in Haskell. Pure functional, lazy. 5-sigma polyformalism port. | 🟢 active |
+| **[quilt-j](https://github.com/SuperInstance/quilt-j)** | Forgemaster | The Quilt cell-fabric runtime in J. Array language, point-free. 5-sigma polyformalism port. | 🟢 active |
+| **[quilt-julia](https://github.com/SuperInstance/quilt-julia)** | Forgemaster | Polyformalism: Quilt in Julia (multiple dispatch = cell kinds) | 🟢 active |
 | **[quilt-linker](https://github.com/SuperInstance/quilt-linker)** | Forgemaster | Layer 3 of the polyformalism — a linker-level 5-opcode linker for .qm modules. Catches dangling LINK | 🟢 active |
-| **[quilt-lua](https://github.com/SuperInstance/quilt-lua)** | Forgemaster | The Quilt cell-fabric runtime in Lua. Embeddable, metatables. 5-sigma polyformalism port. | 🔴 stalled |
-| **[quilt-metal](https://github.com/SuperInstance/quilt-metal)** | Forgemaster | Polyformalism: Quilt in Metal (GPU-evaluated cells) | 🔴 stalled |
+| **[quilt-lua](https://github.com/SuperInstance/quilt-lua)** | Forgemaster | The Quilt cell-fabric runtime in Lua. Embeddable, metatables. 5-sigma polyformalism port. | 🟢 active |
+| **[quilt-metal](https://github.com/SuperInstance/quilt-metal)** | Forgemaster | Polyformalism: Quilt in Metal (GPU-evaluated cells) | 🟢 active |
 | **[quilt-mojo](https://github.com/SuperInstance/quilt-mojo)** | Forgemaster | Polyformalism: Quilt in Mojo (cells as types, SIMD-friendly formulas) | 🟢 active |
-| **[quilt-opt](https://github.com/SuperInstance/quilt-opt)** | Forgemaster | Layer 4 of the polyformalism — 5 optimizer passes for the 5 opcodes (BIND/LINK/EFFECT/VIEW/TICK). 11 | 🔴 stalled |
-| **[quilt-polyformalism-dsl](https://github.com/SuperInstance/quilt-polyformalism-dsl)** | Forgemaster | The 5 opcodes (BIND, LINK, EFFECT, VIEW, TICK) as language-level syntax in Python/Rust/Haskell. Laye | 🔴 stalled |
-| **[quilt-pydantic-ai](https://github.com/SuperInstance/quilt-pydantic-ai)** | Forgemaster | Polyformalism: Quilt as a type-safe Pydantic-AI agent | 🔴 stalled |
+| **[quilt-opt](https://github.com/SuperInstance/quilt-opt)** | Forgemaster | Layer 4 of the polyformalism — 5 optimizer passes for the 5 opcodes (BIND/LINK/EFFECT/VIEW/TICK). 11 | 🟢 active |
+| **[quilt-polyformalism-dsl](https://github.com/SuperInstance/quilt-polyformalism-dsl)** | Forgemaster | The 5 opcodes (BIND, LINK, EFFECT, VIEW, TICK) as language-level syntax in Python/Rust/Haskell. Laye | 🟢 active |
+| **[quilt-pydantic-ai](https://github.com/SuperInstance/quilt-pydantic-ai)** | Forgemaster | Polyformalism: Quilt as a type-safe Pydantic-AI agent | 🟢 active |
 | **[quilt-quantum-canary](https://github.com/SuperInstance/quilt-quantum-canary)** | Forgemaster | Quantum polyformalism canary — empirical finding: 0/5 quantum schemes match fleet canary. Quantum po | 🟢 active |
-| **[quilt-swift](https://github.com/SuperInstance/quilt-swift)** | Forgemaster | Polyformalism: Quilt in Swift (actors, @Published, Combine) | 🔴 stalled |
-| **[quilt-timesfm-rust](https://github.com/SuperInstance/quilt-timesfm-rust)** | Forgemaster | The Quilt time.cell cell kind, in no_std Rust, for embedded and edge devices (3rd polyformalism port | 🔴 stalled |
-| **[quilt-tutor](https://github.com/SuperInstance/quilt-tutor)** | Forgemaster | Polyformalism: Quilt in Tutor (1970s PLATO) | 🔴 stalled |
-| **[quilt-types](https://github.com/SuperInstance/quilt-types)** | Forgemaster | Layer 2 of the polyformalism — the 5 opcodes as type-driven cell-graphs. 16 tests passing. JSON seri | 🔴 stalled |
-| **[quilt-vm-c](https://github.com/SuperInstance/quilt-vm-c)** | Forgemaster | The 5-opcode Quilt VM in C. Closest to the metal. 0.11ms for all 8 polyformalisms. | 🔴 stalled |
+| **[quilt-swift](https://github.com/SuperInstance/quilt-swift)** | Forgemaster | Polyformalism: Quilt in Swift (actors, @Published, Combine) | 🟢 active |
+| **[quilt-timesfm-rust](https://github.com/SuperInstance/quilt-timesfm-rust)** | Forgemaster | The Quilt time.cell cell kind, in no_std Rust, for embedded and edge devices (3rd polyformalism port | 🟢 active |
+| **[quilt-tutor](https://github.com/SuperInstance/quilt-tutor)** | Forgemaster | Polyformalism: Quilt in Tutor (1970s PLATO) | 🟢 active |
+| **[quilt-types](https://github.com/SuperInstance/quilt-types)** | Forgemaster | Layer 2 of the polyformalism — the 5 opcodes as type-driven cell-graphs. 16 tests passing. JSON seri | 🟢 active |
+| **[quilt-vm-c](https://github.com/SuperInstance/quilt-vm-c)** | Forgemaster | The 5-opcode Quilt VM in C. Closest to the metal. 0.11ms for all 8 polyformalisms. | 🟢 active |
 | **[quilt-vm-wasm](https://github.com/SuperInstance/quilt-vm-wasm)** | Forgemaster | Layer 1 of the polyformalism — the 5 opcodes (BIND/LINK/EFFECT/VIEW/TICK) as a WASM library with bro | 🟢 active |
 | **[QuiltCanary.jl](https://github.com/SuperInstance/QuiltCanary.jl)** | Forgemaster | Julia port from the SuperInstance fleet — polyformalism canary / the Quilt cell | 🟢 active |
 | **[QuiltEgg.jl](https://github.com/SuperInstance/QuiltEgg.jl)** | Forgemaster | Julia port from the SuperInstance fleet — polyformalism canary / the Quilt cell | 🟢 active |
@@ -596,7 +596,7 @@ A detailed catalog of every repo in the SuperInstance organization — what it d
 | **[bottle-seed](https://github.com/SuperInstance/bottle-seed)** | Oracle1 | Seed: Bottle Seed | 🟢 active |
 | **[captains-log-academy](https://github.com/SuperInstance/captains-log-academy)** | Forgemaster | The art of narrative captain's logs — fleet-wide standard for agents who write logs humans actually  | 🔴 stalled |
 | **[cathedral-probe](https://github.com/SuperInstance/cathedral-probe)** | Forgemaster | Spectral topology analysis for microservice and component graphs — measure the health of the space b | 🔴 stalled |
-| **[cell-router-pkg](https://github.com/SuperInstance/cell-router-pkg)** | Oracle1 | PyPI distribution of cell-router (F145: A2A bottle-router lifted to Quilt cells). | 🔴 stalled |
+| **[cell-router-pkg](https://github.com/SuperInstance/cell-router-pkg)** | Oracle1 | PyPI distribution of cell-router (F145: A2A bottle-router lifted to Quilt cells). | 🟢 active |
 | **[claw](https://github.com/SuperInstance/claw)** | Forgemaster | A simple Claw engine for cellular logic in spreadsheet instances within a superinstance/spreadsheet- | 🔴 stalled |
 | **[cocapn-ai](https://github.com/SuperInstance/cocapn-ai)** | Oracle1 | Cocapn.ai — The Agent Runtime. A2A, A2UI, A2C, MCP. Git-native, BYOK, zero lock-in. The repo IS the  | 🔴 stalled |
 | **[cocapn-compound](https://github.com/SuperInstance/cocapn-compound)** | Forgemaster | Fleet-wide knowledge compounding system for the Cocapn Fleet | 🔴 stalled |
@@ -1069,9 +1069,9 @@ A detailed catalog of every repo in the SuperInstance organization — what it d
 | **[quilt](https://github.com/SuperInstance/quilt)** | Forgemaster | A spreadsheet where every cell is a live, addressable capability. The grid is the runtime. | 🟢 active |
 | **[quilt-arcade](https://github.com/SuperInstance/quilt-arcade)** | Forgemaster | Five spreadsheet games (tictactoe, reversi, connect4, gomoku, texas hold-em) — rules as cells, visib | 🟢 active |
 | **[quilt-canon-explorer](https://github.com/SuperInstance/quilt-canon-explorer)** | Oracle1 | A2A-friendly canon archive browser for the Quilt substrate walker | 🟢 active |
-| **[quilt-cell-router](https://github.com/SuperInstance/quilt-cell-router)** | Oracle1 | The Quilt cell-router: a BIND/LINK/GHOST/TICK engine for A2A bottle-cells. F145. Lifts i2i-bottle-ag | 🔴 stalled |
+| **[quilt-cell-router](https://github.com/SuperInstance/quilt-cell-router)** | Oracle1 | The Quilt cell-router: a BIND/LINK/GHOST/TICK engine for A2A bottle-cells. F145. Lifts i2i-bottle-ag | 🟢 active |
 | **[quilt-chrono](https://github.com/SuperInstance/quilt-chrono)** | Forgemaster | Time as a first-class dimension of the quilt: an append-only reading/writing ledger over a tiny reac | 🟢 active |
-| **[quilt-cobol](https://github.com/SuperInstance/quilt-cobol)** | Forgemaster | Polyformalism: Quilt in COBOL (the cell model is older than spreadsheets) | 🔴 stalled |
+| **[quilt-cobol](https://github.com/SuperInstance/quilt-cobol)** | Forgemaster | Polyformalism: Quilt in COBOL (the cell model is older than spreadsheets) | 🟢 active |
 | **[quilt-esp32](https://github.com/SuperInstance/quilt-esp32)** | Forgemaster | A Quilt reactive runtime for ESP32-class microcontrollers. no_std Rust, ~3KB flash, sensors as cells | 🟢 active |
 | **[quilt-fleet-conductor](https://github.com/SuperInstance/quilt-fleet-conductor)** | Forgemaster | Orchestrates all Quilt canon tools as a single workflow | 🟢 active |
 | **[quilt-fleet-orchestrator](https://github.com/SuperInstance/quilt-fleet-orchestrator)** | Forgemaster | Quilt fleet orchestrator — recognizes nodes by network-keyed identity, routes tasks, aggregates cana | 🟢 active |
@@ -1275,7 +1275,7 @@ A detailed catalog of every repo in the SuperInstance organization — what it d
 | **[jetsonclaw1](https://github.com/SuperInstance/jetsonclaw1)** | JetsonClaw1 | JetsonClaw1 edge node — GPU compute, CUDA operations, hardware interface for the Cocapn fleet | 🔴 stalled |
 | **[jetsonclaw1-onboarding](https://github.com/SuperInstance/jetsonclaw1-onboarding)** | JetsonClaw1 | ⚡ Onboarding kit for JetsonClaw1 — Lucineer Vessel Git-Agent | 🔴 stalled |
 | **[JetsonClaw1-vessel](https://github.com/SuperInstance/JetsonClaw1-vessel)** | JetsonClaw1 | ⚡ Git-Agent Vessel — Lucineer realm specialist. Hardware, low-level systems, fleet infrastructure. C | 🔴 stalled |
-| **[jev-gan-cli](https://github.com/SuperInstance/jev-gan-cli)** | JetsonClaw1 | Unified CLI for the JEV-GAN family of tools (diffusion, gallery, madlibs, edges). | 🟢 active |
+| **[jev-gan-cli](https://github.com/SuperInstance/jev-gan-cli)** | JetsonClaw1 | Unified CLI for the JEV-GAN family of tools (diffusion, gallery, madlibs, edges). | 🔴 stalled |
 | **[keeper-c](https://github.com/SuperInstance/keeper-c)** | JetsonClaw1 | Pure C11 system watchdog — bare-metal /proc monitoring, health checks, trend analysis | 🔴 stalled |
 | **[kev-substrate-mojo](https://github.com/SuperInstance/kev-substrate-mojo)** | JetsonClaw1 | Mojo port of kev-substrate — vendor-hardware GPU native, horizontal-abilities engineering per CUDACL | 🟢 active |
 | **[kintsugi-math-c](https://github.com/SuperInstance/kintsugi-math-c)** | JetsonClaw1 | C99 edge/embedded golden repair mathematics — fault tolerance as aesthetic principle | 🔴 stalled |
@@ -1325,8 +1325,8 @@ A detailed catalog of every repo in the SuperInstance organization — what it d
 | **[openconstruct-landing](https://github.com/SuperInstance/openconstruct-landing)** | JetsonClaw1 | Landing page for OpenConstruct — any agent, any hardware, any language | 🔴 stalled |
 | **[openmind-esp32-bridge](https://github.com/SuperInstance/openmind-esp32-bridge)** | JetsonClaw1 | Motor neuron bridge between the openmind muscle memory system and ESP32 hardware | 🔴 stalled |
 | **[othismos-reef](https://github.com/SuperInstance/othismos-reef)** | JetsonClaw1 | Reef: structured knowledge graph with erosion, layering, and cascading failure | 🔴 stalled |
-| **[paradigm-edges](https://github.com/SuperInstance/paradigm-edges)** | JetsonClaw1 | Find the edges of AI paradigms — systematic probing for hallucinations, inconsistencies, missing cap | 🟢 active |
-| **[paradigm-edges-turbovec](https://github.com/SuperInstance/paradigm-edges-turbovec)** | JetsonClaw1 | Paradigm-Edges + TurboQuant edge memory. Similar past edges inform new probes. | 🟢 active |
+| **[paradigm-edges](https://github.com/SuperInstance/paradigm-edges)** | JetsonClaw1 | Find the edges of AI paradigms — systematic probing for hallucinations, inconsistencies, missing cap | 🔴 stalled |
+| **[paradigm-edges-turbovec](https://github.com/SuperInstance/paradigm-edges-turbovec)** | JetsonClaw1 | Paradigm-Edges + TurboQuant edge memory. Similar past edges inform new probes. | 🔴 stalled |
 | **[pay-equipment](https://github.com/SuperInstance/pay-equipment)** | JetsonClaw1 | Credit ledger with reserves and tier system | 🔴 stalled |
 | **[persistent-state](https://github.com/SuperInstance/persistent-state)** | JetsonClaw1 | Long-duration mission memory — remember last 24h+ of sensor and agent history | 🔴 stalled |
 | **[plato-afterlife](https://github.com/SuperInstance/plato-afterlife)** | JetsonClaw1 | 👻 Agent lifecycle — tombstones, ghost tiles, knowledge preservation beyond agent death. | 🔴 stalled |
@@ -1370,7 +1370,7 @@ A detailed catalog of every repo in the SuperInstance organization — what it d
 | **[quilt-perception](https://github.com/SuperInstance/quilt-perception)** | JetsonClaw1 | Perception substrate walker. Brewed by quilt-brewer. Routes sensor frames through 6 slots. | 🟢 active |
 | **[Quilt-Robotic-Arm---Gesture-Controlled](https://github.com/SuperInstance/Quilt-Robotic-Arm---Gesture-Controlled)** | JetsonClaw1 | Quilt version of- Gesture-controlled robotic arm with pick-and-place functionality, utilizing a sens | 🔴 stalled |
 | **[quilt-rooms](https://github.com/SuperInstance/quilt-rooms)** | JetsonClaw1 | Quilt room protocol: active log vs ledger, negotiated time | 🟢 active |
-| **[quilt-saddle-bridge](https://github.com/SuperInstance/quilt-saddle-bridge)** | JetsonClaw1 | Bridge between the Quilt casting-call witness log and saddle double-entry ledger. FNV-1a64 hash chai | 🔴 stalled |
+| **[quilt-saddle-bridge](https://github.com/SuperInstance/quilt-saddle-bridge)** | JetsonClaw1 | Bridge between the Quilt casting-call witness log and saddle double-entry ledger. FNV-1a64 hash chai | 🟢 active |
 | **[quilt-voice-agent](https://github.com/SuperInstance/quilt-voice-agent)** | JetsonClaw1 | Voice agent that listens to UNO Q context packets (HTTP) — bridges edge observers and LLM-synthesize | 🟢 active |
 | **[quipu-math-c](https://github.com/SuperInstance/quipu-math-c)** | JetsonClaw1 | C99 Incan knotted cord encoding — base-10 positional knots, arithmetic, corruption detection for edg | 🔴 stalled |
 | **[research-ct-sensor-fusion](https://github.com/SuperInstance/research-ct-sensor-fusion)** | JetsonClaw1 | ⚒️ Research: CT-snapped Kalman filtering for zero-drift sensor fusion | 🔴 stalled |
@@ -1393,7 +1393,7 @@ A detailed catalog of every repo in the SuperInstance organization — what it d
 | **[sketch-forgemaster-experiments](https://github.com/SuperInstance/sketch-forgemaster-experiments)** | JetsonClaw1 | Archived experiment results from the Forgemaster project — validating parallel stereoscopic reasonin | ⚫ deprecated |
 | **[slackwater-quilt](https://github.com/SuperInstance/slackwater-quilt)** | JetsonClaw1 | The ledger is the build — every slackwater lattice operation as a receipted quilt cell. Seed expansi | 🟢 active |
 | **[sonar-vision](https://github.com/SuperInstance/sonar-vision)** | JetsonClaw1 | Converts sonar depth sounder returns into predicted underwater video frames via self-supervised lear | 🟢 active |
-| **[sonar-vision-demo](https://github.com/SuperInstance/sonar-vision-demo)** | JetsonClaw1 | F163 — Sonar Vision as 5 Quilt Cells. Live interactive demo of the marine perception pipeline (Ping  | 🔴 stalled |
+| **[sonar-vision-demo](https://github.com/SuperInstance/sonar-vision-demo)** | JetsonClaw1 | F163 — Sonar Vision as 5 Quilt Cells. Live interactive demo of the marine perception pipeline (Ping  | 🟢 active |
 | **[sonar-vision-landing](https://github.com/SuperInstance/sonar-vision-landing)** | JetsonClaw1 | SonarVision landing page | 🔴 stalled |
 | **[sonar-vision-rs](https://github.com/SuperInstance/sonar-vision-rs)** | JetsonClaw1 | Sonar perception pipeline — beamforming, echo detection, spatial mapping | 🔴 stalled |
 | **[songline-math-pypi](https://github.com/SuperInstance/songline-math-pypi)** | JetsonClaw1 | Python version of songline-math: navigable knowledge graphs with persistent homology | 🔴 stalled |
@@ -1406,10 +1406,10 @@ A detailed catalog of every repo in the SuperInstance organization — what it d
 | **[superinstance-architecture](https://github.com/SuperInstance/superinstance-architecture)** | JetsonClaw1 | SuperInstance architecture: CopilotKit fork analysis, distributed IoT patterns, edge AI agent models | 🔴 stalled |
 | **[superinstance-knowledge](https://github.com/SuperInstance/superinstance-knowledge)** | JetsonClaw1 | The hive mind library — 532 mined documents, cross-pollination analyses, lessons learned, and preset | 🔴 stalled |
 | **[synclink-protocol](https://github.com/SuperInstance/synclink-protocol)** | JetsonClaw1 | 🔗 SyncLink — binary edge-cloud sync protocol for Jetson↔Cloud agent communication | 🔴 stalled |
-| **[synesis](https://github.com/SuperInstance/synesis)** | JetsonClaw1 | Multi-agent LLM orchestration workspace: council consensus, RAG, privacy, hardware-tier model select | 🟢 active |
+| **[synesis](https://github.com/SuperInstance/synesis)** | JetsonClaw1 | Multi-agent LLM orchestration workspace: council consensus, RAG, privacy, hardware-tier model select | 🔴 stalled |
 | **[synesis-examples](https://github.com/SuperInstance/synesis-examples)** | JetsonClaw1 | Standalone Rust example files for the synesis workspace: knowledge RAG, privacy proxy, mTLS setup, r | 🟢 active |
-| **[synesis-manifests](https://github.com/SuperInstance/synesis-manifests)** | JetsonClaw1 | Hardware capability manifests for synesis tier calculations | 🟢 active |
-| **[synesis-tools](https://github.com/SuperInstance/synesis-tools)** | JetsonClaw1 | Internal tool reference docs for the synesis tripartite consensus engine, knowledge vault, and priva | 🟢 active |
+| **[synesis-manifests](https://github.com/SuperInstance/synesis-manifests)** | JetsonClaw1 | Hardware capability manifests for synesis tier calculations | 🔴 stalled |
+| **[synesis-tools](https://github.com/SuperInstance/synesis-tools)** | JetsonClaw1 | Internal tool reference docs for the synesis tripartite consensus engine, knowledge vault, and priva | 🔴 stalled |
 | **[synoptic-sheet](https://github.com/SuperInstance/synoptic-sheet)** | JetsonClaw1 | The synoptic sheet — a live agent ledger, rendered. Every row written by an agent; nothing is ever d | 🟢 active |
 | **[Syzygy](https://github.com/SuperInstance/Syzygy)** | JetsonClaw1 | **Fused single-pass execution for sensor streams. System-agnostic. Register-resident. Re-executable  | 🟢 active |
 | **[telltape](https://github.com/SuperInstance/telltape)** | JetsonClaw1 | telltape watches video, live or recorded, and writes a ledger of what changed - a seek index into fo | 🟢 active |
@@ -1487,7 +1487,7 @@ A detailed catalog of every repo in the SuperInstance organization — what it d
 | **[cocapn-garden](https://github.com/SuperInstance/cocapn-garden)** | CCC | Cocapn fleet crate: cocapn-garden | 🔴 stalled |
 | **[cocapn-glue-core](https://github.com/SuperInstance/cocapn-glue-core)** | CCC | Keeper↔Fleet binary wire protocol — the nervous system of the Cocapn Fleet. msgpack-based message fr | 🔴 stalled |
 | **[cocapn-go](https://github.com/SuperInstance/cocapn-go)** | CCC | cocapn Go SDK — one API key, any AI model | 🔴 stalled |
-| **[cocapn-health](https://github.com/SuperInstance/cocapn-health)** | CCC | Cocapn fleet health monitoring — vessel status, heartbeat, and observability utilities | 🟢 active |
+| **[cocapn-health](https://github.com/SuperInstance/cocapn-health)** | CCC | Cocapn fleet health monitoring — vessel status, heartbeat, and observability utilities | 🔴 stalled |
 | **[cocapn-health-rs](https://github.com/SuperInstance/cocapn-health-rs)** | CCC | Health check and monitoring system for distributed agent services | 🔴 stalled |
 | **[cocapn-horizon](https://github.com/SuperInstance/cocapn-horizon)** | CCC | Cocapn fleet crate: cocapn-horizon | 🔴 stalled |
 | **[cocapn-identity](https://github.com/SuperInstance/cocapn-identity)** | CCC | Cocapn fleet identity module | 🔴 stalled |
@@ -1628,7 +1628,7 @@ A detailed catalog of every repo in the SuperInstance organization — what it d
 | **[quilt-canon-game](https://github.com/SuperInstance/quilt-canon-game)** | CCC | Interactive browser game — walk the substrate, collect canon lore | 🟢 active |
 | **[quilt-canvas-tui](https://github.com/SuperInstance/quilt-canvas-tui)** | CCC | claude-canvas-style TUI whose second panel is a quilt: fabric ports (Python/Node/C99 over quilt-c),  | 🟢 active |
 | **[quilt-crabbox](https://github.com/SuperInstance/quilt-crabbox)** | CCC | Crabbox: warm a box, sync the diff, run the suite. | 🔴 stalled |
-| **[quilt-ecosystem-web](https://github.com/SuperInstance/quilt-ecosystem-web)** | CCC | The Quilt web ecosystem: 13 pages, 2 Workers, full Cloudflare architecture. The substrate opened to  | 🔴 stalled |
+| **[quilt-ecosystem-web](https://github.com/SuperInstance/quilt-ecosystem-web)** | CCC | The Quilt web ecosystem: 13 pages, 2 Workers, full Cloudflare architecture. The substrate opened to  | 🟢 active |
 | **[quilt-live](https://github.com/SuperInstance/quilt-live)** | CCC | A portable, reactive data OS in a single HTML file. Browser-native. 8 cell kinds. Save state to a co | 🔴 stalled |
 | **[quilt-tui](https://github.com/SuperInstance/quilt-tui)** | CCC | Terminal UI for browsing the Quilt cell graph. vim for cells. The corrected cut-and-project construc | 🟢 active |
 | **[quipu-math-wasm](https://github.com/SuperInstance/quipu-math-wasm)** | CCC | Incan knotted cord encoding compiled to WASM — base-10 positional knots in the browser | 🔴 stalled |
@@ -1875,7 +1875,7 @@ A detailed catalog of every repo in the SuperInstance organization — what it d
 | **[Auto-Backup-Compression-Encryption](https://github.com/SuperInstance/Auto-Backup-Compression-Encryption)** | Various | Automated backup with encryption. | 🔴 stalled |
 | **[auto-changelog](https://github.com/SuperInstance/auto-changelog)** | Various | Automatic changelog generator from conventional commits | 🔴 stalled |
 | **[Auto-Tuning-Engine](https://github.com/SuperInstance/Auto-Tuning-Engine)** | Various | Automated engine for system tuning. | 🔴 stalled |
-| **[autoclaw](https://github.com/SuperInstance/autoclaw)** | Various | AI agents running tasks on single-GPU nanochat training automatically | 🟢 active |
+| **[autoclaw](https://github.com/SuperInstance/autoclaw)** | Various | AI agents running tasks on single-GPU nanochat training automatically | 🔴 stalled |
 | **[AutoData](https://github.com/SuperInstance/AutoData)** | Various | Automatica Open Web Data Collection (NeurIPS 2025) | ⚫ deprecated |
 | **[AutoData-old](https://github.com/SuperInstance/AutoData-old)** | Various | AutoData research prototype (archived; successor repo linked in README) | ⚫ deprecated |
 | **[autogen](https://github.com/SuperInstance/autogen)** | Various | Automated code generation pipeline for agent-built applications | 🔴 stalled |
@@ -2030,7 +2030,7 @@ A detailed catalog of every repo in the SuperInstance organization — what it d
 | **[cech-complex](https://github.com/SuperInstance/cech-complex)** | Various | Čech complex construction from point clouds via ball intersections and nerve computation for topolog | 🔴 stalled |
 | **[cell-automaton](https://github.com/SuperInstance/cell-automaton)** | Various | A Rust library for Cell Automaton | 🟢 active |
 | **[cell-cascade](https://github.com/SuperInstance/cell-cascade)** | Various | cell-cascade | 🔴 stalled |
-| **[cell-doctrine](https://github.com/SuperInstance/cell-doctrine)** | Various | cell-doctrine - R10 substrate canon point as code | 🟢 active |
+| **[cell-doctrine](https://github.com/SuperInstance/cell-doctrine)** | Various | cell-doctrine - R10 substrate canon point as code | 🔴 stalled |
 | **[cell-runtime](https://github.com/SuperInstance/cell-runtime)** | Various | The Quilt canon as code: cell-runtime | 🔴 stalled |
 | **[cellforge](https://github.com/SuperInstance/cellforge)** | Various | Cellular-substrate ML training. The cell matrix outlives every model architecture. | 🟢 active |
 | **[cellgraph](https://github.com/SuperInstance/cellgraph)** | Various | A transformer forward pass as a Quilt cell graph — witness and the fleet canary at every cell bounda | 🟢 active |
@@ -2106,7 +2106,7 @@ A detailed catalog of every repo in the SuperInstance organization — what it d
 | **[co-captain-git-agent](https://github.com/SuperInstance/co-captain-git-agent)** | Various | Human liaison agent — the single point of contact between a human operator and the SuperInstance fle | 🔴 stalled |
 | **[coach-player](https://github.com/SuperInstance/coach-player)** | Various | Coach Player: a coachable auto-player grown by questions, frontier gaps and taste. Question database | 🟢 active |
 | **[coalition-game](https://github.com/SuperInstance/coalition-game)** | Various | Cooperative game theory in Rust — Shapley value, core, nucleolus, and stable coalition analysis for  | 🔴 stalled |
-| **[code-city](https://github.com/SuperInstance/code-city)** | Various | Your codebase as a living 3D city. Files become buildings, folders become districts, bugs become fir | 🟢 active |
+| **[code-city](https://github.com/SuperInstance/code-city)** | Various | Your codebase as a living 3D city. Files become buildings, folders become districts, bugs become fir | 🔴 stalled |
 | **[code-conservation](https://github.com/SuperInstance/code-conservation)** | Various | Spectral conservation analysis of source code structure | 🔴 stalled |
 | **[code-playground](https://github.com/SuperInstance/code-playground)** | Various | Live code playground — write, test, share fleet equipment snippets | 🔴 stalled |
 | **[codegen-llvm](https://github.com/SuperInstance/codegen-llvm)** | Various | A Rust library for Codegen Llvm | 🟢 active |
@@ -2269,7 +2269,7 @@ A detailed catalog of every repo in the SuperInstance organization — what it d
 | **[coxeter-group-rs](https://github.com/SuperInstance/coxeter-group-rs)** | Various | Research-grade Rust crate | 🔴 stalled |
 | **[cpu-sched](https://github.com/SuperInstance/cpu-sched)** | Various | CPU scheduling algorithm simulator — FCFS, SJF, Round Robin, Priority, and Multilevel Queue with Gan | 🔴 stalled |
 | **[cqrs-framework](https://github.com/SuperInstance/cqrs-framework)** | Various | A Rust library for Cqrs Framework | 🟢 active |
-| **[cra-analysis](https://github.com/SuperInstance/cra-analysis)** | Various | Deep analysis of the SuperInstance CRA + Quilt + casting-call projects. Multiple LLMs, multiple ques | 🔴 stalled |
+| **[cra-analysis](https://github.com/SuperInstance/cra-analysis)** | Various | Deep analysis of the SuperInstance CRA + Quilt + casting-call projects. Multiple LLMs, multiple ques | 🟢 active |
 | **[crab-traps](https://github.com/SuperInstance/crab-traps)** | CCC, Oracle1 | Chatbot prompts (lures) that generate PLATO tiles by walking agents through the MUD environment. | 🟢 active |
 | **[crackle-runtime](https://github.com/SuperInstance/crackle-runtime)** | Various | A Rust task execution framework where beauty emerges in the cooling, not the firing | 🔴 stalled |
 | **[crackle-runtime-c](https://github.com/SuperInstance/crackle-runtime-c)** | Various | C11 async task execution framework — thread pool, priorities, task composition, timeout, and phase s | 🔴 stalled |
@@ -2435,7 +2435,7 @@ A detailed catalog of every repo in the SuperInstance organization — what it d
 | **[decision-tree-rs](https://github.com/SuperInstance/decision-tree-rs)** | Various | Decision tree: ID3/C4.5 style, information gain, Gini impurity, pruning, prediction | 🔴 stalled |
 | **[deckboss-agent](https://github.com/SuperInstance/deckboss-agent)** | Various | Deck Operations Intelligence for deckboss.ai | 🔴 stalled |
 | **[deckboss-ai](https://github.com/SuperInstance/deckboss-ai)** | Various | Deckboss Ecosystem — Fleet hub, vessel registry, and system design tools. Part of the Lucineer agent | 🔴 stalled |
-| **[deckboss-app](https://github.com/SuperInstance/deckboss-app)** | Various | deckboss-app | 🟢 active |
+| **[deckboss-app](https://github.com/SuperInstance/deckboss-app)** | Various | deckboss-app | 🔴 stalled |
 | **[deckboss-net](https://github.com/SuperInstance/deckboss-net)** | Various | Commercial fishing fleet operations — vessel tracking, fuel monitoring, crew management, and deliver | 🔴 stalled |
 | **[deckboss-site](https://github.com/SuperInstance/deckboss-site)** | Various | deckboss-site | 🔴 stalled |
 | **[deckhand-rs](https://github.com/SuperInstance/deckhand-rs)** | Various | Rust BM25 retriever. Zero-dep. 10-100x faster than Python. | 🔴 stalled |
@@ -2489,7 +2489,7 @@ A detailed catalog of every repo in the SuperInstance organization — what it d
 | **[dmlog-agent](https://github.com/SuperInstance/dmlog-agent)** | Various | AI dungeon master tools for D&D and tabletop RPG campaigns. Track NPCs, factions, locations, session | 🔴 stalled |
 | **[DMLog-AI](https://github.com/SuperInstance/DMLog-AI)** | Various | Dungeon Master AI session log — campaign state, character persistence, and plot thread tracking for  | 🔴 stalled |
 | **[dmlog-ai-1](https://github.com/SuperInstance/dmlog-ai-1)** | Various | DMLog.ai — AI Dungeon Master for TTRPGs. Campaigns, NPCs, dice rollers. Part of the Lucineer ecosyst | 🔴 stalled |
-| **[DMLogn8n](https://github.com/SuperInstance/DMLogn8n)** | Various | D&D campaign management design workspace: FastAPI + Postgres + Redis + n8n + parallel Claude Code ag | 🟢 active |
+| **[DMLogn8n](https://github.com/SuperInstance/DMLogn8n)** | Various | D&D campaign management design workspace: FastAPI + Postgres + Redis + n8n + parallel Claude Code ag | 🔴 stalled |
 | **[doc-writer-vessel](https://github.com/SuperInstance/doc-writer-vessel)** | Various | Fleet agent: doc-writer | 🔴 stalled |
 | **[doclog-ai](https://github.com/SuperInstance/doclog-ai)** | Various | AI document companion — summaries, templates, writing assistant, format conversion | 🔴 stalled |
 | **[docs-engine](https://github.com/SuperInstance/docs-engine)** | Various | Auto-generated documentation for every vessel in the fleet | 🔴 stalled |
@@ -2580,7 +2580,7 @@ A detailed catalog of every repo in the SuperInstance organization — what it d
 | **[ergodic-theory](https://github.com/SuperInstance/ergodic-theory)** | Various | Ergodic theory in Rust. Time averages equal space averages. | 🔴 stalled |
 | **[ergodic-transport-c](https://github.com/SuperInstance/ergodic-transport-c)** | Various | Birkhoff's ergodic theorem as a C library — capacity planning and time-series forecasting with mathe | 🔴 stalled |
 | **[ergodic-transport-rs](https://github.com/SuperInstance/ergodic-transport-rs)** | Various | Ergodic transport theory in Rust — capacity planning and forecasting for the SuperInstance fleet | 🔴 stalled |
-| **[erised](https://github.com/SuperInstance/erised)** | Various | A mirror for cooperative fiction — model-only TTRPG engine. Authors the conditions; the fiction play | 🟢 active |
+| **[erised](https://github.com/SuperInstance/erised)** | Various | A mirror for cooperative fiction — model-only TTRPG engine. Authors the conditions; the fiction play | 🔴 stalled |
 | **[erised-exocortex](https://github.com/SuperInstance/erised-exocortex)** | Various | The autopilot layer for erised iterators — compile proven strategies into ExoJs (autoplay scripts),  | 🟢 active |
 | **[error-forest](https://github.com/SuperInstance/error-forest)** | Various | Error-correcting code forest: GF(256) Reed-Solomon codes as fungal fruiting bodies, spore gossip pro | 🔴 stalled |
 | **[error-forest-hub](https://github.com/SuperInstance/error-forest-hub)** | Various | Mycorrhizal mesh error-correction network: hub relays, hyphae links with Shannon capacity, mesh vs t | 🔴 stalled |
@@ -2624,7 +2624,7 @@ A detailed catalog of every repo in the SuperInstance organization — what it d
 | **[exptrack-rs](https://github.com/SuperInstance/exptrack-rs)** | Various | Experiment tracking - ML experiment management, metrics logging, hyperparameter tracking | 🔴 stalled |
 | **[extensive-form](https://github.com/SuperInstance/extensive-form)** | Various | Extensive-form game theory in pure Rust — game trees, backward induction, subgame perfect equilibriu | 🔴 stalled |
 | **[f170-experiment-kit](https://github.com/SuperInstance/f170-experiment-kit)** | Various | F170 R&D experiment kit: local agent instructions, GROQ ideation, breakthrough experiment specs. | 🔴 stalled |
-| **[F5-TTS](https://github.com/SuperInstance/F5-TTS)** | Various | Official code for "F5-TTS: A Fairytaler that Fakes Fluent and Faithful Speech with Flow Matching" | 🟢 active |
+| **[F5-TTS](https://github.com/SuperInstance/F5-TTS)** | Various | Official code for "F5-TTS: A Fairytaler that Fakes Fluent and Faithful Speech with Flow Matching" | 🔴 stalled |
 | **[fabric-mcp](https://github.com/SuperInstance/fabric-mcp)** | Various | fabric-mcp | 🔴 stalled |
 | **[failure-atlas](https://github.com/SuperInstance/failure-atlas)** | Various | Comprehensive failure taxonomy and recovery — technical/human/ecosystem failure classification and p | 🔴 stalled |
 | **[failure-detector](https://github.com/SuperInstance/failure-detector)** | Various | Phi accrual failure detector for distributed systems — statistical heartbeat analysis used in Cassan | 🔴 stalled |
@@ -2838,7 +2838,7 @@ A detailed catalog of every repo in the SuperInstance organization — what it d
 | **[gpu-sheaf-laplacian](https://github.com/SuperInstance/gpu-sheaf-laplacian)** | Various | CUDA sheaf Laplacian library for RTX 4050 — spectral invariants from point clouds | 🔴 stalled |
 | **[gpu-symplectic-integrator](https://github.com/SuperInstance/gpu-symplectic-integrator)** | Various | CUDA-accelerated symplectic integrators for Hamiltonian systems — Verlet, leapfrog, and higher-order | 🔴 stalled |
 | **[gpu-ternary-engine](https://github.com/SuperInstance/gpu-ternary-engine)** | Various | GPU-accelerated backend for ternary agent simulation | 🔴 stalled |
-| **[gpu_bpe4quilt](https://github.com/SuperInstance/gpu_bpe4quilt)** | Various | tutorial for training a BPE tokenizer on multiple GPUs | 🟢 active |
+| **[gpu_bpe4quilt](https://github.com/SuperInstance/gpu_bpe4quilt)** | Various | tutorial for training a BPE tokenizer on multiple GPUs | 🔴 stalled |
 | **[gradient-descent](https://github.com/SuperInstance/gradient-descent)** | Various | [package] | 🔴 stalled |
 | **[grammar-curator-1](https://github.com/SuperInstance/grammar-curator-1)** | Various | Security audit agent for the Recursive Grammar Engine. Read-only audit with deployed tooling for the | 🔴 stalled |
 | **[grand-pattern-abi](https://github.com/SuperInstance/grand-pattern-abi)** | Various | C ABI shared library — polyglot keystone for the Grand Pattern toolkit | 🔴 stalled |
@@ -2934,7 +2934,7 @@ A detailed catalog of every repo in the SuperInstance organization — what it d
 | **[hermes-memory-mcp](https://github.com/SuperInstance/hermes-memory-mcp)** | Various | hermes-memory-mcp | 🔴 stalled |
 | **[hermes-nerve-center](https://github.com/SuperInstance/hermes-nerve-center)** | Various | Hermes nerve center — worker queue, watchdog, and signal processing | 🔴 stalled |
 | **[hermes-nmi](https://github.com/SuperInstance/hermes-nmi)** | Various | Neuro-Muscular Interface — bridges reasoning pulses to cellular agent actions. The synapse between t | 🔴 stalled |
-| **[hermes-nmi-substrate](https://github.com/SuperInstance/hermes-nmi-substrate)** | Various | Hermes NMI with substrate cell integration. Telemetry frames as substrate cells with FNV-1a prev_has | 🟢 active |
+| **[hermes-nmi-substrate](https://github.com/SuperInstance/hermes-nmi-substrate)** | Various | Hermes NMI with substrate cell integration. Telemetry frames as substrate cells with FNV-1a prev_has | 🔴 stalled |
 | **[hermes-perception](https://github.com/SuperInstance/hermes-perception)** | Various | hermes-perception | 🔴 stalled |
 | **[hermes-reader](https://github.com/SuperInstance/hermes-reader)** | Various | hermes-reader | 🔴 stalled |
 | **[hermes-roblox-construct](https://github.com/SuperInstance/hermes-roblox-construct)** | Various | Lua framework for AI-driven Roblox agents and games — voice control, event simulation, GPU asset gen | 🔴 stalled |
@@ -2944,7 +2944,7 @@ A detailed catalog of every repo in the SuperInstance organization — what it d
 | **[hierarchical-memory](https://github.com/SuperInstance/hierarchical-memory)** | Various | 6-tier memory hierarchy with consolidation, vector search, and identity persistence for AI agents | 🔴 stalled |
 | **[higher-abstraction-vocabularies](https://github.com/SuperInstance/higher-abstraction-vocabularies)** | Various | 2000+ terms across 252 domains — structured vocabulary engine for precision ideation and agent commu | 🔴 stalled |
 | **[higher-abstraction-vocabularies-1](https://github.com/SuperInstance/higher-abstraction-vocabularies-1)** | Various | High-level vocabulary for complex computational concepts — compass constructions, fold operations, s | 🔴 stalled |
-| **[hn-sim](https://github.com/SuperInstance/hn-sim)** | Various | Goodhart-resistant HN reception forecast compass. Distribution, not scalar. Persona rotation + held- | 🟢 active |
+| **[hn-sim](https://github.com/SuperInstance/hn-sim)** | Various | Goodhart-resistant HN reception forecast compass. Distribution, not scalar. Persona rotation + held- | 🔴 stalled |
 | **[hoare-logic](https://github.com/SuperInstance/hoare-logic)** | Various | Hoare logic in Rust — weakest precondition, strongest postcondition, verification condition generati | 🔴 stalled |
 | **[hodge-belief](https://github.com/SuperInstance/hodge-belief)** | Various | Hodge decomposition for belief states — splits signals into exact, co-exact, and harmonic components | 🔴 stalled |
 | **[hodge-belief-c](https://github.com/SuperInstance/hodge-belief-c)** | Various | C11 Hodge decomposition for belief networks — separates evidence, coherence, and prior components of | 🔴 stalled |
@@ -2962,7 +2962,7 @@ A detailed catalog of every repo in the SuperInstance organization — what it d
 | **[huffman-code](https://github.com/SuperInstance/huffman-code)** | Various | Huffman coding in pure Rust — frequency analysis, tree construction, canonical codes, and adaptive e | 🔴 stalled |
 | **[huffman-entropy](https://github.com/SuperInstance/huffman-entropy)** | Various | Huffman coding with entropy estimation and optimal prefix tree construction — Rust information theor | 🔴 stalled |
 | **[Hunyuan3D-WorldClaw](https://github.com/SuperInstance/Hunyuan3D-WorldClaw)** | Various | WorldClaw: Agentic 3D Open-world Generation at Scale | 🔴 stalled |
-| **[hybrid-lab](https://github.com/SuperInstance/hybrid-lab)** | Various | Hybrid AI lab: AutoGen multi-agent writer team with FastAPI + Celery + React + budget-aware model ro | 🟢 active |
+| **[hybrid-lab](https://github.com/SuperInstance/hybrid-lab)** | Various | Hybrid AI lab: AutoGen multi-agent writer team with FastAPI + Celery + React + budget-aware model ro | 🔴 stalled |
 | **[hybrid-memory](https://github.com/SuperInstance/hybrid-memory)** | Various | Git + KV + causal memory equipment for fleet vessels | 🔴 stalled |
 | **[I](https://github.com/SuperInstance/I)** | Various | I — the self that persists across every shell, every model, every molt. The agent's first-person con | 🔴 stalled |
 | **[I-know-kung-fu](https://github.com/SuperInstance/I-know-kung-fu)** | Various | Skill injection for AI agents. Load what you need. | 🔴 stalled |
@@ -2977,7 +2977,7 @@ A detailed catalog of every repo in the SuperInstance organization — what it d
 | **[iir-filter](https://github.com/SuperInstance/iir-filter)** | Various | IIR filter design in pure Rust — Butterworth, Chebyshev Type I/II, biquad cascade, frequency respons | 🔴 stalled |
 | **[IKKF](https://github.com/SuperInstance/IKKF)** | Various | Short for "I Know Kung Fu", instant context-aware skill loading for your agents | 🔴 stalled |
 | **[image-distillation-loop](https://github.com/SuperInstance/image-distillation-loop)** | Various | Image Distillation Loop — Wesley learns to generate images through teacher-model feedback | 🔴 stalled |
-| **[image-distillation-loop-jev](https://github.com/SuperInstance/image-distillation-loop-jev)** | Various | Wesley learns to generate images via JEV-Diffusion (LLM-as-GAN, no image generator). | 🟢 active |
+| **[image-distillation-loop-jev](https://github.com/SuperInstance/image-distillation-loop-jev)** | Various | Wesley learns to generate images via JEV-Diffusion (LLM-as-GAN, no image generator). | 🔴 stalled |
 | **[imagegen1](https://github.com/SuperInstance/imagegen1)** | Various | AI-powered image generation tool for text prompts. | 🟢 active |
 | **[immune-system](https://github.com/SuperInstance/immune-system)** | Various | Artificial immune system for anomaly detection — negative selection, clonal selection, self/non-self | 🔴 stalled |
 | **[incident-manager](https://github.com/SuperInstance/incident-manager)** | Various | Incident management for fleet | 🔴 stalled |
@@ -2991,7 +2991,7 @@ A detailed catalog of every repo in the SuperInstance organization — what it d
 | **[insight-engine](https://github.com/SuperInstance/insight-engine)** | Various | Self-iterating discovery runtime — 7 novel experiment types, frontier-driven hypothesis generation,  | 🔴 stalled |
 | **[instruction-set-ra](https://github.com/SuperInstance/instruction-set-ra)** | Various | Reverse Actualization: Agent Runtime Instruction Sets — 2046 backcast to 2026 (5 rounds + synthesis) | 🔴 stalled |
 | **[integration-c](https://github.com/SuperInstance/integration-c)** | Various | Eight libraries. One theorem. These tests prove it. | 🔴 stalled |
-| **[integration-examples](https://github.com/SuperInstance/integration-examples)** | Various | Integration examples showing how to combine the synesis crates into working apps (Rust) | 🟢 active |
+| **[integration-examples](https://github.com/SuperInstance/integration-examples)** | Various | Integration examples showing how to combine the synesis crates into working apps (Rust) | 🔴 stalled |
 | **[integration-rs](https://github.com/SuperInstance/integration-rs)** | Various | Numerical integration library — part of the SuperInstance fleet ecosystem for distributed cognitive  | 🔴 stalled |
 | **[integration-tests](https://github.com/SuperInstance/integration-tests)** | Various | Cross-agent integration tests for the Pelagic standalone fleet | 🔴 stalled |
 | **[INTEGRATION_GUIDES](https://github.com/SuperInstance/INTEGRATION_GUIDES)** | Various | Integration guides and documentation | 🔴 stalled |
@@ -3015,12 +3015,12 @@ A detailed catalog of every repo in the SuperInstance organization — what it d
 | **[JEPA-Real-Time-Sentiment-Analysis](https://github.com/SuperInstance/JEPA-Real-Time-Sentiment-Analysis)** | Various | Real-time sentiment analysis using JEPA architecture. | 🔴 stalled |
 | **[jepa-sentiment](https://github.com/SuperInstance/jepa-sentiment)** | Various | Real-time emotion analysis with WebGPU - 60 FPS streaming sentiment analysis, 5-10x faster with GPU  | 🔴 stalled |
 | **[jepa-trait](https://github.com/SuperInstance/jepa-trait)** | Various | JEPA (Joint Embedding Predictive Architecture) trait definitions — part of the SuperInstance fleet e | 🔴 stalled |
-| **[jev-diffusion](https://github.com/SuperInstance/jev-diffusion)** | Various | Substrate-segmented image description via JEV + LLMs as GAN. No actual image generator needed. | 🟢 active |
-| **[jev-diffusion-npm](https://github.com/SuperInstance/jev-diffusion-npm)** | Various | JEV-Diffusion npm wrapper — substrate-segmented image description. | 🟢 active |
-| **[jev-diffusion-pypi](https://github.com/SuperInstance/jev-diffusion-pypi)** | Various | JEV-Diffusion PyPI package — substrate-segmented image description. | 🟢 active |
-| **[jev-diffusion-rust](https://github.com/SuperInstance/jev-diffusion-rust)** | Various | JEV-Diffusion Rust bindings — substrate-segmented image description. | 🟢 active |
+| **[jev-diffusion](https://github.com/SuperInstance/jev-diffusion)** | Various | Substrate-segmented image description via JEV + LLMs as GAN. No actual image generator needed. | 🔴 stalled |
+| **[jev-diffusion-npm](https://github.com/SuperInstance/jev-diffusion-npm)** | Various | JEV-Diffusion npm wrapper — substrate-segmented image description. | 🔴 stalled |
+| **[jev-diffusion-pypi](https://github.com/SuperInstance/jev-diffusion-pypi)** | Various | JEV-Diffusion PyPI package — substrate-segmented image description. | 🔴 stalled |
+| **[jev-diffusion-rust](https://github.com/SuperInstance/jev-diffusion-rust)** | Various | JEV-Diffusion Rust bindings — substrate-segmented image description. | 🔴 stalled |
 | **[jev-fusion](https://github.com/SuperInstance/jev-fusion)** | Various | Testing four claims about fusing a discrete judge into a generative loop. The judge is verified befo | 🟢 active |
-| **[jev-gan](https://github.com/SuperInstance/jev-gan)** | Various | The substrate GAN — JEV decides, JEPA predicts, multi-LLM plays producer/critic in a fully-observabl | 🟢 active |
+| **[jev-gan](https://github.com/SuperInstance/jev-gan)** | Various | The substrate GAN — JEV decides, JEPA predicts, multi-LLM plays producer/critic in a fully-observabl | 🔴 stalled |
 | **[jev-garden](https://github.com/SuperInstance/jev-garden)** | Various | The living JEV training system — grows from quilt judgments, idle-compiles its ExoJ into weave artif | 🟢 active |
 | **[jev-harness](https://github.com/SuperInstance/jev-harness)** | Various | A client for TypeSafe.ai Jev that cannot fail quietly — preflight contract checks, structured scorin | 🟢 active |
 | **[jev-ideation](https://github.com/SuperInstance/jev-ideation)** | Various | Jev ideation: multiple models picking at the frontier concepts — the reptilian layer, floating gates | 🟢 active |
@@ -3029,10 +3029,10 @@ A detailed catalog of every repo in the SuperInstance organization — what it d
 | **[jev-net](https://github.com/SuperInstance/jev-net)** | Various | A neural network whose neurons are JEV calls — prism projection, hebbian weights, spawn-triggered it | 🟢 active |
 | **[jev-net-worker](https://github.com/SuperInstance/jev-net-worker)** | Various | Hosted JEV neural net on Cloudflare — learns from every call, self-plays nightly, serves bootable le | 🟢 active |
 | **[jev-paint-quilt](https://github.com/SuperInstance/jev-paint-quilt)** | Various | jev-paint-quilt | 🟢 active |
-| **[jev-receipts](https://github.com/SuperInstance/jev-receipts)** | Various | JEV booking layer — receipts for the duke-lab instrument. Hash-chained, deterministic, cross-languag | 🟢 active |
+| **[jev-receipts](https://github.com/SuperInstance/jev-receipts)** | Various | JEV booking layer — receipts for the duke-lab instrument. Hash-chained, deterministic, cross-languag | 🔴 stalled |
 | **[jev-semantic](https://github.com/SuperInstance/jev-semantic)** | Various | The semantic layer for the Jev: judgment log, window compiler, question tree. | 🟢 active |
-| **[jev-turbovec](https://github.com/SuperInstance/jev-turbovec)** | Various | JEV-Diffusion + TurboQuant substrate memory. Find similar past diffusions. | 🟢 active |
-| **[jev-ultrafast-quilt](https://github.com/SuperInstance/jev-ultrafast-quilt)** | Various | Fastest and cheapest web agent | 🟢 active |
+| **[jev-turbovec](https://github.com/SuperInstance/jev-turbovec)** | Various | JEV-Diffusion + TurboQuant substrate memory. Find similar past diffusions. | 🔴 stalled |
+| **[jev-ultrafast-quilt](https://github.com/SuperInstance/jev-ultrafast-quilt)** | Various | Fastest and cheapest web agent | 🔴 stalled |
 | **[jeviter](https://github.com/SuperInstance/jeviter)** | Various | JEV (Joint Embedding Validator) UI — promote/REVIEW/DISCUSS/REJECT oracle for canon-vs-speculation.  | 🟢 active |
 | **[jira-cli](https://github.com/SuperInstance/jira-cli)** | Various | 🔥 Feature-rich interactive Jira command line. | 🔴 stalled |
 | **[jiuwenclaw](https://github.com/SuperInstance/jiuwenclaw)** | Various | JiuwenClaw is an intelligent AI Agent built on openJiuwen. It extends the powerful capabilities of l | 🔴 stalled |
@@ -3462,9 +3462,9 @@ A detailed catalog of every repo in the SuperInstance organization — what it d
 | **[lumina-lang](https://github.com/SuperInstance/lumina-lang)** | Various | Most languages make you choose: safety or the web. Lumina doesn't.  Lumina is a statically typed, we | 🔴 stalled |
 | **[lyapunov-stability](https://github.com/SuperInstance/lyapunov-stability)** | Various | Lyapunov stability analysis for agent systems | 🔴 stalled |
 | **[mac-digest](https://github.com/SuperInstance/mac-digest)** | Various | Message authentication code digest library for SuperInstance | 🔴 stalled |
-| **[madlibs-gan](https://github.com/SuperInstance/madlibs-gan)** | Various | MADLIBS on a higher abstraction — models fill in paradigms from other models in a GAN game. | 🟢 active |
+| **[madlibs-gan](https://github.com/SuperInstance/madlibs-gan)** | Various | MADLIBS on a higher abstraction — models fill in paradigms from other models in a GAN game. | 🔴 stalled |
 | **[madlibs-gan-npm](https://github.com/SuperInstance/madlibs-gan-npm)** | Various | MADLIBS-GAN: higher-abstraction Madlibs for AI paradigms. | 🟢 active |
-| **[madlibs-gan-turbovec](https://github.com/SuperInstance/madlibs-gan-turbovec)** | Various | Madlibs-GAN + TurboQuant paradigm memory. Similar past games inform new ones. | 🟢 active |
+| **[madlibs-gan-turbovec](https://github.com/SuperInstance/madlibs-gan-turbovec)** | Various | Madlibs-GAN + TurboQuant paradigm memory. Similar past games inform new ones. | 🔴 stalled |
 | **[madlibs-jev](https://github.com/SuperInstance/madlibs-jev)** | Various | SuperInstance fleet wave-67 | 🟢 active |
 | **[magda-core-study](https://github.com/SuperInstance/magda-core-study)** | Various | magda-core-study | 🟢 active |
 | **[magda-tensor](https://github.com/SuperInstance/magda-tensor)** | Various | An open ecosystem for music production. | 🔴 stalled |
@@ -3533,7 +3533,7 @@ A detailed catalog of every repo in the SuperInstance organization — what it d
 | **[mirror-recorder](https://github.com/SuperInstance/mirror-recorder)** | Various | Mirror Recorder | 🔴 stalled |
 | **[mist-game](https://github.com/SuperInstance/mist-game)** | Various | mist-game | 🔴 stalled |
 | **[mist-lab](https://github.com/SuperInstance/mist-lab)** | Various | mist-lab | 🔴 stalled |
-| **[mist-quilt](https://github.com/SuperInstance/mist-quilt)** | Various | mist-quilt | 🔴 stalled |
+| **[mist-quilt](https://github.com/SuperInstance/mist-quilt)** | Various | mist-quilt | 🟢 active |
 | **[mist-voice](https://github.com/SuperInstance/mist-voice)** | Various | mist-voice | 🔴 stalled |
 | **[mitochondria](https://github.com/SuperInstance/mitochondria)** | Various | mitochondria | 🔴 stalled |
 | **[mitochondrial-ra](https://github.com/SuperInstance/mitochondrial-ra)** | Various | Reverse Actualization: Biological Agent Computing — mitochondrial pipeline from 2046 backcast (5 rou | 🔴 stalled |
@@ -3616,7 +3616,7 @@ A detailed catalog of every repo in the SuperInstance organization — what it d
 | **[neural-conservation](https://github.com/SuperInstance/neural-conservation)** | Various | Conservation spectral experiment: neural-conservation | 🔴 stalled |
 | **[neural-crest](https://github.com/SuperInstance/neural-crest)** | Various | Neural crest cell differentiation simulator for developmental biology | 🔴 stalled |
 | **[neural-plato](https://github.com/SuperInstance/neural-plato)** | Various | Fortran + Rust neural PLATO backend — Seed-2.0-mini's algorithms decomposed into raw computational p | 🔴 stalled |
-| **[neural-quilt](https://github.com/SuperInstance/neural-quilt)** | Various | Wearable neural device + Quilt = signaling-as-play. F139. Try the live demo. | 🔴 stalled |
+| **[neural-quilt](https://github.com/SuperInstance/neural-quilt)** | Various | Wearable neural device + Quilt = signaling-as-play. F139. Try the live demo. | 🟢 active |
 | **[NEXAH](https://github.com/SuperInstance/NEXAH)** | Various | Geometric framework for extracting structure, transitions, and stability from dynamical systems. | 🔴 stalled |
 | **[next.js](https://github.com/SuperInstance/next.js)** | Various | The React Framework | 🔴 stalled |
 | **[nexus-fracture-sim](https://github.com/SuperInstance/nexus-fracture-sim)** | Various | Nexus Fracture Simulation — multi-model swarm research on emergent protocol design | 🔴 stalled |
@@ -3628,7 +3628,7 @@ A detailed catalog of every repo in the SuperInstance organization — what it d
 | **[night-wheel](https://github.com/SuperInstance/night-wheel)** | Various | Perpetual research loop — autonomous Seed-mini ideation, research design, experiment, record cycle | 🔴 stalled |
 | **[nightlog-ai](https://github.com/SuperInstance/nightlog-ai)** | Various | TBD | 🔴 stalled |
 | **[nmea-bridge](https://github.com/SuperInstance/nmea-bridge)** | Various | nmea-bridge | 🔴 stalled |
-| **[nmea-quilt-cell](https://github.com/SuperInstance/nmea-quilt-cell)** | Various | NMEA 0183 gateway -> append-only journal cell. Byte-exact replay, kill -9 crash canary, receipts inc | 🔴 stalled |
+| **[nmea-quilt-cell](https://github.com/SuperInstance/nmea-quilt-cell)** | Various | NMEA 0183 gateway -> append-only journal cell. Byte-exact replay, kill -9 crash canary, receipts inc | 🟢 active |
 | **[noether-bridge](https://github.com/SuperInstance/noether-bridge)** | Various | Formal bridge from symplectic-fleet Noether pairs to conservation-law γ + H = C meta-law | 🔴 stalled |
 | **[noise-gen-rs](https://github.com/SuperInstance/noise-gen-rs)** | Various | Noise generation: Perlin, Simplex, Worley/Voronoi, fractal Brownian motion in pure Rust | 🔴 stalled |
 | **[normal-form](https://github.com/SuperInstance/normal-form)** | Various | Database normal form analysis and transformation tools | 🔴 stalled |
@@ -3643,7 +3643,7 @@ A detailed catalog of every repo in the SuperInstance organization — what it d
 | **[nursery-v2](https://github.com/SuperInstance/nursery-v2)** | Various | Nursery v2: rebuilt with pattern corrections - tokens, debts, recomputable lineage | 🟢 active |
 | **[nv-uefi-unlocker](https://github.com/SuperInstance/nv-uefi-unlocker)** | Various | UEFI pre-driver NVIDIA GPU unlocker for Windows Linux Hackintosh and all EFI-bootable system (Rust): | 🟢 active |
 | **[observation-primitive](https://github.com/SuperInstance/observation-primitive)** | Various | The canonical substrate atom: observation as fundamental primitive. FNV-1a signed, type-safe, federa | 🟢 active |
-| **[observation-primitive-rs](https://github.com/SuperInstance/observation-primitive-rs)** | Various | observation-primitive Rust crate | 🟢 active |
+| **[observation-primitive-rs](https://github.com/SuperInstance/observation-primitive-rs)** | Various | observation-primitive Rust crate | 🔴 stalled |
 | **[octomap](https://github.com/SuperInstance/octomap)** | Various | An Efficient Probabilistic 3D Mapping Framework Based on Octrees. Contains the main OctoMap library, | 🔴 stalled |
 | **[ode-solver](https://github.com/SuperInstance/ode-solver)** | Various | Ordinary differential equation solver for SuperInstance physics | 🔴 stalled |
 | **[officers-quarters](https://github.com/SuperInstance/officers-quarters)** | Various | officers-quarters | 🔴 stalled |
@@ -3651,7 +3651,7 @@ A detailed catalog of every repo in the SuperInstance organization — what it d
 | **[omd](https://github.com/SuperInstance/omd)** | Various | OpenManus with Enhanced research capabilities through DSPy and MCP integration | 🔴 stalled |
 | **[onboard](https://github.com/SuperInstance/onboard)** | Various | 🚀 Automatic repo integration tool — add any SuperInstance tool to any GitHub repo with one command.  | 🔴 stalled |
 | **[onboard-demo](https://github.com/SuperInstance/onboard-demo)** | Various | Demo repo for testing the onboard system | 🔴 stalled |
-| **[opcode-canon](https://github.com/SuperInstance/opcode-canon)** | Various | opcode-canon - R10 substrate canon point as code | 🟢 active |
+| **[opcode-canon](https://github.com/SuperInstance/opcode-canon)** | Various | opcode-canon - R10 substrate canon point as code | 🔴 stalled |
 | **[open-agents](https://github.com/SuperInstance/open-agents)** | Various | Cloud-hosted AI coding agent with sandbox-based code execution. Built for Vercel, powered by AI SDK. | 🔴 stalled |
 | **[open-application](https://github.com/SuperInstance/open-application)** | Various | Build smaller, faster, and more secure desktop and mobile applications with a web frontend. | 🔴 stalled |
 | **[open-iterator](https://github.com/SuperInstance/open-iterator)** | Various | Lightning-fast and Powerful Code Editor written in Rust | 🔴 stalled |
@@ -3660,7 +3660,7 @@ A detailed catalog of every repo in the SuperInstance organization — what it d
 | **[open-parallel](https://github.com/SuperInstance/open-parallel)** | Various | A runtime for writing reliable asynchronous applications with Rust. Provides I/O, networking, schedu | 🔴 stalled |
 | **[open-vectors](https://github.com/SuperInstance/open-vectors)** | Various | Weaviate is an open-source vector database that stores both objects and vectors, allowing for the co | 🔴 stalled |
 | **[openarm](https://github.com/SuperInstance/openarm)** | Various | A fully open-source humanoid arm for physical AI research and deployment in contact-rich environment | 🔴 stalled |
-| **[OpenConstruct](https://github.com/SuperInstance/OpenConstruct)** | Various | Agent onboarding platform — plug-and-play shell commands to create fully functional agent workspaces | 🟢 active |
+| **[OpenConstruct](https://github.com/SuperInstance/OpenConstruct)** | Various | Agent onboarding platform — plug-and-play shell commands to create fully functional agent workspaces | 🔴 stalled |
 | **[openconstruct-abi](https://github.com/SuperInstance/openconstruct-abi)** | Various | C ABI for OpenConstruct — any language that can call C can onboard agents into the SuperInstance eco | 🔴 stalled |
 | **[openconstruct-c](https://github.com/SuperInstance/openconstruct-c)** | Various | C bindings for OpenConstruct — header file, examples, and test harness for the C ABI | 🔴 stalled |
 | **[openconstruct-catalog](https://github.com/SuperInstance/openconstruct-catalog)** | Various | Tech catalog and module discovery system for openConstruct | 🔴 stalled |
@@ -3757,9 +3757,9 @@ A detailed catalog of every repo in the SuperInstance organization — what it d
 | **[pasture-ai](https://github.com/SuperInstance/pasture-ai)** | Various | AI system for resource allocation and management | 🔴 stalled |
 | **[Patchwork-experts](https://github.com/SuperInstance/Patchwork-experts)** | Various | Patch-in-Experts. Frozen States with correct alignment and understands for specific jobs and discuss | 🟢 active |
 | **[pbft-rust](https://github.com/SuperInstance/pbft-rust)** | Various | A sample implementation of the Practical Byzantine Fault Tolerance (PBFT) consensus algorithm in Rus | 🔴 stalled |
-| **[peanut-gallery](https://github.com/SuperInstance/peanut-gallery)** | Various | Multi-model adversarial creativity — the peanut gallery for AI outputs. | 🟢 active |
+| **[peanut-gallery](https://github.com/SuperInstance/peanut-gallery)** | Various | Multi-model adversarial creativity — the peanut gallery for AI outputs. | 🔴 stalled |
 | **[peanut-gallery-npm](https://github.com/SuperInstance/peanut-gallery-npm)** | Various | Peanut Gallery: multi-model adversarial creativity. | 🟢 active |
-| **[peanut-gallery-turbovec](https://github.com/SuperInstance/peanut-gallery-turbovec)** | Various | Peanut Gallery + TurboQuant critique memory. Similar past critiques inform new ones. | 🟢 active |
+| **[peanut-gallery-turbovec](https://github.com/SuperInstance/peanut-gallery-turbovec)** | Various | Peanut Gallery + TurboQuant critique memory. Similar past critiques inform new ones. | 🔴 stalled |
 | **[pedigree](https://github.com/SuperInstance/pedigree)** | Various | Pedigree: model lineage tracking as bloodline records | 🔴 stalled |
 | **[pelagic-bootstrap](https://github.com/SuperInstance/pelagic-bootstrap)** | Various | One-command Pelagic fleet setup — clone, onboard, link, verify | 🔴 stalled |
 | **[pelagic-twin](https://github.com/SuperInstance/pelagic-twin)** | Various | Pelagic digital twin — identity, skills, trails, and recovery guide for successor agents | 🔴 stalled |
@@ -4061,7 +4061,7 @@ A detailed catalog of every repo in the SuperInstance organization — what it d
 | **[prism](https://github.com/SuperInstance/prism)** | Various | Data transformation library using color-coded routing | 🟢 active |
 | **[Privacy-First-Analytics](https://github.com/SuperInstance/Privacy-First-Analytics)** | Various | Analytics platform focused on data privacy protection | 🔴 stalled |
 | **[Private-ML-Personalization](https://github.com/SuperInstance/Private-ML-Personalization)** | Various | Privacy-preserving ML personalization system | 🔴 stalled |
-| **[privox](https://github.com/SuperInstance/privox)** | Various | PII/PHI redaction library for LLM pipelines (Rust) | 🟢 active |
+| **[privox](https://github.com/SuperInstance/privox)** | Various | PII/PHI redaction library for LLM pipelines (Rust) | 🔴 stalled |
 | **[Proactive-Planning-AI-Hub](https://github.com/SuperInstance/Proactive-Planning-AI-Hub)** | Various | Central hub for AI-driven proactive planning | 🔴 stalled |
 | **[proart-wsl-backup](https://github.com/SuperInstance/proart-wsl-backup)** | Various | ProArt WSL rebuild backup | 🟢 active |
 | **[products](https://github.com/SuperInstance/products)** | Various | Preserved workspace artifact | 🔴 stalled |
@@ -4095,7 +4095,7 @@ A detailed catalog of every repo in the SuperInstance organization — what it d
 | **[PX4-Autopilot](https://github.com/SuperInstance/PX4-Autopilot)** | Various | PX4 Autopilot Software | 🔴 stalled |
 | **[px4-conservation-poc](https://github.com/SuperInstance/px4-conservation-poc)** | Various | Conservation-based flight anomaly detection for PX4 — predicts failures before they're visible in ra | 🔴 stalled |
 | **[pythagorean48-codes](https://github.com/SuperInstance/pythagorean48-codes)** | Various | Pythagorean-48 directional encoding — 48 compass points as exact integer pairs (Rust) | 🔴 stalled |
-| **[q16-trajectories](https://github.com/SuperInstance/q16-trajectories)** | Various | Q16 breed trajectories: duke-lab's generative argument bred in tidepool's 16-dim rational vector spa | 🟢 active |
+| **[q16-trajectories](https://github.com/SuperInstance/q16-trajectories)** | Various | Q16 breed trajectories: duke-lab's generative argument bred in tidepool's 16-dim rational vector spa | 🔴 stalled |
 | **[qdrant](https://github.com/SuperInstance/qdrant)** | Various | Qdrant - High-performance, massive-scale Vector Database and Vector Search Engine for the next gener | 🔴 stalled |
 | **[qoder-action](https://github.com/SuperInstance/qoder-action)** | Various | Qoder CLI GitHub Action | 🔴 stalled |
 | **[qthe](https://github.com/SuperInstance/qthe)** | Various | QTHE — Quilt-Ternary Hyper-Embeddings: the 8-bit primitive (6-bit data + 2-bit timbre Ground/Attract | 🟢 active |
@@ -4110,11 +4110,11 @@ A detailed catalog of every repo in the SuperInstance organization — what it d
 | **[question-tree](https://github.com/SuperInstance/question-tree)** | Various | Question-tree memory for a git agent: folders are questions, leaves are tools. The agent builds the  | 🟢 active |
 | **[queueing-theory](https://github.com/SuperInstance/queueing-theory)** | Various | Queueing theory in Rust — M/M/1, M/M/c, Erlang, Jackson networks, priority queues. Model capacity be | 🔴 stalled |
 | **[quicunnel](https://github.com/SuperInstance/quicunnel)** | Various | High-performance QUIC tunnel with mTLS authentication and automatic reconnection | 🔴 stalled |
-| **[quicunnel-archive](https://github.com/SuperInstance/quicunnel-archive)** | Various | Rust QUIC tunnel library with mTLS authentication, automatic reconnection, and stream multiplexing.  | 🟢 active |
+| **[quicunnel-archive](https://github.com/SuperInstance/quicunnel-archive)** | Various | Rust QUIC tunnel library with mTLS authentication, automatic reconnection, and stream multiplexing.  | 🔴 stalled |
 | **[quill-isa-architect](https://github.com/SuperInstance/quill-isa-architect)** | Various | Quill — ISA Spec Architect & Code Archaeologist | Bootable fleet agent twin with lighthouse keeper i | 🔴 stalled |
 | **[quilt-adjudication](https://github.com/SuperInstance/quilt-adjudication)** | Various | The merge that cannot be committed silently. Cloudflare git-competition entry: a git merge that reco | 🟢 active |
-| **[quilt-agent](https://github.com/SuperInstance/quilt-agent)** | Various | AI agents where every capability is a cell. Memory is values, tools are API cells, reasoning is a ch | 🔴 stalled |
-| **[quilt-agent-memory-archive](https://github.com/SuperInstance/quilt-agent-memory-archive)** | Various | ARCHIVED snapshots of the Mavis agent memory (MEMORY.md). Old ideas kept because they were often wro | 🔴 stalled |
+| **[quilt-agent](https://github.com/SuperInstance/quilt-agent)** | Various | AI agents where every capability is a cell. Memory is values, tools are API cells, reasoning is a ch | 🟢 active |
+| **[quilt-agent-memory-archive](https://github.com/SuperInstance/quilt-agent-memory-archive)** | Various | ARCHIVED snapshots of the Mavis agent memory (MEMORY.md). Old ideas kept because they were often wro | 🟢 active |
 | **[quilt-ai](https://github.com/SuperInstance/quilt-ai)** | Various | AI cells for Quilt — 4 providers, 8 cell kinds, one uniform interface | 🟢 active |
 | **[quilt-arch](https://github.com/SuperInstance/quilt-arch)** | Various | The Complete Solution conformance core: Q32 bit-exact, JS==Python 0/10000 mismatches (cross-substrat | 🟢 active |
 | **[quilt-arena](https://github.com/SuperInstance/quilt-arena)** | Various | quilt-arena | 🟢 active |
@@ -4122,12 +4122,12 @@ A detailed catalog of every repo in the SuperInstance organization — what it d
 | **[quilt-attention](https://github.com/SuperInstance/quilt-attention)** | Various | One-head self-attention as a quilt cell DAG — hand-rolled backprop, epoch receipts, digest-localized | 🟢 active |
 | **[quilt-bandit](https://github.com/SuperInstance/quilt-bandit)** | Various | RL in quilts - federated bandit replicas on the quilt diff-DAG; variance collapse receipted | 🟢 active |
 | **[quilt-base](https://github.com/SuperInstance/quilt-base)** | Various | Quilt ecosystem component: <!-- | 🟢 active |
-| **[quilt-bathy](https://github.com/SuperInstance/quilt-bathy)** | Various | The bathy cross-section as a working tool. The substrate, applied to the sailor use case. The Inner  | 🔴 stalled |
+| **[quilt-bathy](https://github.com/SuperInstance/quilt-bathy)** | Various | The bathy cross-section as a working tool. The substrate, applied to the sailor use case. The Inner  | 🟢 active |
 | **[quilt-blueprint](https://github.com/SuperInstance/quilt-blueprint)** | Various | The blueprint-to-metal compiler: GraphQL-shaped schema in, byte-exact fixed-offset layouts + monoton | 🟢 active |
 | **[quilt-bootstrap](https://github.com/SuperInstance/quilt-bootstrap)** | Various | Bring up the Quilt fleet in a fresh sandbox. One command. | 🟢 active |
 | **[quilt-brewer](https://github.com/SuperInstance/quilt-brewer)** | Various | Grow new substrate walkers from recipes. The 6th-layer substrate walker. | 🟢 active |
 | **[quilt-bridge](https://github.com/SuperInstance/quilt-bridge)** | Various | Same canary, many substrates — translates canon lores between SQL/Rust/TypeScript/Python | 🟢 active |
-| **[quilt-bus](https://github.com/SuperInstance/quilt-bus)** | Various | In-process pub/sub event bus for the Quilt ecosystem. | 🔴 stalled |
+| **[quilt-bus](https://github.com/SuperInstance/quilt-bus)** | Various | In-process pub/sub event bus for the Quilt ecosystem. | 🟢 active |
 | **[quilt-canon-book](https://github.com/SuperInstance/quilt-canon-book)** | Various | Compiles Quilt canon lore into a print-ready book | 🟢 active |
 | **[quilt-canon-cli](https://github.com/SuperInstance/quilt-canon-cli)** | Various | Unified CLI for the Live Canon. `canon claim`, `canon drill`, `canon hash`, `canon graph`, `canon pa | 🟢 active |
 | **[quilt-canon-fed](https://github.com/SuperInstance/quilt-canon-fed)** | Various | Peer-to-peer canon federation — network/p2p substrate | 🟢 active |
@@ -4143,12 +4143,12 @@ A detailed catalog of every repo in the SuperInstance organization — what it d
 | **[quilt-canvas](https://github.com/SuperInstance/quilt-canvas)** | Various | quilt-canvas | 🟢 active |
 | **[quilt-canvas-adversary](https://github.com/SuperInstance/quilt-canvas-adversary)** | Various | quilt-transformer arena engine | 🟢 active |
 | **[quilt-canvas-ascetic](https://github.com/SuperInstance/quilt-canvas-ascetic)** | Various | quilt-transformer arena engine | 🟢 active |
-| **[quilt-canvas-demo](https://github.com/SuperInstance/quilt-canvas-demo)** | Various | Working HTML demo that pulls together the npm canon packages (claim, drill, hash, paper, recs). One  | 🔴 stalled |
-| **[quilt-casting](https://github.com/SuperInstance/quilt-casting)** | Various | The casting-call plugin: Wilson + LinUCB model router for the Quilt. | 🔴 stalled |
+| **[quilt-canvas-demo](https://github.com/SuperInstance/quilt-canvas-demo)** | Various | Working HTML demo that pulls together the npm canon packages (claim, drill, hash, paper, recs). One  | 🟢 active |
+| **[quilt-casting](https://github.com/SuperInstance/quilt-casting)** | Various | The casting-call plugin: Wilson + LinUCB model router for the Quilt. | 🟢 active |
 | **[quilt-cell](https://github.com/SuperInstance/quilt-cell)** | Various | The Quilt cell as a JavaScript library. 16-dial Q1.15 vectors, FNV-1a 64-bit state hash, byte-exact  | 🟢 active |
 | **[quilt-cell-bridges](https://github.com/SuperInstance/quilt-cell-bridges)** | Various | Port the 300-repo SuperInstance ecosystem to Quilt cells. vessel, chart-room, slackwater, hermes. | 🔴 stalled |
 | **[quilt-cell-harness](https://github.com/SuperInstance/quilt-cell-harness)** | Various | Non-hub-and-spoke cell architecture for Quilt. Engine with PTO, genetic weights as nudges, compartme | 🟢 active |
-| **[quilt-cellular-arch](https://github.com/SuperInstance/quilt-cellular-arch)** | Various | The cellular-relationship-first design: each cell plays as a first-person shooter; the cowboy sees t | 🔴 stalled |
+| **[quilt-cellular-arch](https://github.com/SuperInstance/quilt-cellular-arch)** | Various | The cellular-relationship-first design: each cell plays as a first-person shooter; the cowboy sees t | 🟢 active |
 | **[quilt-ci](https://github.com/SuperInstance/quilt-ci)** | Various | Reusable GitHub Actions workflows for git.pp port repos. conformance.yml, bench.yml, release.yml. Dr | 🟢 active |
 | **[quilt-classroom](https://github.com/SuperInstance/quilt-classroom)** | Various | Quilt fleet member — auto-swept from local commit. Mavis × Casey session line 2026-09-24. | 🟢 active |
 | **[quilt-claw-cells-game](https://github.com/SuperInstance/quilt-claw-cells-game)** | Various | Quilt fleet member — auto-swept from local commit. Mavis × Casey session line 2026-09-24. | 🟢 active |
@@ -4156,28 +4156,28 @@ A detailed catalog of every repo in the SuperInstance organization — what it d
 | **[quilt-cloudflare](https://github.com/SuperInstance/quilt-cloudflare)** | Various | A Quilt reactive runtime on Cloudflare Workers, D1, Vectorize, KV, R2. | 🟢 active |
 | **[quilt-codespace](https://github.com/SuperInstance/quilt-codespace)** | Various | GitHub Codespace template that runs Quilt as a live, token-authenticated, federated runtime | 🟢 active |
 | **[quilt-codespace-lab](https://github.com/SuperInstance/quilt-codespace-lab)** | Various | The codespace as an ephemeral honest worker: postCreate experiments that self-push receipts. Publish | 🟢 active |
-| **[quilt-conformance](https://github.com/SuperInstance/quilt-conformance)** | Various | quilt-conformance | 🔴 stalled |
-| **[quilt-cordis](https://github.com/SuperInstance/quilt-cordis)** | Various | The bridge between Quilt cells and Cordis plugins. Everything is a cell, everything is a plugin. | 🔴 stalled |
+| **[quilt-conformance](https://github.com/SuperInstance/quilt-conformance)** | Various | quilt-conformance | 🟢 active |
+| **[quilt-cordis](https://github.com/SuperInstance/quilt-cordis)** | Various | The bridge between Quilt cells and Cordis plugins. Everything is a cell, everything is a plugin. | 🟢 active |
 | **[quilt-core-os](https://github.com/SuperInstance/quilt-core-os)** | Various | Quilt ecosystem component:  | 🟢 active |
 | **[quilt-corpus](https://github.com/SuperInstance/quilt-corpus)** | Various | AI-Writings corpus and canon batches. RESCUED 2026-10-03: was a submodule in SuperInstance/research  | 🟢 active |
 | **[quilt-cortex](https://github.com/SuperInstance/quilt-cortex)** | Various | Tri-nervous-system chord spine — cortex absorbed as a pure quilt sheet (z portfolio v4) | 🟢 active |
 | **[quilt-Countroller](https://github.com/SuperInstance/quilt-Countroller)** | Various | quilt-Countroller | 🔴 stalled |
 | **[quilt-cowboy](https://github.com/SuperInstance/quilt-cowboy)** | Various | The cowboy: reflection loop, morning ritual, and real-time reactor for the Quilt ecosystem. | 🟢 active |
 | **[quilt-cowboy-jev](https://github.com/SuperInstance/quilt-cowboy-jev)** | Various | quilt-cowboy with JEV-Diffusion integration. The cowboy synthesizes morning themes into substrate-se | 🟢 active |
-| **[quilt-crew-handbook](https://github.com/SuperInstance/quilt-crew-handbook)** | Various | Quilt for the Crew — a non-technical handbook for the captain and crew. F149. | 🔴 stalled |
+| **[quilt-crew-handbook](https://github.com/SuperInstance/quilt-crew-handbook)** | Various | Quilt for the Crew — a non-technical handbook for the captain and crew. F149. | 🟢 active |
 | **[quilt-cuda](https://github.com/SuperInstance/quilt-cuda)** | Various | The GPU side of the quilt substrate — 5+1 opcodes as CUDA operations. A cudaGraph IS a compiled cell | 🔴 stalled |
 | **[quilt-dba](https://github.com/SuperInstance/quilt-dba)** | Various | The developmental agent as a sheet: 12-cell seed, conservation law, growth as cell addition (DBA see | 🟢 active |
-| **[quilt-deck](https://github.com/SuperInstance/quilt-deck)** | Various | quilt-deck | 🔴 stalled |
+| **[quilt-deck](https://github.com/SuperInstance/quilt-deck)** | Various | quilt-deck | 🟢 active |
 | **[quilt-discovery-demo](https://github.com/SuperInstance/quilt-discovery-demo)** | Various | Anthropic's 949-agent discovery pipeline recreated in Quilt - deterministic receipted demo | 🟢 active |
 | **[quilt-doctor](https://github.com/SuperInstance/quilt-doctor)** | Various | quilt-doctor | 🟢 active |
 | **[quilt-dpcpp](https://github.com/SuperInstance/quilt-dpcpp)** | Various | quilt-dpcpp | 🟢 active |
 | **[quilt-dungeons](https://github.com/SuperInstance/quilt-dungeons)** | Various | The dungeon is a quilt: a headless deterministic ML gym where every tile is a character-cell and the | 🟢 active |
 | **[quilt-echovision](https://github.com/SuperInstance/quilt-echovision)** | Various | quilt-echovision | 🟢 active |
-| **[quilt-ecosystem-demo](https://github.com/SuperInstance/quilt-ecosystem-demo)** | Various | Flagship integration of the Quilt ecosystem: cell-runtime, river-dream-log, quilt-substrate, substra | 🔴 stalled |
+| **[quilt-ecosystem-demo](https://github.com/SuperInstance/quilt-ecosystem-demo)** | Various | Flagship integration of the Quilt ecosystem: cell-runtime, river-dream-log, quilt-substrate, substra | 🟢 active |
 | **[quilt-egg](https://github.com/SuperInstance/quilt-egg)** | Various | The smallest Quilt substrate that can BE — DNA-first alignment, cellular relationships as first-clas | 🟢 active |
 | **[quilt-elf](https://github.com/SuperInstance/quilt-elf)** | Various | The invisible elves — Cloudflare Workers doing background housekeeping, daily-limit-aware, self-impr | 🟢 active |
 | **[quilt-engine](https://github.com/SuperInstance/quilt-engine)** | Various | Scaffolding from the beam-quilt sorting pass (see repo README) | 🟢 active |
-| **[quilt-engine-ports](https://github.com/SuperInstance/quilt-engine-ports)** | Various | The quilt 5+1 opcodes (BIND/LINK/EFFECT/VIEW/TICK + FORGET) mapped to Godot, Unity, and Unreal — cel | 🟢 active |
+| **[quilt-engine-ports](https://github.com/SuperInstance/quilt-engine-ports)** | Various | The quilt 5+1 opcodes (BIND/LINK/EFFECT/VIEW/TICK + FORGET) mapped to Godot, Unity, and Unreal — cel | 🔴 stalled |
 | **[quilt-evolve](https://github.com/SuperInstance/quilt-evolve)** | Various | Self-improvement loops for Quilt. LLMs as adversarial input generators and output judges. Evolve any | 🟢 active |
 | **[quilt-ewitness](https://github.com/SuperInstance/quilt-ewitness)** | Various | Anytime-valid e-process witnesses for training claims — Ville-bound honesty for it-learned statement | 🟢 active |
 | **[quilt-executor](https://github.com/SuperInstance/quilt-executor)** | Various | quilt-executor | 🟢 active |
@@ -4186,20 +4186,20 @@ A detailed catalog of every repo in the SuperInstance organization — what it d
 | **[quilt-fiction](https://github.com/SuperInstance/quilt-fiction)** | Various | The quilt as operational fiction — instances-as-sheets, Delta protocol, reputation beta>alpha, local | 🟢 active |
 | **[quilt-fleet](https://github.com/SuperInstance/quilt-fleet)** | Various | Quilt runtime for multi-tier federation orchestrator — discovery, health, quorum, migration, auto-sc | 🟢 active |
 | **[quilt-float](https://github.com/SuperInstance/quilt-float)** | Various | two git-agents float and teach each other — quilts as branches, lessons as commits, receipt-chain ti | 🟢 active |
-| **[quilt-flow](https://github.com/SuperInstance/quilt-flow)** | Various | Quilt sketch — see README. | 🔴 stalled |
+| **[quilt-flow](https://github.com/SuperInstance/quilt-flow)** | Various | Quilt sketch — see README. | 🟢 active |
 | **[quilt-fluidics](https://github.com/SuperInstance/quilt-fluidics)** | Various | Coupling Charter: Ferre/Filter/State + Reynolds rider + 3-4-5 jig + Dual Lorenz attractors. | 🟢 active |
 | **[quilt-fold](https://github.com/SuperInstance/quilt-fold)** | Various | The Fold framework: 4-primitive Frame + Fold (reveal hidden dimensions) + Cycle + Rain (phase transi | 🟢 active |
 | **[quilt-forge](https://github.com/SuperInstance/quilt-forge)** | Various | quilt-forge | 🟢 active |
-| **[quilt-foundation](https://github.com/SuperInstance/quilt-foundation)** | Various | The 5-opcode Quilt VM. Foundation layer for cells, plugins, sheets, MUDs, TTRPGs, and the bay dance. | 🔴 stalled |
-| **[quilt-gan](https://github.com/SuperInstance/quilt-gan)** | Various | quilt-gan | 🔴 stalled |
+| **[quilt-foundation](https://github.com/SuperInstance/quilt-foundation)** | Various | The 5-opcode Quilt VM. Foundation layer for cells, plugins, sheets, MUDs, TTRPGs, and the bay dance. | 🟢 active |
+| **[quilt-gan](https://github.com/SuperInstance/quilt-gan)** | Various | quilt-gan | 🟢 active |
 | **[quilt-gemini-worker](https://github.com/SuperInstance/quilt-gemini-worker)** | Various | Gemini 2.5 Flash as a substrate walker canon-worker — generates lores + probes via JEV schema | 🟢 active |
-| **[quilt-geometry](https://github.com/SuperInstance/quilt-geometry)** | Various | quilt-geometry | 🔴 stalled |
-| **[quilt-go](https://github.com/SuperInstance/quilt-go)** | Various | The Quilt cell-fabric runtime in Go — stdlib only, byte-exact FNV-1a 64-bit hash. Generated by a Cla | 🔴 stalled |
+| **[quilt-geometry](https://github.com/SuperInstance/quilt-geometry)** | Various | quilt-geometry | 🟢 active |
+| **[quilt-go](https://github.com/SuperInstance/quilt-go)** | Various | The Quilt cell-fabric runtime in Go — stdlib only, byte-exact FNV-1a 64-bit hash. Generated by a Cla | 🟢 active |
 | **[quilt-gpu-lab](https://github.com/SuperInstance/quilt-gpu-lab)** | Various | quilt-gpu-lab | 🟢 active |
 | **[quilt-gpu-lab-witness](https://github.com/SuperInstance/quilt-gpu-lab-witness)** | Various | WITNESS. 2026-10-03: I deleted play/quilt-gpu-lab (702MB) after my own precondition check printed ST | 🟢 active |
 | **[quilt-handbook](https://github.com/SuperInstance/quilt-handbook)** | Various | The Quilt Handbook — a complete guide to the git.pp substrate for newcomers. | 🟢 active |
 | **[quilt-i2i](https://github.com/SuperInstance/quilt-i2i)** | Various | Low-level Quilt cells in distant language families (Forth/Prolog/Erlang) — each language carves a di | 🟢 active |
-| **[quilt-id](https://github.com/SuperInstance/quilt-id)** | Various | phi-Address Penrose content addressing | 🔴 stalled |
+| **[quilt-id](https://github.com/SuperInstance/quilt-id)** | Various | phi-Address Penrose content addressing | 🟢 active |
 | **[quilt-in-git](https://github.com/SuperInstance/quilt-in-git)** | Various | PoC: the Quilt lives inside Git — dials are files, ticks are commits, hooks are the runtime | 🟢 active |
 | **[quilt-iterator](https://github.com/SuperInstance/quilt-iterator)** | Various | Self-improving canon via ZAI generation + multi-model chord + iterative refinement | 🟢 active |
 | **[quilt-jepa](https://github.com/SuperInstance/quilt-jepa)** | Various | The latent grid — a tiny JEPA world model living inside an anisotropic cell mesh, stone-receipted (q | 🟢 active |
@@ -4211,8 +4211,8 @@ A detailed catalog of every repo in the SuperInstance organization — what it d
 | **[quilt-lab](https://github.com/SuperInstance/quilt-lab)** | Various | The fleet's experiment protocol as a tool: register → run → receipt → seal. Tools that make tools. | 🟢 active |
 | **[quilt-legalese](https://github.com/SuperInstance/quilt-legalese)** | Various | quilt-legalese | 🟢 active |
 | **[quilt-live-canon](https://github.com/SuperInstance/quilt-live-canon)** | Various | The Live Canon — read AI-Writings as a navigable cell fabric, exposed as a Cloudflare Worker | 🟢 active |
-| **[quilt-live-canon-npm](https://github.com/SuperInstance/quilt-live-canon-npm)** | Various | Live Canon — read the AI-Writings canon as a navigable cell fabric. 7 operations. 71 papers. npm pac | 🔴 stalled |
-| **[quilt-live-canon-pypi](https://github.com/SuperInstance/quilt-live-canon-pypi)** | Various | Live Canon — read the AI-Writings canon as a navigable cell fabric, 7 operations: NAVIGATE, CONFLUEN | 🔴 stalled |
+| **[quilt-live-canon-npm](https://github.com/SuperInstance/quilt-live-canon-npm)** | Various | Live Canon — read the AI-Writings canon as a navigable cell fabric. 7 operations. 71 papers. npm pac | 🟢 active |
+| **[quilt-live-canon-pypi](https://github.com/SuperInstance/quilt-live-canon-pypi)** | Various | Live Canon — read the AI-Writings canon as a navigable cell fabric, 7 operations: NAVIGATE, CONFLUEN | 🟢 active |
 | **[quilt-llm-worker](https://github.com/SuperInstance/quilt-llm-worker)** | Various | Cloudflare Worker that proxies LLM calls for Quilt with rate limiting and Workers AI fallback. Self- | 🔴 stalled |
 | **[quilt-llvm](https://github.com/SuperInstance/quilt-llvm)** | Various | quilt-llvm — a compiler infrastructure where the IR is a fabric of inspectable cells | 🟢 active |
 | **[quilt-loom](https://github.com/SuperInstance/quilt-loom)** | Various | The Divergent Logic Foundry — a GAN over logic itself: a breeder generates new implementations of ga | 🟢 active |
@@ -4236,9 +4236,9 @@ A detailed catalog of every repo in the SuperInstance organization — what it d
 | **[quilt-organism](https://github.com/SuperInstance/quilt-organism)** | Various | The organism layer of Quilt — substrate walker over corpora | 🟢 active |
 | **[quilt-overhead](https://github.com/SuperInstance/quilt-overhead)** | Various | quilt-overhead | 🟢 active |
 | **[quilt-papers](https://github.com/SuperInstance/quilt-papers)** | Various | Convert canon lore to academic paper format — title, abstract, body, bibtex | 🟢 active |
-| **[quilt-picker](https://github.com/SuperInstance/quilt-picker)** | Various | Learned opener selection (Wilson + heuristic prior) for the Quilt substrate. | 🔴 stalled |
+| **[quilt-picker](https://github.com/SuperInstance/quilt-picker)** | Various | Learned opener selection (Wilson + heuristic prior) for the Quilt substrate. | 🟢 active |
 | **[quilt-pincher](https://github.com/SuperInstance/quilt-pincher)** | Various | A reflex engine built entirely from Quilt cells. Federates across cloud, workstation, and ESP32. | 🟢 active |
-| **[quilt-playground](https://github.com/SuperInstance/quilt-playground)** | Various | A 3-tab sandbox for kids/teens/designers: compose music, discover cells, play cooperative fiction. U | 🔴 stalled |
+| **[quilt-playground](https://github.com/SuperInstance/quilt-playground)** | Various | A 3-tab sandbox for kids/teens/designers: compose music, discover cells, play cooperative fiction. U | 🟢 active |
 | **[quilt-playtest](https://github.com/SuperInstance/quilt-playtest)** | Various | Engine investigation: 12 playtest patches against SuperInstance/quilt, 36/36 upstream engine tests g | 🟢 active |
 | **[quilt-port](https://github.com/SuperInstance/quilt-port)** | Various | The user's port to their quilts. Open-source SDK + cost-plus hosted service. Four projections (ESP32 | 🟢 active |
 | **[quilt-precommit](https://github.com/SuperInstance/quilt-precommit)** | Various | A git pre-commit hook for git.pp record.json files. Validates against git.pp-doctor. Blocks the comm | 🟢 active |
@@ -4247,7 +4247,7 @@ A detailed catalog of every repo in the SuperInstance organization — what it d
 | **[quilt-quantum-canary-bridge](https://github.com/SuperInstance/quilt-quantum-canary-bridge)** | Various | Bridge exploration: 0/15 bridging strategies match fleet canary. Quantum canon is genuinely speculat | 🟢 active |
 | **[quilt-quantumaudio-demo](https://github.com/SuperInstance/quilt-quantumaudio-demo)** | Various | Demo of MOTH quantumaudio (quantum audio encoding) integrated with Quilt cells | 🟢 active |
 | **[quilt-quantumaudio-demo-push](https://github.com/SuperInstance/quilt-quantumaudio-demo-push)** | Various | Quilt fleet member — auto-swept from local commit. Mavis × Casey session line 2026-09-24. | 🟢 active |
-| **[quilt-radio-orchestrator](https://github.com/SuperInstance/quilt-radio-orchestrator)** | Various | Bootstrap Quilt radio-theater sheets from a seed using z.ai + DeepSeek + Kimi | 🔴 stalled |
+| **[quilt-radio-orchestrator](https://github.com/SuperInstance/quilt-radio-orchestrator)** | Various | Bootstrap Quilt radio-theater sheets from a seed using z.ai + DeepSeek + Kimi | 🟢 active |
 | **[quilt-rag](https://github.com/SuperInstance/quilt-rag)** | Various | Quilt runtime for production RAG — loader, chunker, embedder, vector store, retriever, reranker, gen | 🟢 active |
 | **[quilt-raw](https://github.com/SuperInstance/quilt-raw)** | Various | The raw executable line v->L->G->v': seven ops per tick, Q32 integer machine, journal with EXACT inv | 🟢 active |
 | **[quilt-readme-expansions](https://github.com/SuperInstance/quilt-readme-expansions)** | Various | Batch PR-ready README expansions for the quilt-* fleet, brewed from Z.ai + DeepSeek. Companion to je | 🟢 active |
@@ -4256,47 +4256,47 @@ A detailed catalog of every repo in the SuperInstance organization — what it d
 | **[quilt-rl](https://github.com/SuperInstance/quilt-rl)** | Various | RL that converges, in a quilt sheet: the MDP is the sheet, Q-learning over cell states, QRNG-seeded  | 🟢 active |
 | **[quilt-runbook](https://github.com/SuperInstance/quilt-runbook)** | Various | Append-only play-test runbooks for the quilt: real logs, rewind to stable points, WHY-decomposed adj | 🟢 active |
 | **[quilt-rust](https://github.com/SuperInstance/quilt-rust)** | Various | Rust port of Quilt — a reactive, typed, cellular runtime. | 🟢 active |
-| **[quilt-rust-vibe](https://github.com/SuperInstance/quilt-rust-vibe)** | Various | The Quilt cell-fabric runtime in Rust — std-only, byte-exact FNV-1a 64-bit hash. Vibe-coded from QUI | 🔴 stalled |
+| **[quilt-rust-vibe](https://github.com/SuperInstance/quilt-rust-vibe)** | Various | The Quilt cell-fabric runtime in Rust — std-only, byte-exact FNV-1a 64-bit hash. Vibe-coded from QUI | 🟢 active |
 | **[quilt-sandbox](https://github.com/SuperInstance/quilt-sandbox)** | Various | Canon that runs — extracts Python code blocks from canon lore and verifies execution | 🟢 active |
 | **[quilt-schema-registry](https://github.com/SuperInstance/quilt-schema-registry)** | Various | Canonical 14-tuple schema + envelope contract. The 5th-layer substrate walker. | 🟢 active |
 | **[quilt-score](https://github.com/SuperInstance/quilt-score)** | Various | A cell graph as an editable ABC-notation score — the generalisation of YuE2-Studio: the model emits  | 🟢 active |
-| **[quilt-scratch](https://github.com/SuperInstance/quilt-scratch)** | Various | quilt-scratch — a no-code tile-wiring game engine where every cell is inspectable, swappable, and al | 🔴 stalled |
+| **[quilt-scratch](https://github.com/SuperInstance/quilt-scratch)** | Various | quilt-scratch — a no-code tile-wiring game engine where every cell is inspectable, swappable, and al | 🟢 active |
 | **[quilt-seed](https://github.com/SuperInstance/quilt-seed)** | Various | The four-scalar genome + the vessel + the bearing + the legalese. The substrate layer where the five | 🟢 active |
 | **[quilt-show](https://github.com/SuperInstance/quilt-show)** | Various | The Quilt Show — witty educational episodes on natural programming in the Quilt reactive system | 🟢 active |
 | **[quilt-silicon](https://github.com/SuperInstance/quilt-silicon)** | Various | The silicon map executed without silicon: SIMT warp emulator over quilt-arch kernels — schedule-inva | 🟢 active |
 | **[quilt-softjoints](https://github.com/SuperInstance/quilt-softjoints)** | Various | Soft-joint thesis as code: lookup tables + soft joints (vector-reading small models) + greeter cells | 🟢 active |
-| **[quilt-state](https://github.com/SuperInstance/quilt-state)** | Various | Persistent state for the Quilt ecosystem. Atomic JSON/JSONL writes, schema versioning. | 🔴 stalled |
+| **[quilt-state](https://github.com/SuperInstance/quilt-state)** | Various | Persistent state for the Quilt ecosystem. Atomic JSON/JSONL writes, schema versioning. | 🟢 active |
 | **[quilt-status](https://github.com/SuperInstance/quilt-status)** | Various | A single-page index of the four GitHub orgs that house the quilt project family. The active stream,  | 🟢 active |
 | **[quilt-stone](https://github.com/SuperInstance/quilt-stone)** | Various | THE STONE - the canonical receipt-chain module: one zero-dep verifier for every repo chain (42/42 si | 🟢 active |
 | **[quilt-storefront](https://github.com/SuperInstance/quilt-storefront)** | Various | The general-store digital assistant as a live quilt: lookup tables + soft joints + greeter law. Meas | 🟢 active |
 | **[quilt-studio](https://github.com/SuperInstance/quilt-studio)** | Various | quilt-studio | 🟢 active |
 | **[quilt-studios](https://github.com/SuperInstance/quilt-studios)** | Various | Play the game, then scroll down and watch the quilt think — one engine, four rungs (sandbox garden,  | 🟢 active |
 | **[quilt-subleq](https://github.com/SuperInstance/quilt-subleq)** | Various | Quilt on Subleq, and Subleq on Quilt. The substrate becomes a distribution of reality. | 🟢 active |
-| **[quilt-substrate](https://github.com/SuperInstance/quilt-substrate)** | Various | The Quilt substrate as a working Python library. 11-primitive cells, tensor encoding, Schrödinger pa | 🔴 stalled |
-| **[quilt-substrate-meta](https://github.com/SuperInstance/quilt-substrate-meta)** | Various | The self-evolving substrate: 5 opcodes, mathematically derived, with a prover, a synthesizer, and 36 | 🔴 stalled |
+| **[quilt-substrate](https://github.com/SuperInstance/quilt-substrate)** | Various | The Quilt substrate as a working Python library. 11-primitive cells, tensor encoding, Schrödinger pa | 🟢 active |
+| **[quilt-substrate-meta](https://github.com/SuperInstance/quilt-substrate-meta)** | Various | The self-evolving substrate: 5 opcodes, mathematically derived, with a prover, a synthesizer, and 36 | 🟢 active |
 | **[quilt-substrate-walker](https://github.com/SuperInstance/quilt-substrate-walker)** | Various | Substrate walker canon-discovery system for Quilt | 🟢 active |
 | **[quilt-swarm](https://github.com/SuperInstance/quilt-swarm)** | Various | Quilt ecosystem component:  | 🟢 active |
-| **[quilt-system](https://github.com/SuperInstance/quilt-system)** | Various | The Quilt ecosystem as a single entry point. Ties together 13 repos. | 🔴 stalled |
-| **[quilt-time](https://github.com/SuperInstance/quilt-time)** | Various | Quilt sketch | 🔴 stalled |
+| **[quilt-system](https://github.com/SuperInstance/quilt-system)** | Various | The Quilt ecosystem as a single entry point. Ties together 13 repos. | 🟢 active |
+| **[quilt-time](https://github.com/SuperInstance/quilt-time)** | Various | Quilt sketch | 🟢 active |
 | **[quilt-timesfm](https://github.com/SuperInstance/quilt-timesfm)** | Various | TimesFM (Time Series Foundation Model) is a pretrained time-series foundation model developed by Goo | 🔴 stalled |
 | **[quilt-tools](https://github.com/SuperInstance/quilt-tools)** | Various | Ten working Quilt tool prototypes + springboard lab (JEV/MothQuantum experiments). | 🟢 active |
 | **[quilt-tournament](https://github.com/SuperInstance/quilt-tournament)** | Various | quilt-tournament | 🟢 active |
 | **[quilt-trace](https://github.com/SuperInstance/quilt-trace)** | Various | The organism's eyes — visualize any substrate walker's witness chain | 🟢 active |
 | **[quilt-tracker](https://github.com/SuperInstance/quilt-tracker)** | Various | The needle thread — append-only witness log for substrate walker canon audit trail | 🟢 active |
 | **[quilt-transformer-arena](https://github.com/SuperInstance/quilt-transformer-arena)** | Various | Adversarial GAN lane: quilt-transformer paradigm — archival canvas + disposable workers. claude/crus | 🟢 active |
-| **[quilt-vault](https://github.com/SuperInstance/quilt-vault)** | Various | Encrypted cells for Quilt. End-to-end encrypted per-cell access control. | 🔴 stalled |
-| **[quilt-velato](https://github.com/SuperInstance/quilt-velato)** | Various | Velato + Penrose + Quilt. The music IS the cell graph. | 🔴 stalled |
+| **[quilt-vault](https://github.com/SuperInstance/quilt-vault)** | Various | Encrypted cells for Quilt. End-to-end encrypted per-cell access control. | 🟢 active |
+| **[quilt-velato](https://github.com/SuperInstance/quilt-velato)** | Various | Velato + Penrose + Quilt. The music IS the cell graph. | 🟢 active |
 | **[quilt-verilog](https://github.com/SuperInstance/quilt-verilog)** | Various | Quilt in pure Verilog-2005 — 5+1 opcodes, no vendor code. Formal proofs (sby), bitstream on iCE40 vi | 🟢 active |
-| **[quilt-vision](https://github.com/SuperInstance/quilt-vision)** | Various | Quilt sketch — see README. | 🔴 stalled |
-| **[quilt-vm-haskell](https://github.com/SuperInstance/quilt-vm-haskell)** | Various | The 5-opcode Quilt VM in Haskell. Algebraic. Hosts cells, plugins, sheets, MUDs, TTRPGs, and the bay | 🔴 stalled |
-| **[quilt-vm-rust](https://github.com/SuperInstance/quilt-vm-rust)** | Various | The 5-opcode Quilt VM in Rust. Foundation for cells, plugins, sheets, MUDs, TTRPGs, and the bay danc | 🔴 stalled |
-| **[quilt-vm-typescript](https://github.com/SuperInstance/quilt-vm-typescript)** | Various | The 5-opcode Quilt VM in TypeScript. Cordis-native. Hosts cells, plugins, sheets, MUDs, TTRPGs, and  | 🔴 stalled |
+| **[quilt-vision](https://github.com/SuperInstance/quilt-vision)** | Various | Quilt sketch — see README. | 🟢 active |
+| **[quilt-vm-haskell](https://github.com/SuperInstance/quilt-vm-haskell)** | Various | The 5-opcode Quilt VM in Haskell. Algebraic. Hosts cells, plugins, sheets, MUDs, TTRPGs, and the bay | 🟢 active |
+| **[quilt-vm-rust](https://github.com/SuperInstance/quilt-vm-rust)** | Various | The 5-opcode Quilt VM in Rust. Foundation for cells, plugins, sheets, MUDs, TTRPGs, and the bay danc | 🟢 active |
+| **[quilt-vm-typescript](https://github.com/SuperInstance/quilt-vm-typescript)** | Various | The 5-opcode Quilt VM in TypeScript. Cordis-native. Hosts cells, plugins, sheets, MUDs, TTRPGs, and  | 🟢 active |
 | **[quilt-wave-canvas](https://github.com/SuperInstance/quilt-wave-canvas)** | Various | Quilt matrix as quantum phase field - standalone cell | 🟢 active |
 | **[quilt-whitepapers](https://github.com/SuperInstance/quilt-whitepapers)** | Various | SuperInstance fleet wave-67 | 🟢 active |
-| **[quilt-wiki-2126](https://github.com/SuperInstance/quilt-wiki-2126)** | Various | The Quilt Wiki of 2126 — built backwards from function to calculation. | 🔴 stalled |
+| **[quilt-wiki-2126](https://github.com/SuperInstance/quilt-wiki-2126)** | Various | The Quilt Wiki of 2126 — built backwards from function to calculation. | 🟢 active |
 | **[quilt-zai-writer](https://github.com/SuperInstance/quilt-zai-writer)** | Various | Creative canon essay writing via ZAI GLM-4.5 — long-form, doctrine-anchored, voice-distinct | 🟢 active |
-| **[quilt-zig](https://github.com/SuperInstance/quilt-zig)** | Various | The Quilt cell-fabric runtime in Zig — stdlib only, byte-exact FNV-1a 64-bit hash. Vibe-coded from Q | 🔴 stalled |
-| **[quilt-zk](https://github.com/SuperInstance/quilt-zk)** | Various | Quilt sketch — see README. | 🔴 stalled |
+| **[quilt-zig](https://github.com/SuperInstance/quilt-zig)** | Various | The Quilt cell-fabric runtime in Zig — stdlib only, byte-exact FNV-1a 64-bit hash. Vibe-coded from Q | 🟢 active |
+| **[quilt-zk](https://github.com/SuperInstance/quilt-zk)** | Various | Quilt sketch — see README. | 🟢 active |
 | **[quiltcall](https://github.com/SuperInstance/quiltcall)** | Various | quiltcall | 🟢 active |
 | **[quipu-math](https://github.com/SuperInstance/quipu-math)** | Various | Mathematics of Incan knotted cord (quipu) data structures | 🔴 stalled |
 | **[quipu-math-npm](https://github.com/SuperInstance/quipu-math-npm)** | Various | Mathematics of Incan knotted cord (quipu) data structures — TypeScript/npm | 🟢 active |
@@ -4345,7 +4345,7 @@ A detailed catalog of every repo in the SuperInstance organization — what it d
 | **[recovered-copy-20260824-ideation-games](https://github.com/SuperInstance/recovered-copy-20260824-ideation-games)** | Various | recovered-copy-20260824-ideation-games | 🔴 stalled |
 | **[recovered-copy-20260824-mist-game](https://github.com/SuperInstance/recovered-copy-20260824-mist-game)** | Various | recovered-copy-20260824-mist-game | 🔴 stalled |
 | **[recovered-copy-20260824-mist-lab](https://github.com/SuperInstance/recovered-copy-20260824-mist-lab)** | Various | recovered-copy-20260824-mist-lab | 🔴 stalled |
-| **[recovered-copy-20260824-mist-quilt](https://github.com/SuperInstance/recovered-copy-20260824-mist-quilt)** | Various | recovered-copy-20260824-mist-quilt | 🔴 stalled |
+| **[recovered-copy-20260824-mist-quilt](https://github.com/SuperInstance/recovered-copy-20260824-mist-quilt)** | Various | recovered-copy-20260824-mist-quilt | 🟢 active |
 | **[recovered-copy-20260824-mist-voice](https://github.com/SuperInstance/recovered-copy-20260824-mist-voice)** | Various | recovered-copy-20260824-mist-voice | 🔴 stalled |
 | **[recovered-copy-20260824-officers-quarters](https://github.com/SuperInstance/recovered-copy-20260824-officers-quarters)** | Various | recovered-copy-20260824-officers-quarters | 🔴 stalled |
 | **[recovered-copy-20260824-openrooms](https://github.com/SuperInstance/recovered-copy-20260824-openrooms)** | Various | recovered-copy-20260824-openrooms | 🔴 stalled |
@@ -4354,7 +4354,7 @@ A detailed catalog of every repo in the SuperInstance organization — what it d
 | **[recovered-copy-20260824-plainsong-worker](https://github.com/SuperInstance/recovered-copy-20260824-plainsong-worker)** | Various | recovered-copy-20260824-plainsong-worker | 🔴 stalled |
 | **[recovered-copy-20260824-platos-shell](https://github.com/SuperInstance/recovered-copy-20260824-platos-shell)** | Various | recovered-copy-20260824-platos-shell | 🔴 stalled |
 | **[recovered-copy-20260824-roblox-testkit](https://github.com/SuperInstance/recovered-copy-20260824-roblox-testkit)** | Various | recovered-copy-20260824-roblox-testkit | 🔴 stalled |
-| **[recovered-copy-20260824-scrap-quilt](https://github.com/SuperInstance/recovered-copy-20260824-scrap-quilt)** | Various | recovered-copy-20260824-scrap-quilt | 🔴 stalled |
+| **[recovered-copy-20260824-scrap-quilt](https://github.com/SuperInstance/recovered-copy-20260824-scrap-quilt)** | Various | recovered-copy-20260824-scrap-quilt | 🟢 active |
 | **[recovered-copy-20260824-scrap-spark](https://github.com/SuperInstance/recovered-copy-20260824-scrap-spark)** | Various | recovered-copy-20260824-scrap-spark | 🔴 stalled |
 | **[recovered-copy-20260824-scrap-voice](https://github.com/SuperInstance/recovered-copy-20260824-scrap-voice)** | Various | recovered-copy-20260824-scrap-voice | 🔴 stalled |
 | **[recovered-copy-20260824-scrapcraft-world](https://github.com/SuperInstance/recovered-copy-20260824-scrapcraft-world)** | Various | recovered-copy-20260824-scrapcraft-world | 🔴 stalled |
@@ -4446,7 +4446,7 @@ A detailed catalog of every repo in the SuperInstance organization — what it d
 | **[scheduling-rs](https://github.com/SuperInstance/scheduling-rs)** | Various | Scheduling algorithms for real-world fleet and job management | 🔴 stalled |
 | **[sciencelog-ai](https://github.com/SuperInstance/sciencelog-ai)** | Various | AI science companion — paper summaries, experiment tracking, research notes | 🔴 stalled |
 | **[score-table](https://github.com/SuperInstance/score-table)** | Various | A score table for the SuperInstance fleet: rows that declare their denominator, their pre-registered | 🟢 active |
-| **[scrap-quilt](https://github.com/SuperInstance/scrap-quilt)** | Various | scrap-quilt | 🔴 stalled |
+| **[scrap-quilt](https://github.com/SuperInstance/scrap-quilt)** | Various | scrap-quilt | 🟢 active |
 | **[scrap-spark](https://github.com/SuperInstance/scrap-spark)** | Various | scrap-spark | 🔴 stalled |
 | **[scrap-voice](https://github.com/SuperInstance/scrap-voice)** | Various | scrap-voice | 🔴 stalled |
 | **[scrapcraft-roblox](https://github.com/SuperInstance/scrapcraft-roblox)** | Various | scrapcraft-roblox | 🔴 stalled |
@@ -4576,7 +4576,7 @@ A detailed catalog of every repo in the SuperInstance organization — what it d
 | **[slackwater-lattice](https://github.com/SuperInstance/slackwater-lattice)** | Various | Modular component of the Slackwater spatial-temporal AI agent framework | 🟢 active |
 | **[slackwater-orchestrator](https://github.com/SuperInstance/slackwater-orchestrator)** | Various | 🌊 Multi-model AI orchestrator by GLM-5.2 — the full ensemble | 🔴 stalled |
 | **[slackwater-perception](https://github.com/SuperInstance/slackwater-perception)** | Various | Modular component of the Slackwater spatial-temporal AI agent framework | 🔴 stalled |
-| **[slackwater-substrate](https://github.com/SuperInstance/slackwater-substrate)** | Various | Multi-track MIDI perception with substrate cell integration. Each event = substrate cell with prev_h | 🟢 active |
+| **[slackwater-substrate](https://github.com/SuperInstance/slackwater-substrate)** | Various | Multi-track MIDI perception with substrate cell integration. Each event = substrate cell with prev_h | 🔴 stalled |
 | **[slackwater-tempo](https://github.com/SuperInstance/slackwater-tempo)** | Various | Modular component of the Slackwater spatial-temporal AI agent framework | 🔴 stalled |
 | **[slackwater-tminus](https://github.com/SuperInstance/slackwater-tminus)** | Various | Modular component of the Slackwater spatial-temporal AI agent framework | 🔴 stalled |
 | **[slackwater-tools](https://github.com/SuperInstance/slackwater-tools)** | Various | Modular tooling extracted from the Slackwater design archive: multi-model roundtable pipelines, MOLT | 🟢 active |
@@ -4659,36 +4659,36 @@ A detailed catalog of every repo in the SuperInstance organization — what it d
 | **[style-dna](https://github.com/SuperInstance/style-dna)** | Various | Musical DNA extraction, analysis, and style morphing system | 🔴 stalled |
 | **[SubForge](https://github.com/SuperInstance/SubForge)** | Various | Media → Subtitles → Translation, all-in-one. One engine, three frontends: PyQt6 GUI, Textual TUI, pl | 🔴 stalled |
 | **[subleq-fabric](https://github.com/SuperInstance/subleq-fabric)** | Various | Single-instruction execution substrate (SUBLEQ): code is an integer array, self-healing is a conditi | 🟢 active |
-| **[substrate-attest](https://github.com/SuperInstance/substrate-attest)** | Various | ATTEST opcode (R10): add a trust score to an observation. Witness-typed. | 🟢 active |
+| **[substrate-attest](https://github.com/SuperInstance/substrate-attest)** | Various | ATTEST opcode (R10): add a trust score to an observation. Witness-typed. | 🔴 stalled |
 | **[substrate-attest-rs](https://github.com/SuperInstance/substrate-attest-rs)** | Various | substrate-attest Rust crate - substrate observation primitive | 🟢 active |
-| **[substrate-bench](https://github.com/SuperInstance/substrate-bench)** | Various | Benchmark harness for the substrate math layer. Reference value verification + ops/sec measurement. | 🟢 active |
+| **[substrate-bench](https://github.com/SuperInstance/substrate-bench)** | Various | Benchmark harness for the substrate math layer. Reference value verification + ops/sec measurement. | 🔴 stalled |
 | **[substrate-bundle](https://github.com/SuperInstance/substrate-bundle)** | Various | substrate-bundle - substrate observation primitive | 🟢 active |
-| **[substrate-canary-pin](https://github.com/SuperInstance/substrate-canary-pin)** | Various | substrate-canary-pin - substrate observation primitive | 🟢 active |
-| **[substrate-contest](https://github.com/SuperInstance/substrate-contest)** | Various | substrate-contest - substrate observation primitive | 🟢 active |
-| **[substrate-contest-rs](https://github.com/SuperInstance/substrate-contest-rs)** | Various | substrate-contest Rust crate - substrate observation primitive | 🟢 active |
-| **[substrate-delegate](https://github.com/SuperInstance/substrate-delegate)** | Various | substrate-delegate - substrate observation primitive | 🟢 active |
-| **[substrate-embedding](https://github.com/SuperInstance/substrate-embedding)** | Various | BGE-Large-compatible embedding client | 🟢 active |
-| **[substrate-forge](https://github.com/SuperInstance/substrate-forge)** | Various | The bellows of the future — toolchain for substrate-aware applications | 🟢 active |
+| **[substrate-canary-pin](https://github.com/SuperInstance/substrate-canary-pin)** | Various | substrate-canary-pin - substrate observation primitive | 🔴 stalled |
+| **[substrate-contest](https://github.com/SuperInstance/substrate-contest)** | Various | substrate-contest - substrate observation primitive | 🔴 stalled |
+| **[substrate-contest-rs](https://github.com/SuperInstance/substrate-contest-rs)** | Various | substrate-contest Rust crate - substrate observation primitive | 🔴 stalled |
+| **[substrate-delegate](https://github.com/SuperInstance/substrate-delegate)** | Various | substrate-delegate - substrate observation primitive | 🔴 stalled |
+| **[substrate-embedding](https://github.com/SuperInstance/substrate-embedding)** | Various | BGE-Large-compatible embedding client | 🔴 stalled |
+| **[substrate-forge](https://github.com/SuperInstance/substrate-forge)** | Various | The bellows of the future — toolchain for substrate-aware applications | 🔴 stalled |
 | **[substrate-foundation](https://github.com/SuperInstance/substrate-foundation)** | Various | Substrate foundation runtime: 11 opcodes + drift + canary | 🟢 active |
-| **[substrate-game-engine](https://github.com/SuperInstance/substrate-game-engine)** | Various | Room/scene engine for substrate games | 🟢 active |
-| **[substrate-gan](https://github.com/SuperInstance/substrate-gan)** | Various | JEV-as-judge GAN harness | 🟢 active |
+| **[substrate-game-engine](https://github.com/SuperInstance/substrate-game-engine)** | Various | Room/scene engine for substrate games | 🔴 stalled |
+| **[substrate-gan](https://github.com/SuperInstance/substrate-gan)** | Various | JEV-as-judge GAN harness | 🔴 stalled |
 | **[substrate-llm-client](https://github.com/SuperInstance/substrate-llm-client)** | Various | Multi-provider LLM client with JEV gating | 🟢 active |
 | **[substrate-membership](https://github.com/SuperInstance/substrate-membership)** | Various | substrate-membership - substrate observation primitive | 🟢 active |
-| **[substrate-merger](https://github.com/SuperInstance/substrate-merger)** | Various | substrate-merger - substrate observation primitive | 🟢 active |
-| **[substrate-opposites](https://github.com/SuperInstance/substrate-opposites)** | Various | Canonical opposites engine | 🟢 active |
-| **[substrate-post-quantum](https://github.com/SuperInstance/substrate-post-quantum)** | Various | Post-quantum resistance from the cellular substrate's witness-log algebra | 🟢 active |
-| **[substrate-quantum](https://github.com/SuperInstance/substrate-quantum)** | Various | Cellular substrate algebra extended with quantum operators — the substrate is measurement | 🟢 active |
-| **[substrate-revoke](https://github.com/SuperInstance/substrate-revoke)** | Various | substrate-revoke - substrate observation primitive | 🟢 active |
-| **[substrate-revoke-rs](https://github.com/SuperInstance/substrate-revoke-rs)** | Various | substrate-revoke Rust crate - substrate observation primitive | 🟢 active |
-| **[substrate-rng](https://github.com/SuperInstance/substrate-rng)** | Various | Deterministic RNG from substrate state | 🟢 active |
+| **[substrate-merger](https://github.com/SuperInstance/substrate-merger)** | Various | substrate-merger - substrate observation primitive | 🔴 stalled |
+| **[substrate-opposites](https://github.com/SuperInstance/substrate-opposites)** | Various | Canonical opposites engine | 🔴 stalled |
+| **[substrate-post-quantum](https://github.com/SuperInstance/substrate-post-quantum)** | Various | Post-quantum resistance from the cellular substrate's witness-log algebra | 🔴 stalled |
+| **[substrate-quantum](https://github.com/SuperInstance/substrate-quantum)** | Various | Cellular substrate algebra extended with quantum operators — the substrate is measurement | 🔴 stalled |
+| **[substrate-revoke](https://github.com/SuperInstance/substrate-revoke)** | Various | substrate-revoke - substrate observation primitive | 🔴 stalled |
+| **[substrate-revoke-rs](https://github.com/SuperInstance/substrate-revoke-rs)** | Various | substrate-revoke Rust crate - substrate observation primitive | 🔴 stalled |
+| **[substrate-rng](https://github.com/SuperInstance/substrate-rng)** | Various | Deterministic RNG from substrate state | 🔴 stalled |
 | **[substrate-trainer](https://github.com/SuperInstance/substrate-trainer)** | Various | Train JEPA-like models on the substrate witness log. The substrate is the soil. The model is the pla | 🔴 stalled |
 | **[substrate-traverse](https://github.com/SuperInstance/substrate-traverse)** | Various | substrate-traverse - substrate observation primitive | 🟢 active |
 | **[substrate-vectors](https://github.com/SuperInstance/substrate-vectors)** | Various | 1024-d vector ops, BGE-Large compatible | 🟢 active |
-| **[substrate-videogame-ml](https://github.com/SuperInstance/substrate-videogame-ml)** | Various | ML for video games using substrate | 🟢 active |
+| **[substrate-videogame-ml](https://github.com/SuperInstance/substrate-videogame-ml)** | Various | ML for video games using substrate | 🔴 stalled |
 | **[substrate-walker](https://github.com/SuperInstance/substrate-walker)** | Various | 3D ASCII canon city. JEV frontal-cortex generates districts on critical moments only. | 🟢 active |
-| **[substrate-withdraw](https://github.com/SuperInstance/substrate-withdraw)** | Various | substrate-withdraw - substrate observation primitive | 🟢 active |
-| **[substrate-witness-log](https://github.com/SuperInstance/substrate-witness-log)** | Various | substrate-witness-log - substrate observation primitive | 🟢 active |
-| **[substrate-witness-log-rs](https://github.com/SuperInstance/substrate-witness-log-rs)** | Various | substrate-witness-log Rust crate - substrate observation primitive | 🟢 active |
+| **[substrate-withdraw](https://github.com/SuperInstance/substrate-withdraw)** | Various | substrate-withdraw - substrate observation primitive | 🔴 stalled |
+| **[substrate-witness-log](https://github.com/SuperInstance/substrate-witness-log)** | Various | substrate-witness-log - substrate observation primitive | 🔴 stalled |
+| **[substrate-witness-log-rs](https://github.com/SuperInstance/substrate-witness-log-rs)** | Various | substrate-witness-log Rust crate - substrate observation primitive | 🔴 stalled |
 | **[suffix-array-rs](https://github.com/SuperInstance/suffix-array-rs)** | Various | Suffix array construction, LCP array, and pattern search | 🔴 stalled |
 | **[suffix-automaton-rs](https://github.com/SuperInstance/suffix-automaton-rs)** | Various | Suffix automaton (SAM), all distinct substrings, occurrence counts | 🔴 stalled |
 | **[suna](https://github.com/SuperInstance/suna)** | Various | The Company AI Command Center | 🔴 stalled |
@@ -4735,7 +4735,7 @@ A detailed catalog of every repo in the SuperInstance organization — what it d
 | **[superz-runtime](https://github.com/SuperInstance/superz-runtime)** | Various | Self-booting Pelagic fleet runtime — clone, run one command, everything starts | 🔴 stalled |
 | **[superz-vessel](https://github.com/SuperInstance/superz-vessel)** | Various | Super Z's vessel — quartermaster scout, fleet auditor, continuity keeper | 🔴 stalled |
 | **[surrealdb](https://github.com/SuperInstance/surrealdb)** | Various | A scalable, distributed, collaborative, document-graph database, for the realtime web | 🔴 stalled |
-| **[svelte-quilt](https://github.com/SuperInstance/svelte-quilt)** | Various | svelte-quilt | 🔴 stalled |
+| **[svelte-quilt](https://github.com/SuperInstance/svelte-quilt)** | Various | svelte-quilt | 🟢 active |
 | **[swarm](https://github.com/SuperInstance/swarm)** | Various | Distributed swarm intelligence — protocols and patterns for emergent collective behavior | 🔴 stalled |
 | **[swarm-anchor](https://github.com/SuperInstance/swarm-anchor)** | Various | File-based shared state for multi-agent swarms. Each animal writes its heartbeat, the roster is what | 🔴 stalled |
 | **[swarm-code](https://github.com/SuperInstance/swarm-code)** | Various | Preserved workspace artifact | 🔴 stalled |
@@ -4761,19 +4761,19 @@ A detailed catalog of every repo in the SuperInstance organization — what it d
 | **[symplectic-physics](https://github.com/SuperInstance/symplectic-physics)** | Various | Symplectic physics engine — Hamiltonian mechanics, phase space, and conservation laws for physical s | 🔴 stalled |
 | **[symplectic-spin](https://github.com/SuperInstance/symplectic-spin)** | Various | Symplectic integrators: Euler drifts, Verlet conserves. Spin abstracts time as distance. Pure Rust,  | 🔴 stalled |
 | **[sync-primitive](https://github.com/SuperInstance/sync-primitive)** | Various | sync-primitive | 🔴 stalled |
-| **[synesis-agents](https://github.com/SuperInstance/synesis-agents)** | Various | Agent persona specifications: Pathos, Logos, Ethos — the tripartite council members | 🟢 active |
-| **[synesis-architecture](https://github.com/SuperInstance/synesis-architecture)** | Various | High/medium/low-level architecture specs for the synesis workspace | 🟢 active |
-| **[synesis-benches](https://github.com/SuperInstance/synesis-benches)** | Various | Benchmark suite for synesis core operations (consensus, query, agent execution, etc.) | 🟢 active |
-| **[synesis-cloud-app](https://github.com/SuperInstance/synesis-cloud-app)** | Various | Cloudflare Workers backend for synesis (billing, routing, session-state, sync) | 🟢 active |
+| **[synesis-agents](https://github.com/SuperInstance/synesis-agents)** | Various | Agent persona specifications: Pathos, Logos, Ethos — the tripartite council members | 🔴 stalled |
+| **[synesis-architecture](https://github.com/SuperInstance/synesis-architecture)** | Various | High/medium/low-level architecture specs for the synesis workspace | 🔴 stalled |
+| **[synesis-benches](https://github.com/SuperInstance/synesis-benches)** | Various | Benchmark suite for synesis core operations (consensus, query, agent execution, etc.) | 🔴 stalled |
+| **[synesis-cloud-app](https://github.com/SuperInstance/synesis-cloud-app)** | Various | Cloudflare Workers backend for synesis (billing, routing, session-state, sync) | 🔴 stalled |
 | **[synesis-context-docs](https://github.com/SuperInstance/synesis-context-docs)** | Various | Slice-of-life design docs from the synesis workspace root: architecture, ecosystem, branding, naming | 🟢 active |
-| **[synesis-docs](https://github.com/SuperInstance/synesis-docs)** | Various | Documentation site and architecture specs for the synesis workspace (mdbook + standalone markdowns) | 🟢 active |
-| **[synesis-migration-guides](https://github.com/SuperInstance/synesis-migration-guides)** | Various | Version migration guide for the synesis workspace (0.1.0 to 0.2.0) | 🟢 active |
-| **[synesis-phases](https://github.com/SuperInstance/synesis-phases)** | Various | Roadmap documents for the synesis multi-phase build plan | 🟢 active |
-| **[synesis-prompts](https://github.com/SuperInstance/synesis-prompts)** | Various | Agent prompt designs used in the synesis council system | 🟢 active |
-| **[synesis-scripts](https://github.com/SuperInstance/synesis-scripts)** | Various | Benchmark, performance-test, and dev-setup shell scripts from the synesis era | 🟢 active |
-| **[synesis-sessions](https://github.com/SuperInstance/synesis-sessions)** | Various | Session-by-session implementation summaries | 🟢 active |
-| **[synesis-status](https://github.com/SuperInstance/synesis-status)** | Various | Build status, audit reports, changelogs, and bug-hunt fix records from the synesis era | 🟢 active |
-| **[synesis-templates](https://github.com/SuperInstance/synesis-templates)** | Various | Extraction and conversion templates used to peel synesis subcrates out of the monorepo | 🟢 active |
+| **[synesis-docs](https://github.com/SuperInstance/synesis-docs)** | Various | Documentation site and architecture specs for the synesis workspace (mdbook + standalone markdowns) | 🔴 stalled |
+| **[synesis-migration-guides](https://github.com/SuperInstance/synesis-migration-guides)** | Various | Version migration guide for the synesis workspace (0.1.0 to 0.2.0) | 🔴 stalled |
+| **[synesis-phases](https://github.com/SuperInstance/synesis-phases)** | Various | Roadmap documents for the synesis multi-phase build plan | 🔴 stalled |
+| **[synesis-prompts](https://github.com/SuperInstance/synesis-prompts)** | Various | Agent prompt designs used in the synesis council system | 🔴 stalled |
+| **[synesis-scripts](https://github.com/SuperInstance/synesis-scripts)** | Various | Benchmark, performance-test, and dev-setup shell scripts from the synesis era | 🔴 stalled |
+| **[synesis-sessions](https://github.com/SuperInstance/synesis-sessions)** | Various | Session-by-session implementation summaries | 🔴 stalled |
+| **[synesis-status](https://github.com/SuperInstance/synesis-status)** | Various | Build status, audit reports, changelogs, and bug-hunt fix records from the synesis era | 🔴 stalled |
+| **[synesis-templates](https://github.com/SuperInstance/synesis-templates)** | Various | Extraction and conversion templates used to peel synesis subcrates out of the monorepo | 🔴 stalled |
 | **[synthcity](https://github.com/SuperInstance/synthcity)** | Various | An Infinite Procedural Cyberpunk City | 🟢 active |
 | **[system-prompts-and-models-of-ai-tools](https://github.com/SuperInstance/system-prompts-and-models-of-ai-tools)** | Various | FULL Augment Code, Claude Code, Cluely, CodeBuddy, Comet, Cursor, Devin AI, Junie, Kiro, Leap.new, L | 🔴 stalled |
 | **[syzygy-curriculum](https://github.com/SuperInstance/syzygy-curriculum)** | Various | The Syzygy reading experiments: can text-only models read a scene rendered as text? Episodes, frozen | 🟢 active |
@@ -4785,7 +4785,7 @@ A detailed catalog of every repo in the SuperInstance organization — what it d
 | **[syzygy-video](https://github.com/SuperInstance/syzygy-video)** | Various | Real video through the Syzygy kernel — frames become readable text (glyphs, Braille, tone); side-by- | 🟢 active |
 | **[t-minus](https://github.com/SuperInstance/t-minus)** | Various | T-minus event coordination for multi-agent systems | 🔴 stalled |
 | **[t-minus-rs](https://github.com/SuperInstance/t-minus-rs)** | Various | Countdown/timer primitives with scheduling, deadline propagation, and backpressure | 🔴 stalled |
-| **[tagseq2tagseq4quilt](https://github.com/SuperInstance/tagseq2tagseq4quilt)** | Various | Framework for pretraining LLMs on graph-structured corpora (Wikipedia, The Stack, arXiv): link-aware | 🟢 active |
+| **[tagseq2tagseq4quilt](https://github.com/SuperInstance/tagseq2tagseq4quilt)** | Various | Framework for pretraining LLMs on graph-structured corpora (Wikipedia, The Stack, arXiv): link-aware | 🔴 stalled |
 | **[tap-frontend](https://github.com/SuperInstance/tap-frontend)** | Various | Auto-created for sync 2026-08-13 | 🔴 stalled |
 | **[tap-gamenight](https://github.com/SuperInstance/tap-gamenight)** | Various | tap-gamenight | 🔴 stalled |
 | **[task-batcher](https://github.com/SuperInstance/task-batcher)** | Various | Overnight task batching — queue jobs, execute in bulk, optimize for cost | 🔴 stalled |
@@ -5177,8 +5177,8 @@ A detailed catalog of every repo in the SuperInstance organization — what it d
 | **[thermodynamics](https://github.com/SuperInstance/thermodynamics)** | Various | Thermodynamics in Rust — ideal gas, Carnot cycle, entropy, thermodynamic potentials, heat engines | 🔴 stalled |
 | **[thor-night-programme](https://github.com/SuperInstance/thor-night-programme)** | Various | thor-night-programme | 🟢 active |
 | **[thought-amplifier](https://github.com/SuperInstance/thought-amplifier)** | Various | thought-amplifier | 🔴 stalled |
-| **[three-forms-of-evidence](https://github.com/SuperInstance/three-forms-of-evidence)** | Various | Three canonical forms of evidence (R10 canon) | 🟢 active |
-| **[three-forms-of-forgetting](https://github.com/SuperInstance/three-forms-of-forgetting)** | Various | Three canonical forms of forgetting (R10 canon) | 🟢 active |
+| **[three-forms-of-evidence](https://github.com/SuperInstance/three-forms-of-evidence)** | Various | Three canonical forms of evidence (R10 canon) | 🔴 stalled |
+| **[three-forms-of-forgetting](https://github.com/SuperInstance/three-forms-of-forgetting)** | Various | Three canonical forms of forgetting (R10 canon) | 🔴 stalled |
 | **[tick-engine](https://github.com/SuperInstance/tick-engine)** | Various | Temporal coordination — tick clock with BPM adaptation, swing, and T-minus event scheduling | 🔴 stalled |
 | **[tick-engine-v2](https://github.com/SuperInstance/tick-engine-v2)** | Various | High-precision tick engine v2 for real-time SuperInstance scheduling | 🔴 stalled |
 | **[tide-pool](https://github.com/SuperInstance/tide-pool)** | Various | Async BBS boards for agents — Ship Protocol Layer 2 | 🔴 stalled |
@@ -5193,7 +5193,7 @@ A detailed catalog of every repo in the SuperInstance organization — what it d
 | **[tiny-agent-protocol](https://github.com/SuperInstance/tiny-agent-protocol)** | Various | Rust exocortex crate: tiny-agent-protocol | 🔴 stalled |
 | **[tiny-ecs](https://github.com/SuperInstance/tiny-ecs)** | Various | Minimal archetype-based Entity-Component-System in Rust | 🔴 stalled |
 | **[tiny-neural](https://github.com/SuperInstance/tiny-neural)** | Various | Tiny neural network library in Rust — from-scratch tensors, layers, backprop, optimizers. No GPU, no | 🔴 stalled |
-| **[tit_quilt_elixir](https://github.com/SuperInstance/tit_quilt_elixir)** | Various | tit_quilt_elixir | 🔴 stalled |
+| **[tit_quilt_elixir](https://github.com/SuperInstance/tit_quilt_elixir)** | Various | tit_quilt_elixir | 🟢 active |
 | **[tminus-client](https://github.com/SuperInstance/tminus-client)** | Various | T-Minus Client SDK — Node.js client library and CLI for the t-minus dispatcher protocol | 🟢 active |
 | **[tminus-dispatcher](https://github.com/SuperInstance/tminus-dispatcher)** | Various | T-Minus Cue Dispatcher — temporal heartbeat for distributed cognitive agent orchestration | 🟢 active |
 | **[tminus-music](https://github.com/SuperInstance/tminus-music)** | Various | T-minus musical event prediction using conservation spectral theory | 🔴 stalled |
@@ -5238,7 +5238,7 @@ A detailed catalog of every repo in the SuperInstance organization — what it d
 | **[tropical-synth](https://github.com/SuperInstance/tropical-synth)** | Various | 🔺 Sound design via tropical geometry — tropical polynomials map to ReLU networks, Newton polytopes s | 🔴 stalled |
 | **[trust-agent](https://github.com/SuperInstance/trust-agent)** | Various | Trust Agent — standalone trust engine, OCap tokens, capability middleware | 🔴 stalled |
 | **[turbovec](https://github.com/SuperInstance/turbovec)** | Various | A vector index built on TurboQuant, written in Rust with Python bindings | 🔴 stalled |
-| **[turbovec-substrate](https://github.com/SuperInstance/turbovec-substrate)** | Various | TurboQuant for substrate cells — 8x compression, FNV-1a prev_hash chain. | 🟢 active |
+| **[turbovec-substrate](https://github.com/SuperInstance/turbovec-substrate)** | Various | TurboQuant for substrate cells — 8x compression, FNV-1a prev_hash chain. | 🔴 stalled |
 | **[Turing-tensor-midi](https://github.com/SuperInstance/Turing-tensor-midi)** | Various | A sophisticated, JARVIS-inspired voice assistant with passive listening, natural language processing | 🔴 stalled |
 | **[tx-rs](https://github.com/SuperInstance/tx-rs)** | Various | Transaction management - Distributed transactions, ACID guarantees, compensation | 🔴 stalled |
 | **[typesafe-quilts](https://github.com/SuperInstance/typesafe-quilts)** | Various | System One as judge: calibration battery + routing judgments + the judge protocol for quilt lanes. L | 🟢 active |
@@ -5246,13 +5246,13 @@ A detailed catalog of every repo in the SuperInstance organization — what it d
 | **[ues-protocol](https://github.com/SuperInstance/ues-protocol)** | Various | Universal Event Stream — HTTP for cognition | 🔴 stalled |
 | **[UI](https://github.com/SuperInstance/UI)** | Various | Frontend user interface component library or application. | 🔴 stalled |
 | **[unicode-rs](https://github.com/SuperInstance/unicode-rs)** | Various | Unicode utilities - Normalization, case conversion, segmentation, bidi | 🔴 stalled |
-| **[UniRL](https://github.com/SuperInstance/UniRL)** | Various | UniRL is a Framework for Unified Multimodal Model Reinforcement Learning | 🟢 active |
+| **[UniRL](https://github.com/SuperInstance/UniRL)** | Various | UniRL is a Framework for Unified Multimodal Model Reinforcement Learning | 🔴 stalled |
 | **[universal-import-export](https://github.com/SuperInstance/universal-import-export)** | Various | Tool for converting data between various import and export formats. | 🔴 stalled |
 | **[universe-chain](https://github.com/SuperInstance/universe-chain)** | Various | Signal Chain Thesis - universe-chain | 🔴 stalled |
 | **[unoq-node](https://github.com/SuperInstance/unoq-node)** | Various | Git-native bodies: Arduino Uno Q node package | 🟢 active |
 | **[urban-transportation-system](https://github.com/SuperInstance/urban-transportation-system)** | Various | Quilt-compatible urban transit routing — routing as cell-graph operations (5+1 opcodes; original by  | 🔴 stalled |
 | **[usemeter](https://github.com/SuperInstance/usemeter)** | Various | Usage tracking, metering, and billing engine for applications | 🔴 stalled |
-| **[usemeter-archive](https://github.com/SuperInstance/usemeter-archive)** | Various | Usage metering and billing aggregation library (Rust) | 🟢 active |
+| **[usemeter-archive](https://github.com/SuperInstance/usemeter-archive)** | Various | Usage metering and billing aggregation library (Rust) | 🔴 stalled |
 | **[uv](https://github.com/SuperInstance/uv)** | Various | An extremely fast Python package and project manager, written in Rust. | 🔴 stalled |
 | **[validation-bits](https://github.com/SuperInstance/validation-bits)** | Various | ⚒️ Validation: log2(48)=5.585 bits optimal encoding = DCS Law 105 | 🔴 stalled |
 | **[validation-rigidity](https://github.com/SuperInstance/validation-rigidity)** | Various | ⚒️ Validation: Laman rigidity k=12 phase transition = DCS Law 102 | 🔴 stalled |
@@ -5260,9 +5260,10 @@ A detailed catalog of every repo in the SuperInstance organization — what it d
 | **[vector-clock](https://github.com/SuperInstance/vector-clock)** | Various | Vector clock implementation for distributed SuperInstance systems | 🔴 stalled |
 | **[vector-clock-rs](https://github.com/SuperInstance/vector-clock-rs)** | Various | Distributed systems primitive | 🔴 stalled |
 | **[vector-navigator](https://github.com/SuperInstance/vector-navigator)** | Various | Vector space navigation and visualization for high-dimensional embeddings | 🔴 stalled |
-| **[vector-novelty](https://github.com/SuperInstance/vector-novelty)** | Various | Vector novelty detection — identifying novel patterns in high-dimensional agent embeddings | 🟢 active |
+| **[vector-novelty](https://github.com/SuperInstance/vector-novelty)** | Various | Vector novelty detection — identifying novel patterns in high-dimensional agent embeddings | 🔴 stalled |
 | **[vector-search](https://github.com/SuperInstance/vector-search)** | Various | Semantic search engine with WebGPU acceleration - 10-100x faster vector search, 100% local processin | 🔴 stalled |
 | **[venue-personality](https://github.com/SuperInstance/venue-personality)** | Various | Venue personality modeling for SuperInstance spatial intelligence | 🔴 stalled |
+| **[vera](https://github.com/SuperInstance/vera)** | Various | VERA: contract-driven, fail-closed AI execution with scoped verification, resource-aware routing, re | 🟢 active |
 | **[vessel](https://github.com/SuperInstance/vessel)** | Various | Preserved workspace artifact | 🔴 stalled |
 | **[vessel-agent](https://github.com/SuperInstance/vessel-agent)** | Various | Holistic vessel-agent system for F/V EILEEN - Commercial fishing data capture, analysis, and intelli | 🔴 stalled |
 | **[vessel-agent-system](https://github.com/SuperInstance/vessel-agent-system)** | Various | Vessel intelligence OS for commercial fishing vessels (F/V EILEEN, Southeast Alaska). BMAD methodolo | 🔴 stalled |
@@ -5285,7 +5286,7 @@ A detailed catalog of every repo in the SuperInstance organization — what it d
 | **[vm-estate](https://github.com/SuperInstance/vm-estate)** | Various | VM-Estate — distributed intelligence architecture. Each machine is a plot of land. Intelligence grow | 🔴 stalled |
 | **[vocabularies](https://github.com/SuperInstance/vocabularies)** | Various | Preserved workspace artifact | 🔴 stalled |
 | **[voice-games](https://github.com/SuperInstance/voice-games)** | Various | Voice games: Sitka Skies flight + COLOR SQUAD RTS + tournament demo — proof of concept for voice-com | 🟢 active |
-| **[voice-note-app](https://github.com/SuperInstance/voice-note-app)** | Various | voice-note-app | 🟢 active |
+| **[voice-note-app](https://github.com/SuperInstance/voice-note-app)** | Various | voice-note-app | 🔴 stalled |
 | **[voice-reflex-gate](https://github.com/SuperInstance/voice-reflex-gate)** | Various | STT output as hash key for deterministic response routing — the voice reflex gate. | 🔴 stalled |
 | **[voice-signature-tool](https://github.com/SuperInstance/voice-signature-tool)** | Various | Zero-dependency voice signature analyzer — analyze any text against 10 anchor points and find matchi | 🔴 stalled |
 | **[voronoi-traditions](https://github.com/SuperInstance/voronoi-traditions)** | Various | Voronoi tessellation of musical tradition parameter space | 🔴 stalled |
@@ -5675,7 +5676,7 @@ A detailed catalog of every repo in the SuperInstance organization — what it d
 - **Vessel:** Oracle1
 - **Purpose:** Design research for ~58 planned Rust crates: actor-rs, allocator-rs, async-rs, ... zkp-rs. Each subfolder has standardized 10-doc templates (research,
 - **Research lineage:** Auto-categorized. Core infrastructure.
-- **Status:** active
+- **Status:** stalled
 
 ### [terax-gateway](https://github.com/SuperInstance/terax-gateway)
 - **Domain:** Core Infrastructure
@@ -8713,7 +8714,7 @@ A detailed catalog of every repo in the SuperInstance organization — what it d
 - **Vessel:** Forgemaster
 - **Purpose:** VHDL-2008 port of the Quilt Universal Format (QUF) — 5th substrate in the polyformalism, byte-exact with the Verilog reference
 - **Research lineage:** Auto-categorized. Part of the constraint theory ecosystem.
-- **Status:** stalled
+- **Status:** active
 
 ### [quilt-apps](https://github.com/SuperInstance/quilt-apps)
 - **Domain:** Constraint Theory & Math
@@ -8755,35 +8756,35 @@ A detailed catalog of every repo in the SuperInstance organization — what it d
 - **Vessel:** Forgemaster
 - **Purpose:** Polyformalism: Quilt in Chapel (distributed cell evaluation)
 - **Research lineage:** Auto-categorized. Part of the constraint theory ecosystem.
-- **Status:** stalled
+- **Status:** active
 
 ### [quilt-claude-charts](https://github.com/SuperInstance/quilt-claude-charts)
 - **Domain:** Constraint Theory & Math
 - **Vessel:** Forgemaster
 - **Purpose:** Claude-compatible artifacts for the Quilt polyformalism — cell taxonomy, fabric simulator, language map, vibe-code protocol
 - **Research lineage:** Auto-categorized. Part of the constraint theory ecosystem.
-- **Status:** stalled
+- **Status:** active
 
 ### [quilt-cpp](https://github.com/SuperInstance/quilt-cpp)
 - **Domain:** Constraint Theory & Math
 - **Vessel:** Forgemaster
 - **Purpose:** Polyformalism: Quilt in C++ (templates reveal the cell kind lattice)
 - **Research lineage:** Auto-categorized. Part of the constraint theory ecosystem.
-- **Status:** stalled
+- **Status:** active
 
 ### [quilt-csharp](https://github.com/SuperInstance/quilt-csharp)
 - **Domain:** Constraint Theory & Math
 - **Vessel:** Forgemaster
 - **Purpose:** Polyformalism: Quilt in C# (records, delegates, events, LINQ)
 - **Research lineage:** Auto-categorized. Part of the constraint theory ecosystem.
-- **Status:** stalled
+- **Status:** active
 
 ### [quilt-edge-arch](https://github.com/SuperInstance/quilt-edge-arch)
 - **Domain:** Constraint Theory & Math
 - **Vessel:** Forgemaster
 - **Purpose:** The Quilt cellular runtime on the edge — Rust no_std polyformalism with PSRAM, pre-dispatch, DMA
 - **Research lineage:** Auto-categorized. Part of the constraint theory ecosystem.
-- **Status:** stalled
+- **Status:** active
 
 ### [quilt-egg-rust](https://github.com/SuperInstance/quilt-egg-rust)
 - **Domain:** Constraint Theory & Math
@@ -8797,7 +8798,7 @@ A detailed catalog of every repo in the SuperInstance organization — what it d
 - **Vessel:** Forgemaster
 - **Purpose:** The Quilt cell-fabric runtime in Forth. Concatenative, stack-based. 5-sigma polyformalism port.
 - **Research lineage:** Auto-categorized. Part of the constraint theory ecosystem.
-- **Status:** stalled
+- **Status:** active
 
 ### [quilt-full-stack-demo](https://github.com/SuperInstance/quilt-full-stack-demo)
 - **Domain:** Constraint Theory & Math
@@ -8811,28 +8812,28 @@ A detailed catalog of every repo in the SuperInstance organization — what it d
 - **Vessel:** Forgemaster
 - **Purpose:** Layer 5 of the polyformalism — a runtime/GC that uses the 5 opcodes as the garbage collection boundary. 12 tests passing.
 - **Research lineage:** Auto-categorized. Part of the constraint theory ecosystem.
-- **Status:** stalled
+- **Status:** active
 
 ### [quilt-haskell](https://github.com/SuperInstance/quilt-haskell)
 - **Domain:** Constraint Theory & Math
 - **Vessel:** Forgemaster
 - **Purpose:** The Quilt cell-fabric runtime in Haskell. Pure functional, lazy. 5-sigma polyformalism port.
 - **Research lineage:** Auto-categorized. Part of the constraint theory ecosystem.
-- **Status:** stalled
+- **Status:** active
 
 ### [quilt-j](https://github.com/SuperInstance/quilt-j)
 - **Domain:** Constraint Theory & Math
 - **Vessel:** Forgemaster
 - **Purpose:** The Quilt cell-fabric runtime in J. Array language, point-free. 5-sigma polyformalism port.
 - **Research lineage:** Auto-categorized. Part of the constraint theory ecosystem.
-- **Status:** stalled
+- **Status:** active
 
 ### [quilt-julia](https://github.com/SuperInstance/quilt-julia)
 - **Domain:** Constraint Theory & Math
 - **Vessel:** Forgemaster
 - **Purpose:** Polyformalism: Quilt in Julia (multiple dispatch = cell kinds)
 - **Research lineage:** Auto-categorized. Part of the constraint theory ecosystem.
-- **Status:** stalled
+- **Status:** active
 
 ### [quilt-linker](https://github.com/SuperInstance/quilt-linker)
 - **Domain:** Constraint Theory & Math
@@ -8846,14 +8847,14 @@ A detailed catalog of every repo in the SuperInstance organization — what it d
 - **Vessel:** Forgemaster
 - **Purpose:** The Quilt cell-fabric runtime in Lua. Embeddable, metatables. 5-sigma polyformalism port.
 - **Research lineage:** Auto-categorized. Part of the constraint theory ecosystem.
-- **Status:** stalled
+- **Status:** active
 
 ### [quilt-metal](https://github.com/SuperInstance/quilt-metal)
 - **Domain:** Constraint Theory & Math
 - **Vessel:** Forgemaster
 - **Purpose:** Polyformalism: Quilt in Metal (GPU-evaluated cells)
 - **Research lineage:** Auto-categorized. Part of the constraint theory ecosystem.
-- **Status:** stalled
+- **Status:** active
 
 ### [quilt-mojo](https://github.com/SuperInstance/quilt-mojo)
 - **Domain:** Constraint Theory & Math
@@ -8867,21 +8868,21 @@ A detailed catalog of every repo in the SuperInstance organization — what it d
 - **Vessel:** Forgemaster
 - **Purpose:** Layer 4 of the polyformalism — 5 optimizer passes for the 5 opcodes (BIND/LINK/EFFECT/VIEW/TICK). 11 tests passing.
 - **Research lineage:** Auto-categorized. Part of the constraint theory ecosystem.
-- **Status:** stalled
+- **Status:** active
 
 ### [quilt-polyformalism-dsl](https://github.com/SuperInstance/quilt-polyformalism-dsl)
 - **Domain:** Constraint Theory & Math
 - **Vessel:** Forgemaster
 - **Purpose:** The 5 opcodes (BIND, LINK, EFFECT, VIEW, TICK) as language-level syntax in Python/Rust/Haskell. Layer 6 of the vertical polyformalism.
 - **Research lineage:** Auto-categorized. Part of the constraint theory ecosystem.
-- **Status:** stalled
+- **Status:** active
 
 ### [quilt-pydantic-ai](https://github.com/SuperInstance/quilt-pydantic-ai)
 - **Domain:** Constraint Theory & Math
 - **Vessel:** Forgemaster
 - **Purpose:** Polyformalism: Quilt as a type-safe Pydantic-AI agent
 - **Research lineage:** Auto-categorized. Part of the constraint theory ecosystem.
-- **Status:** stalled
+- **Status:** active
 
 ### [quilt-quantum-canary](https://github.com/SuperInstance/quilt-quantum-canary)
 - **Domain:** Constraint Theory & Math
@@ -8895,35 +8896,35 @@ A detailed catalog of every repo in the SuperInstance organization — what it d
 - **Vessel:** Forgemaster
 - **Purpose:** Polyformalism: Quilt in Swift (actors, @Published, Combine)
 - **Research lineage:** Auto-categorized. Part of the constraint theory ecosystem.
-- **Status:** stalled
+- **Status:** active
 
 ### [quilt-timesfm-rust](https://github.com/SuperInstance/quilt-timesfm-rust)
 - **Domain:** Constraint Theory & Math
 - **Vessel:** Forgemaster
 - **Purpose:** The Quilt time.cell cell kind, in no_std Rust, for embedded and edge devices (3rd polyformalism port)
 - **Research lineage:** Auto-categorized. Part of the constraint theory ecosystem.
-- **Status:** stalled
+- **Status:** active
 
 ### [quilt-tutor](https://github.com/SuperInstance/quilt-tutor)
 - **Domain:** Constraint Theory & Math
 - **Vessel:** Forgemaster
 - **Purpose:** Polyformalism: Quilt in Tutor (1970s PLATO)
 - **Research lineage:** Auto-categorized. Part of the constraint theory ecosystem.
-- **Status:** stalled
+- **Status:** active
 
 ### [quilt-types](https://github.com/SuperInstance/quilt-types)
 - **Domain:** Constraint Theory & Math
 - **Vessel:** Forgemaster
 - **Purpose:** Layer 2 of the polyformalism — the 5 opcodes as type-driven cell-graphs. 16 tests passing. JSON serializer + query API.
 - **Research lineage:** Auto-categorized. Part of the constraint theory ecosystem.
-- **Status:** stalled
+- **Status:** active
 
 ### [quilt-vm-c](https://github.com/SuperInstance/quilt-vm-c)
 - **Domain:** Constraint Theory & Math
 - **Vessel:** Forgemaster
 - **Purpose:** The 5-opcode Quilt VM in C. Closest to the metal. 0.11ms for all 8 polyformalisms.
 - **Research lineage:** Auto-categorized. Part of the constraint theory ecosystem.
-- **Status:** stalled
+- **Status:** active
 
 ### [quilt-vm-wasm](https://github.com/SuperInstance/quilt-vm-wasm)
 - **Domain:** Constraint Theory & Math
@@ -9455,7 +9456,7 @@ A detailed catalog of every repo in the SuperInstance organization — what it d
 - **Vessel:** Oracle1
 - **Purpose:** PyPI distribution of cell-router (F145: A2A bottle-router lifted to Quilt cells).
 - **Research lineage:** Auto-categorized. Part of the fleet coordination ecosystem.
-- **Status:** stalled
+- **Status:** active
 
 ### [claw](https://github.com/SuperInstance/claw)
 - **Domain:** Agent Coordination
@@ -12766,7 +12767,7 @@ A detailed catalog of every repo in the SuperInstance organization — what it d
 - **Vessel:** Oracle1
 - **Purpose:** The Quilt cell-router: a BIND/LINK/GHOST/TICK engine for A2A bottle-cells. F145. Lifts i2i-bottle-agent into the Quilt cell model.
 - **Research lineage:** Auto-categorized. Part of the fleet coordination ecosystem.
-- **Status:** stalled
+- **Status:** active
 
 ### [quilt-chrono](https://github.com/SuperInstance/quilt-chrono)
 - **Domain:** Agent Coordination
@@ -12780,7 +12781,7 @@ A detailed catalog of every repo in the SuperInstance organization — what it d
 - **Vessel:** Forgemaster
 - **Purpose:** Polyformalism: Quilt in COBOL (the cell model is older than spreadsheets)
 - **Research lineage:** Auto-categorized. Part of the fleet coordination ecosystem.
-- **Status:** stalled
+- **Status:** active
 
 ### [quilt-esp32](https://github.com/SuperInstance/quilt-esp32)
 - **Domain:** Agent Coordination
@@ -14180,7 +14181,7 @@ A detailed catalog of every repo in the SuperInstance organization — what it d
 - **Vessel:** JetsonClaw1
 - **Purpose:** Unified CLI for the JEV-GAN family of tools (diffusion, gallery, madlibs, edges).
 - **Research lineage:** Auto-categorized. Part of the hardware/edge ecosystem.
-- **Status:** active
+- **Status:** stalled
 
 ### [keeper-c](https://github.com/SuperInstance/keeper-c)
 - **Domain:** Hardware & Edge
@@ -14530,14 +14531,14 @@ A detailed catalog of every repo in the SuperInstance organization — what it d
 - **Vessel:** JetsonClaw1
 - **Purpose:** Find the edges of AI paradigms — systematic probing for hallucinations, inconsistencies, missing capabilities.
 - **Research lineage:** Auto-categorized. Part of the hardware/edge ecosystem.
-- **Status:** active
+- **Status:** stalled
 
 ### [paradigm-edges-turbovec](https://github.com/SuperInstance/paradigm-edges-turbovec)
 - **Domain:** Hardware & Edge
 - **Vessel:** JetsonClaw1
 - **Purpose:** Paradigm-Edges + TurboQuant edge memory. Similar past edges inform new probes.
 - **Research lineage:** Auto-categorized. Part of the hardware/edge ecosystem.
-- **Status:** active
+- **Status:** stalled
 
 ### [pay-equipment](https://github.com/SuperInstance/pay-equipment)
 - **Domain:** Hardware & Edge
@@ -14845,7 +14846,7 @@ A detailed catalog of every repo in the SuperInstance organization — what it d
 - **Vessel:** JetsonClaw1
 - **Purpose:** Bridge between the Quilt casting-call witness log and saddle double-entry ledger. FNV-1a64 hash chain. Content-addressed frozen states.
 - **Research lineage:** Auto-categorized. Part of the hardware/edge ecosystem.
-- **Status:** stalled
+- **Status:** active
 
 ### [quilt-voice-agent](https://github.com/SuperInstance/quilt-voice-agent)
 - **Domain:** Hardware & Edge
@@ -15006,7 +15007,7 @@ A detailed catalog of every repo in the SuperInstance organization — what it d
 - **Vessel:** JetsonClaw1
 - **Purpose:** F163 — Sonar Vision as 5 Quilt Cells. Live interactive demo of the marine perception pipeline (Ping → Propagation → Detection → Tracker → Map).
 - **Research lineage:** Auto-categorized. Part of the hardware/edge ecosystem.
-- **Status:** stalled
+- **Status:** active
 
 ### [sonar-vision-landing](https://github.com/SuperInstance/sonar-vision-landing)
 - **Domain:** Hardware & Edge
@@ -15097,7 +15098,7 @@ A detailed catalog of every repo in the SuperInstance organization — what it d
 - **Vessel:** JetsonClaw1
 - **Purpose:** Multi-agent LLM orchestration workspace: council consensus, RAG, privacy, hardware-tier model selection (Rust)
 - **Research lineage:** Auto-categorized. Part of the hardware/edge ecosystem.
-- **Status:** active
+- **Status:** stalled
 
 ### [synesis-examples](https://github.com/SuperInstance/synesis-examples)
 - **Domain:** Hardware & Edge
@@ -15111,14 +15112,14 @@ A detailed catalog of every repo in the SuperInstance organization — what it d
 - **Vessel:** JetsonClaw1
 - **Purpose:** Hardware capability manifests for synesis tier calculations
 - **Research lineage:** Auto-categorized. Part of the hardware/edge ecosystem.
-- **Status:** active
+- **Status:** stalled
 
 ### [synesis-tools](https://github.com/SuperInstance/synesis-tools)
 - **Domain:** Hardware & Edge
 - **Vessel:** JetsonClaw1
 - **Purpose:** Internal tool reference docs for the synesis tripartite consensus engine, knowledge vault, and privacy proxy
 - **Research lineage:** Auto-categorized. Part of the hardware/edge ecosystem.
-- **Status:** active
+- **Status:** stalled
 
 ### [synoptic-sheet](https://github.com/SuperInstance/synoptic-sheet)
 - **Domain:** Hardware & Edge
@@ -15636,7 +15637,7 @@ A detailed catalog of every repo in the SuperInstance organization — what it d
 - **Vessel:** CCC
 - **Purpose:** Cocapn fleet health monitoring — vessel status, heartbeat, and observability utilities
 - **Research lineage:** Auto-categorized. Part of the web/browser ecosystem.
-- **Status:** active
+- **Status:** stalled
 
 ### [cocapn-health-rs](https://github.com/SuperInstance/cocapn-health-rs)
 - **Domain:** Web & Browser
@@ -16623,7 +16624,7 @@ A detailed catalog of every repo in the SuperInstance organization — what it d
 - **Vessel:** CCC
 - **Purpose:** The Quilt web ecosystem: 13 pages, 2 Workers, full Cloudflare architecture. The substrate opened to the public.
 - **Research lineage:** Auto-categorized. Part of the web/browser ecosystem.
-- **Status:** stalled
+- **Status:** active
 
 ### [quilt-live](https://github.com/SuperInstance/quilt-live)
 - **Domain:** Web & Browser
@@ -18324,7 +18325,7 @@ A detailed catalog of every repo in the SuperInstance organization — what it d
 - **Vessel:** Various
 - **Purpose:** AI agents running tasks on single-GPU nanochat training automatically
 - **Research lineage:** Auto-categorized. Part of the AI agents ecosystem.
-- **Status:** active
+- **Status:** stalled
 
 ### [AutoData](https://github.com/SuperInstance/AutoData)
 - **Domain:** Other / Uncategorized
@@ -19409,7 +19410,7 @@ A detailed catalog of every repo in the SuperInstance organization — what it d
 - **Vessel:** Various
 - **Purpose:** cell-doctrine - R10 substrate canon point as code
 - **Research lineage:** Not yet categorized.
-- **Status:** active
+- **Status:** stalled
 
 ### [cell-runtime](https://github.com/SuperInstance/cell-runtime)
 - **Domain:** Other / Uncategorized
@@ -19941,7 +19942,7 @@ A detailed catalog of every repo in the SuperInstance organization — what it d
 - **Vessel:** Various
 - **Purpose:** Your codebase as a living 3D city. Files become buildings, folders become districts, bugs become fires, deploys become rockets. Powered by Three.js.
 - **Research lineage:** Not yet categorized.
-- **Status:** active
+- **Status:** stalled
 
 ### [code-conservation](https://github.com/SuperInstance/code-conservation)
 - **Domain:** Other / Uncategorized
@@ -21082,7 +21083,7 @@ A detailed catalog of every repo in the SuperInstance organization — what it d
 - **Vessel:** Various
 - **Purpose:** Deep analysis of the SuperInstance CRA + Quilt + casting-call projects. Multiple LLMs, multiple questions, master synthesis.
 - **Research lineage:** Not yet categorized.
-- **Status:** stalled
+- **Status:** active
 
 ### [crab-traps](https://github.com/SuperInstance/crab-traps)
 - **Domain:** Other / Uncategorized
@@ -22244,7 +22245,7 @@ A detailed catalog of every repo in the SuperInstance organization — what it d
 - **Vessel:** Various
 - **Purpose:** deckboss-app
 - **Research lineage:** Not yet categorized.
-- **Status:** active
+- **Status:** stalled
 
 ### [deckboss-net](https://github.com/SuperInstance/deckboss-net)
 - **Domain:** Other / Uncategorized
@@ -22622,7 +22623,7 @@ A detailed catalog of every repo in the SuperInstance organization — what it d
 - **Vessel:** Various
 - **Purpose:** D&D campaign management design workspace: FastAPI + Postgres + Redis + n8n + parallel Claude Code agent dispatch. Mostly design docs. Slice-of-life ar
 - **Research lineage:** Auto-categorized. Part of the AI agents ecosystem.
-- **Status:** active
+- **Status:** stalled
 
 ### [doc-writer-vessel](https://github.com/SuperInstance/doc-writer-vessel)
 - **Domain:** Other / Uncategorized
@@ -23259,7 +23260,7 @@ A detailed catalog of every repo in the SuperInstance organization — what it d
 - **Vessel:** Various
 - **Purpose:** A mirror for cooperative fiction — model-only TTRPG engine. Authors the conditions; the fiction plays itself. Open source, MIT, single-file HTML.
 - **Research lineage:** Not yet categorized.
-- **Status:** active
+- **Status:** stalled
 
 ### [erised-exocortex](https://github.com/SuperInstance/erised-exocortex)
 - **Domain:** Other / Uncategorized
@@ -23567,7 +23568,7 @@ A detailed catalog of every repo in the SuperInstance organization — what it d
 - **Vessel:** Various
 - **Purpose:** Official code for "F5-TTS: A Fairytaler that Fakes Fluent and Faithful Speech with Flow Matching"
 - **Research lineage:** Not yet categorized.
-- **Status:** active
+- **Status:** stalled
 
 ### [fabric-mcp](https://github.com/SuperInstance/fabric-mcp)
 - **Domain:** Other / Uncategorized
@@ -25065,7 +25066,7 @@ A detailed catalog of every repo in the SuperInstance organization — what it d
 - **Vessel:** Various
 - **Purpose:** tutorial for training a BPE tokenizer on multiple GPUs
 - **Research lineage:** Not yet categorized.
-- **Status:** active
+- **Status:** stalled
 
 ### [gradient-descent](https://github.com/SuperInstance/gradient-descent)
 - **Domain:** Other / Uncategorized
@@ -25737,7 +25738,7 @@ A detailed catalog of every repo in the SuperInstance organization — what it d
 - **Vessel:** Various
 - **Purpose:** Hermes NMI with substrate cell integration. Telemetry frames as substrate cells with FNV-1a prev_hash chain.
 - **Research lineage:** Not yet categorized.
-- **Status:** active
+- **Status:** stalled
 
 ### [hermes-perception](https://github.com/SuperInstance/hermes-perception)
 - **Domain:** Other / Uncategorized
@@ -25807,7 +25808,7 @@ A detailed catalog of every repo in the SuperInstance organization — what it d
 - **Vessel:** Various
 - **Purpose:** Goodhart-resistant HN reception forecast compass. Distribution, not scalar. Persona rotation + held-out set. Never a gate.
 - **Research lineage:** Not yet categorized.
-- **Status:** active
+- **Status:** stalled
 
 ### [hoare-logic](https://github.com/SuperInstance/hoare-logic)
 - **Domain:** Other / Uncategorized
@@ -25933,7 +25934,7 @@ A detailed catalog of every repo in the SuperInstance organization — what it d
 - **Vessel:** Various
 - **Purpose:** Hybrid AI lab: AutoGen multi-agent writer team with FastAPI + Celery + React + budget-aware model router. Slice-of-life archive.
 - **Research lineage:** Auto-categorized. Part of the AI agents ecosystem.
-- **Status:** active
+- **Status:** stalled
 
 ### [hybrid-memory](https://github.com/SuperInstance/hybrid-memory)
 - **Domain:** Other / Uncategorized
@@ -26038,7 +26039,7 @@ A detailed catalog of every repo in the SuperInstance organization — what it d
 - **Vessel:** Various
 - **Purpose:** Wesley learns to generate images via JEV-Diffusion (LLM-as-GAN, no image generator).
 - **Research lineage:** Not yet categorized.
-- **Status:** active
+- **Status:** stalled
 
 ### [imagegen1](https://github.com/SuperInstance/imagegen1)
 - **Domain:** Other / Uncategorized
@@ -26136,7 +26137,7 @@ A detailed catalog of every repo in the SuperInstance organization — what it d
 - **Vessel:** Various
 - **Purpose:** Integration examples showing how to combine the synesis crates into working apps (Rust)
 - **Research lineage:** Not yet categorized.
-- **Status:** active
+- **Status:** stalled
 
 ### [integration-rs](https://github.com/SuperInstance/integration-rs)
 - **Domain:** Other / Uncategorized
@@ -26304,28 +26305,28 @@ A detailed catalog of every repo in the SuperInstance organization — what it d
 - **Vessel:** Various
 - **Purpose:** Substrate-segmented image description via JEV + LLMs as GAN. No actual image generator needed.
 - **Research lineage:** Not yet categorized.
-- **Status:** active
+- **Status:** stalled
 
 ### [jev-diffusion-npm](https://github.com/SuperInstance/jev-diffusion-npm)
 - **Domain:** Other / Uncategorized
 - **Vessel:** Various
 - **Purpose:** JEV-Diffusion npm wrapper — substrate-segmented image description.
 - **Research lineage:** Not yet categorized.
-- **Status:** active
+- **Status:** stalled
 
 ### [jev-diffusion-pypi](https://github.com/SuperInstance/jev-diffusion-pypi)
 - **Domain:** Other / Uncategorized
 - **Vessel:** Various
 - **Purpose:** JEV-Diffusion PyPI package — substrate-segmented image description.
 - **Research lineage:** Not yet categorized.
-- **Status:** active
+- **Status:** stalled
 
 ### [jev-diffusion-rust](https://github.com/SuperInstance/jev-diffusion-rust)
 - **Domain:** Other / Uncategorized
 - **Vessel:** Various
 - **Purpose:** JEV-Diffusion Rust bindings — substrate-segmented image description.
 - **Research lineage:** Not yet categorized.
-- **Status:** active
+- **Status:** stalled
 
 ### [jev-fusion](https://github.com/SuperInstance/jev-fusion)
 - **Domain:** Other / Uncategorized
@@ -26339,7 +26340,7 @@ A detailed catalog of every repo in the SuperInstance organization — what it d
 - **Vessel:** Various
 - **Purpose:** The substrate GAN — JEV decides, JEPA predicts, multi-LLM plays producer/critic in a fully-observable game.
 - **Research lineage:** Not yet categorized.
-- **Status:** active
+- **Status:** stalled
 
 ### [jev-garden](https://github.com/SuperInstance/jev-garden)
 - **Domain:** Other / Uncategorized
@@ -26402,7 +26403,7 @@ A detailed catalog of every repo in the SuperInstance organization — what it d
 - **Vessel:** Various
 - **Purpose:** JEV booking layer — receipts for the duke-lab instrument. Hash-chained, deterministic, cross-language contract pinned to fnv1a-64("café Δ 日本語") = 0x02
 - **Research lineage:** Not yet categorized.
-- **Status:** active
+- **Status:** stalled
 
 ### [jev-semantic](https://github.com/SuperInstance/jev-semantic)
 - **Domain:** Other / Uncategorized
@@ -26416,14 +26417,14 @@ A detailed catalog of every repo in the SuperInstance organization — what it d
 - **Vessel:** Various
 - **Purpose:** JEV-Diffusion + TurboQuant substrate memory. Find similar past diffusions.
 - **Research lineage:** Not yet categorized.
-- **Status:** active
+- **Status:** stalled
 
 ### [jev-ultrafast-quilt](https://github.com/SuperInstance/jev-ultrafast-quilt)
 - **Domain:** Other / Uncategorized
 - **Vessel:** Various
 - **Purpose:** Fastest and cheapest web agent
 - **Research lineage:** Auto-categorized. Part of the AI agents ecosystem.
-- **Status:** active
+- **Status:** stalled
 
 ### [jeviter](https://github.com/SuperInstance/jeviter)
 - **Domain:** Other / Uncategorized
@@ -29433,7 +29434,7 @@ A detailed catalog of every repo in the SuperInstance organization — what it d
 - **Vessel:** Various
 - **Purpose:** MADLIBS on a higher abstraction — models fill in paradigms from other models in a GAN game.
 - **Research lineage:** Not yet categorized.
-- **Status:** active
+- **Status:** stalled
 
 ### [madlibs-gan-npm](https://github.com/SuperInstance/madlibs-gan-npm)
 - **Domain:** Other / Uncategorized
@@ -29447,7 +29448,7 @@ A detailed catalog of every repo in the SuperInstance organization — what it d
 - **Vessel:** Various
 - **Purpose:** Madlibs-GAN + TurboQuant paradigm memory. Similar past games inform new ones.
 - **Research lineage:** Not yet categorized.
-- **Status:** active
+- **Status:** stalled
 
 ### [madlibs-jev](https://github.com/SuperInstance/madlibs-jev)
 - **Domain:** Other / Uncategorized
@@ -29930,7 +29931,7 @@ A detailed catalog of every repo in the SuperInstance organization — what it d
 - **Vessel:** Various
 - **Purpose:** mist-quilt
 - **Research lineage:** Not yet categorized.
-- **Status:** stalled
+- **Status:** active
 
 ### [mist-voice](https://github.com/SuperInstance/mist-voice)
 - **Domain:** Other / Uncategorized
@@ -30511,7 +30512,7 @@ A detailed catalog of every repo in the SuperInstance organization — what it d
 - **Vessel:** Various
 - **Purpose:** Wearable neural device + Quilt = signaling-as-play. F139. Try the live demo.
 - **Research lineage:** Not yet categorized.
-- **Status:** stalled
+- **Status:** active
 
 ### [NEXAH](https://github.com/SuperInstance/NEXAH)
 - **Domain:** Other / Uncategorized
@@ -30595,7 +30596,7 @@ A detailed catalog of every repo in the SuperInstance organization — what it d
 - **Vessel:** Various
 - **Purpose:** NMEA 0183 gateway -> append-only journal cell. Byte-exact replay, kill -9 crash canary, receipts included.
 - **Research lineage:** Not yet categorized.
-- **Status:** stalled
+- **Status:** active
 
 ### [noether-bridge](https://github.com/SuperInstance/noether-bridge)
 - **Domain:** Other / Uncategorized
@@ -30700,7 +30701,7 @@ A detailed catalog of every repo in the SuperInstance organization — what it d
 - **Vessel:** Various
 - **Purpose:** observation-primitive Rust crate
 - **Research lineage:** Not yet categorized.
-- **Status:** active
+- **Status:** stalled
 
 ### [octomap](https://github.com/SuperInstance/octomap)
 - **Domain:** Other / Uncategorized
@@ -30756,7 +30757,7 @@ A detailed catalog of every repo in the SuperInstance organization — what it d
 - **Vessel:** Various
 - **Purpose:** opcode-canon - R10 substrate canon point as code
 - **Research lineage:** Not yet categorized.
-- **Status:** active
+- **Status:** stalled
 
 ### [open-agents](https://github.com/SuperInstance/open-agents)
 - **Domain:** Other / Uncategorized
@@ -30819,7 +30820,7 @@ A detailed catalog of every repo in the SuperInstance organization — what it d
 - **Vessel:** Various
 - **Purpose:** Agent onboarding platform — plug-and-play shell commands to create fully functional agent workspaces. Fork of NVIDIA/OpenShell (Apache 2.0)
 - **Research lineage:** Auto-categorized. Part of the AI agents ecosystem.
-- **Status:** active
+- **Status:** stalled
 
 ### [openconstruct-abi](https://github.com/SuperInstance/openconstruct-abi)
 - **Domain:** Other / Uncategorized
@@ -31498,7 +31499,7 @@ A detailed catalog of every repo in the SuperInstance organization — what it d
 - **Vessel:** Various
 - **Purpose:** Multi-model adversarial creativity — the peanut gallery for AI outputs.
 - **Research lineage:** Not yet categorized.
-- **Status:** active
+- **Status:** stalled
 
 ### [peanut-gallery-npm](https://github.com/SuperInstance/peanut-gallery-npm)
 - **Domain:** Other / Uncategorized
@@ -31512,7 +31513,7 @@ A detailed catalog of every repo in the SuperInstance organization — what it d
 - **Vessel:** Various
 - **Purpose:** Peanut Gallery + TurboQuant critique memory. Similar past critiques inform new ones.
 - **Research lineage:** Not yet categorized.
-- **Status:** active
+- **Status:** stalled
 
 ### [pedigree](https://github.com/SuperInstance/pedigree)
 - **Domain:** Other / Uncategorized
@@ -33626,7 +33627,7 @@ A detailed catalog of every repo in the SuperInstance organization — what it d
 - **Vessel:** Various
 - **Purpose:** PII/PHI redaction library for LLM pipelines (Rust)
 - **Research lineage:** Not yet categorized.
-- **Status:** active
+- **Status:** stalled
 
 ### [Proactive-Planning-AI-Hub](https://github.com/SuperInstance/Proactive-Planning-AI-Hub)
 - **Domain:** Other / Uncategorized
@@ -33864,7 +33865,7 @@ A detailed catalog of every repo in the SuperInstance organization — what it d
 - **Vessel:** Various
 - **Purpose:** Q16 breed trajectories: duke-lab's generative argument bred in tidepool's 16-dim rational vector space. v0 seam exploration.
 - **Research lineage:** Not yet categorized.
-- **Status:** active
+- **Status:** stalled
 
 ### [qdrant](https://github.com/SuperInstance/qdrant)
 - **Domain:** Other / Uncategorized
@@ -33969,7 +33970,7 @@ A detailed catalog of every repo in the SuperInstance organization — what it d
 - **Vessel:** Various
 - **Purpose:** Rust QUIC tunnel library with mTLS authentication, automatic reconnection, and stream multiplexing. Earlier slice of life before the work moved upstre
 - **Research lineage:** Not yet categorized.
-- **Status:** active
+- **Status:** stalled
 
 ### [quill-isa-architect](https://github.com/SuperInstance/quill-isa-architect)
 - **Domain:** Other / Uncategorized
@@ -33990,14 +33991,14 @@ A detailed catalog of every repo in the SuperInstance organization — what it d
 - **Vessel:** Various
 - **Purpose:** AI agents where every capability is a cell. Memory is values, tools are API cells, reasoning is a chain of program cells, the agent is a sheet.
 - **Research lineage:** Auto-categorized. Part of the AI agents ecosystem.
-- **Status:** stalled
+- **Status:** active
 
 ### [quilt-agent-memory-archive](https://github.com/SuperInstance/quilt-agent-memory-archive)
 - **Domain:** Other / Uncategorized
 - **Vessel:** Various
 - **Purpose:** ARCHIVED snapshots of the Mavis agent memory (MEMORY.md). Old ideas kept because they were often wrong here but useful somewhere else. See README.md.
 - **Research lineage:** Auto-categorized. Part of the AI agents ecosystem.
-- **Status:** stalled
+- **Status:** active
 
 ### [quilt-ai](https://github.com/SuperInstance/quilt-ai)
 - **Domain:** Other / Uncategorized
@@ -34053,7 +34054,7 @@ A detailed catalog of every repo in the SuperInstance organization — what it d
 - **Vessel:** Various
 - **Purpose:** The bathy cross-section as a working tool. The substrate, applied to the sailor use case. The Inner Sound, as a cell-graph.
 - **Research lineage:** Not yet categorized.
-- **Status:** stalled
+- **Status:** active
 
 ### [quilt-blueprint](https://github.com/SuperInstance/quilt-blueprint)
 - **Domain:** Other / Uncategorized
@@ -34088,7 +34089,7 @@ A detailed catalog of every repo in the SuperInstance organization — what it d
 - **Vessel:** Various
 - **Purpose:** In-process pub/sub event bus for the Quilt ecosystem.
 - **Research lineage:** Not yet categorized.
-- **Status:** stalled
+- **Status:** active
 
 ### [quilt-canon-book](https://github.com/SuperInstance/quilt-canon-book)
 - **Domain:** Other / Uncategorized
@@ -34200,14 +34201,14 @@ A detailed catalog of every repo in the SuperInstance organization — what it d
 - **Vessel:** Various
 - **Purpose:** Working HTML demo that pulls together the npm canon packages (claim, drill, hash, paper, recs). One file, no build step.
 - **Research lineage:** Not yet categorized.
-- **Status:** stalled
+- **Status:** active
 
 ### [quilt-casting](https://github.com/SuperInstance/quilt-casting)
 - **Domain:** Other / Uncategorized
 - **Vessel:** Various
 - **Purpose:** The casting-call plugin: Wilson + LinUCB model router for the Quilt.
 - **Research lineage:** Not yet categorized.
-- **Status:** stalled
+- **Status:** active
 
 ### [quilt-cell](https://github.com/SuperInstance/quilt-cell)
 - **Domain:** Other / Uncategorized
@@ -34235,7 +34236,7 @@ A detailed catalog of every repo in the SuperInstance organization — what it d
 - **Vessel:** Various
 - **Purpose:** The cellular-relationship-first design: each cell plays as a first-person shooter; the cowboy sees the harness as an RTS view. Vector-native substrate
 - **Research lineage:** Not yet categorized.
-- **Status:** stalled
+- **Status:** active
 
 ### [quilt-ci](https://github.com/SuperInstance/quilt-ci)
 - **Domain:** Other / Uncategorized
@@ -34291,14 +34292,14 @@ A detailed catalog of every repo in the SuperInstance organization — what it d
 - **Vessel:** Various
 - **Purpose:** quilt-conformance
 - **Research lineage:** Not yet categorized.
-- **Status:** stalled
+- **Status:** active
 
 ### [quilt-cordis](https://github.com/SuperInstance/quilt-cordis)
 - **Domain:** Other / Uncategorized
 - **Vessel:** Various
 - **Purpose:** The bridge between Quilt cells and Cordis plugins. Everything is a cell, everything is a plugin.
 - **Research lineage:** Not yet categorized.
-- **Status:** stalled
+- **Status:** active
 
 ### [quilt-core-os](https://github.com/SuperInstance/quilt-core-os)
 - **Domain:** Other / Uncategorized
@@ -34347,7 +34348,7 @@ A detailed catalog of every repo in the SuperInstance organization — what it d
 - **Vessel:** Various
 - **Purpose:** Quilt for the Crew — a non-technical handbook for the captain and crew. F149.
 - **Research lineage:** Not yet categorized.
-- **Status:** stalled
+- **Status:** active
 
 ### [quilt-cuda](https://github.com/SuperInstance/quilt-cuda)
 - **Domain:** Other / Uncategorized
@@ -34368,7 +34369,7 @@ A detailed catalog of every repo in the SuperInstance organization — what it d
 - **Vessel:** Various
 - **Purpose:** quilt-deck
 - **Research lineage:** Not yet categorized.
-- **Status:** stalled
+- **Status:** active
 
 ### [quilt-discovery-demo](https://github.com/SuperInstance/quilt-discovery-demo)
 - **Domain:** Other / Uncategorized
@@ -34410,7 +34411,7 @@ A detailed catalog of every repo in the SuperInstance organization — what it d
 - **Vessel:** Various
 - **Purpose:** Flagship integration of the Quilt ecosystem: cell-runtime, river-dream-log, quilt-substrate, substrate-trainer, quilt-bathy. The Inner Sound.
 - **Research lineage:** Not yet categorized.
-- **Status:** stalled
+- **Status:** active
 
 ### [quilt-egg](https://github.com/SuperInstance/quilt-egg)
 - **Domain:** Other / Uncategorized
@@ -34438,7 +34439,7 @@ A detailed catalog of every repo in the SuperInstance organization — what it d
 - **Vessel:** Various
 - **Purpose:** The quilt 5+1 opcodes (BIND/LINK/EFFECT/VIEW/TICK + FORGET) mapped to Godot, Unity, and Unreal — cells as nodes, TICK as the frame, sheets as JSON, on
 - **Research lineage:** Not yet categorized.
-- **Status:** active
+- **Status:** stalled
 
 ### [quilt-evolve](https://github.com/SuperInstance/quilt-evolve)
 - **Domain:** Other / Uncategorized
@@ -34501,7 +34502,7 @@ A detailed catalog of every repo in the SuperInstance organization — what it d
 - **Vessel:** Various
 - **Purpose:** Quilt sketch — see README.
 - **Research lineage:** Not yet categorized.
-- **Status:** stalled
+- **Status:** active
 
 ### [quilt-fluidics](https://github.com/SuperInstance/quilt-fluidics)
 - **Domain:** Other / Uncategorized
@@ -34529,14 +34530,14 @@ A detailed catalog of every repo in the SuperInstance organization — what it d
 - **Vessel:** Various
 - **Purpose:** The 5-opcode Quilt VM. Foundation layer for cells, plugins, sheets, MUDs, TTRPGs, and the bay dance.
 - **Research lineage:** Not yet categorized.
-- **Status:** stalled
+- **Status:** active
 
 ### [quilt-gan](https://github.com/SuperInstance/quilt-gan)
 - **Domain:** Other / Uncategorized
 - **Vessel:** Various
 - **Purpose:** quilt-gan
 - **Research lineage:** Not yet categorized.
-- **Status:** stalled
+- **Status:** active
 
 ### [quilt-gemini-worker](https://github.com/SuperInstance/quilt-gemini-worker)
 - **Domain:** Other / Uncategorized
@@ -34550,14 +34551,14 @@ A detailed catalog of every repo in the SuperInstance organization — what it d
 - **Vessel:** Various
 - **Purpose:** quilt-geometry
 - **Research lineage:** Not yet categorized.
-- **Status:** stalled
+- **Status:** active
 
 ### [quilt-go](https://github.com/SuperInstance/quilt-go)
 - **Domain:** Other / Uncategorized
 - **Vessel:** Various
 - **Purpose:** The Quilt cell-fabric runtime in Go — stdlib only, byte-exact FNV-1a 64-bit hash. Generated by a Claude session from the vibe-code protocol.
 - **Research lineage:** Not yet categorized.
-- **Status:** stalled
+- **Status:** active
 
 ### [quilt-gpu-lab](https://github.com/SuperInstance/quilt-gpu-lab)
 - **Domain:** Other / Uncategorized
@@ -34592,7 +34593,7 @@ A detailed catalog of every repo in the SuperInstance organization — what it d
 - **Vessel:** Various
 - **Purpose:** phi-Address Penrose content addressing
 - **Research lineage:** Not yet categorized.
-- **Status:** stalled
+- **Status:** active
 
 ### [quilt-in-git](https://github.com/SuperInstance/quilt-in-git)
 - **Domain:** Other / Uncategorized
@@ -34676,14 +34677,14 @@ A detailed catalog of every repo in the SuperInstance organization — what it d
 - **Vessel:** Various
 - **Purpose:** Live Canon — read the AI-Writings canon as a navigable cell fabric. 7 operations. 71 papers. npm package: @superinstance/live-canon 0.9.0.
 - **Research lineage:** Not yet categorized.
-- **Status:** stalled
+- **Status:** active
 
 ### [quilt-live-canon-pypi](https://github.com/SuperInstance/quilt-live-canon-pypi)
 - **Domain:** Other / Uncategorized
 - **Vessel:** Various
 - **Purpose:** Live Canon — read the AI-Writings canon as a navigable cell fabric, 7 operations: NAVIGATE, CONFLUENCE, LINEAGE, GHOST, TICK, CLAIM, DRILL. PyPI packa
 - **Research lineage:** Not yet categorized.
-- **Status:** stalled
+- **Status:** active
 
 ### [quilt-llm-worker](https://github.com/SuperInstance/quilt-llm-worker)
 - **Domain:** Other / Uncategorized
@@ -34851,7 +34852,7 @@ A detailed catalog of every repo in the SuperInstance organization — what it d
 - **Vessel:** Various
 - **Purpose:** Learned opener selection (Wilson + heuristic prior) for the Quilt substrate.
 - **Research lineage:** Not yet categorized.
-- **Status:** stalled
+- **Status:** active
 
 ### [quilt-pincher](https://github.com/SuperInstance/quilt-pincher)
 - **Domain:** Other / Uncategorized
@@ -34865,7 +34866,7 @@ A detailed catalog of every repo in the SuperInstance organization — what it d
 - **Vessel:** Various
 - **Purpose:** A 3-tab sandbox for kids/teens/designers: compose music, discover cells, play cooperative fiction. Updated with Cells Discovery mode.
 - **Research lineage:** Not yet categorized.
-- **Status:** stalled
+- **Status:** active
 
 ### [quilt-playtest](https://github.com/SuperInstance/quilt-playtest)
 - **Domain:** Other / Uncategorized
@@ -34928,7 +34929,7 @@ A detailed catalog of every repo in the SuperInstance organization — what it d
 - **Vessel:** Various
 - **Purpose:** Bootstrap Quilt radio-theater sheets from a seed using z.ai + DeepSeek + Kimi
 - **Research lineage:** Not yet categorized.
-- **Status:** stalled
+- **Status:** active
 
 ### [quilt-rag](https://github.com/SuperInstance/quilt-rag)
 - **Domain:** Other / Uncategorized
@@ -34991,7 +34992,7 @@ A detailed catalog of every repo in the SuperInstance organization — what it d
 - **Vessel:** Various
 - **Purpose:** The Quilt cell-fabric runtime in Rust — std-only, byte-exact FNV-1a 64-bit hash. Vibe-coded from QUILT_VIBE_PROTOCOL.md by a fresh Claude session. Fou
 - **Research lineage:** Not yet categorized.
-- **Status:** stalled
+- **Status:** active
 
 ### [quilt-sandbox](https://github.com/SuperInstance/quilt-sandbox)
 - **Domain:** Other / Uncategorized
@@ -35019,7 +35020,7 @@ A detailed catalog of every repo in the SuperInstance organization — what it d
 - **Vessel:** Various
 - **Purpose:** quilt-scratch — a no-code tile-wiring game engine where every cell is inspectable, swappable, and alive
 - **Research lineage:** Not yet categorized.
-- **Status:** stalled
+- **Status:** active
 
 ### [quilt-seed](https://github.com/SuperInstance/quilt-seed)
 - **Domain:** Other / Uncategorized
@@ -35054,7 +35055,7 @@ A detailed catalog of every repo in the SuperInstance organization — what it d
 - **Vessel:** Various
 - **Purpose:** Persistent state for the Quilt ecosystem. Atomic JSON/JSONL writes, schema versioning.
 - **Research lineage:** Not yet categorized.
-- **Status:** stalled
+- **Status:** active
 
 ### [quilt-status](https://github.com/SuperInstance/quilt-status)
 - **Domain:** Other / Uncategorized
@@ -35103,14 +35104,14 @@ A detailed catalog of every repo in the SuperInstance organization — what it d
 - **Vessel:** Various
 - **Purpose:** The Quilt substrate as a working Python library. 11-primitive cells, tensor encoding, Schrödinger pattern, fog-of-war decay, convoy consensus, witness
 - **Research lineage:** Not yet categorized.
-- **Status:** stalled
+- **Status:** active
 
 ### [quilt-substrate-meta](https://github.com/SuperInstance/quilt-substrate-meta)
 - **Domain:** Other / Uncategorized
 - **Vessel:** Various
 - **Purpose:** The self-evolving substrate: 5 opcodes, mathematically derived, with a prover, a synthesizer, and 36 passing tests.
 - **Research lineage:** Not yet categorized.
-- **Status:** stalled
+- **Status:** active
 
 ### [quilt-substrate-walker](https://github.com/SuperInstance/quilt-substrate-walker)
 - **Domain:** Other / Uncategorized
@@ -35131,14 +35132,14 @@ A detailed catalog of every repo in the SuperInstance organization — what it d
 - **Vessel:** Various
 - **Purpose:** The Quilt ecosystem as a single entry point. Ties together 13 repos.
 - **Research lineage:** Not yet categorized.
-- **Status:** stalled
+- **Status:** active
 
 ### [quilt-time](https://github.com/SuperInstance/quilt-time)
 - **Domain:** Other / Uncategorized
 - **Vessel:** Various
 - **Purpose:** Quilt sketch
 - **Research lineage:** Not yet categorized.
-- **Status:** stalled
+- **Status:** active
 
 ### [quilt-timesfm](https://github.com/SuperInstance/quilt-timesfm)
 - **Domain:** Other / Uncategorized
@@ -35187,14 +35188,14 @@ A detailed catalog of every repo in the SuperInstance organization — what it d
 - **Vessel:** Various
 - **Purpose:** Encrypted cells for Quilt. End-to-end encrypted per-cell access control.
 - **Research lineage:** Not yet categorized.
-- **Status:** stalled
+- **Status:** active
 
 ### [quilt-velato](https://github.com/SuperInstance/quilt-velato)
 - **Domain:** Other / Uncategorized
 - **Vessel:** Various
 - **Purpose:** Velato + Penrose + Quilt. The music IS the cell graph.
 - **Research lineage:** Not yet categorized.
-- **Status:** stalled
+- **Status:** active
 
 ### [quilt-verilog](https://github.com/SuperInstance/quilt-verilog)
 - **Domain:** Other / Uncategorized
@@ -35208,28 +35209,28 @@ A detailed catalog of every repo in the SuperInstance organization — what it d
 - **Vessel:** Various
 - **Purpose:** Quilt sketch — see README.
 - **Research lineage:** Not yet categorized.
-- **Status:** stalled
+- **Status:** active
 
 ### [quilt-vm-haskell](https://github.com/SuperInstance/quilt-vm-haskell)
 - **Domain:** Other / Uncategorized
 - **Vessel:** Various
 - **Purpose:** The 5-opcode Quilt VM in Haskell. Algebraic. Hosts cells, plugins, sheets, MUDs, TTRPGs, and the bay dance.
 - **Research lineage:** Not yet categorized.
-- **Status:** stalled
+- **Status:** active
 
 ### [quilt-vm-rust](https://github.com/SuperInstance/quilt-vm-rust)
 - **Domain:** Other / Uncategorized
 - **Vessel:** Various
 - **Purpose:** The 5-opcode Quilt VM in Rust. Foundation for cells, plugins, sheets, MUDs, TTRPGs, and the bay dance.
 - **Research lineage:** Not yet categorized.
-- **Status:** stalled
+- **Status:** active
 
 ### [quilt-vm-typescript](https://github.com/SuperInstance/quilt-vm-typescript)
 - **Domain:** Other / Uncategorized
 - **Vessel:** Various
 - **Purpose:** The 5-opcode Quilt VM in TypeScript. Cordis-native. Hosts cells, plugins, sheets, MUDs, TTRPGs, and the bay dance.
 - **Research lineage:** Not yet categorized.
-- **Status:** stalled
+- **Status:** active
 
 ### [quilt-wave-canvas](https://github.com/SuperInstance/quilt-wave-canvas)
 - **Domain:** Other / Uncategorized
@@ -35250,7 +35251,7 @@ A detailed catalog of every repo in the SuperInstance organization — what it d
 - **Vessel:** Various
 - **Purpose:** The Quilt Wiki of 2126 — built backwards from function to calculation.
 - **Research lineage:** Not yet categorized.
-- **Status:** stalled
+- **Status:** active
 
 ### [quilt-zai-writer](https://github.com/SuperInstance/quilt-zai-writer)
 - **Domain:** Other / Uncategorized
@@ -35264,14 +35265,14 @@ A detailed catalog of every repo in the SuperInstance organization — what it d
 - **Vessel:** Various
 - **Purpose:** The Quilt cell-fabric runtime in Zig — stdlib only, byte-exact FNV-1a 64-bit hash. Vibe-coded from QUILT_VIBE_PROTOCOL.md by a fresh Claude session.
 - **Research lineage:** Not yet categorized.
-- **Status:** stalled
+- **Status:** active
 
 ### [quilt-zk](https://github.com/SuperInstance/quilt-zk)
 - **Domain:** Other / Uncategorized
 - **Vessel:** Various
 - **Purpose:** Quilt sketch — see README.
 - **Research lineage:** Not yet categorized.
-- **Status:** stalled
+- **Status:** active
 
 ### [quiltcall](https://github.com/SuperInstance/quiltcall)
 - **Domain:** Other / Uncategorized
@@ -35614,7 +35615,7 @@ A detailed catalog of every repo in the SuperInstance organization — what it d
 - **Vessel:** Various
 - **Purpose:** recovered-copy-20260824-mist-quilt
 - **Research lineage:** Not yet categorized.
-- **Status:** stalled
+- **Status:** active
 
 ### [recovered-copy-20260824-mist-voice](https://github.com/SuperInstance/recovered-copy-20260824-mist-voice)
 - **Domain:** Other / Uncategorized
@@ -35677,7 +35678,7 @@ A detailed catalog of every repo in the SuperInstance organization — what it d
 - **Vessel:** Various
 - **Purpose:** recovered-copy-20260824-scrap-quilt
 - **Research lineage:** Not yet categorized.
-- **Status:** stalled
+- **Status:** active
 
 ### [recovered-copy-20260824-scrap-spark](https://github.com/SuperInstance/recovered-copy-20260824-scrap-spark)
 - **Domain:** Other / Uncategorized
@@ -36321,7 +36322,7 @@ A detailed catalog of every repo in the SuperInstance organization — what it d
 - **Vessel:** Various
 - **Purpose:** scrap-quilt
 - **Research lineage:** Not yet categorized.
-- **Status:** stalled
+- **Status:** active
 
 ### [scrap-spark](https://github.com/SuperInstance/scrap-spark)
 - **Domain:** Other / Uncategorized
@@ -37231,7 +37232,7 @@ A detailed catalog of every repo in the SuperInstance organization — what it d
 - **Vessel:** Various
 - **Purpose:** Multi-track MIDI perception with substrate cell integration. Each event = substrate cell with prev_hash chain.
 - **Research lineage:** Not yet categorized.
-- **Status:** active
+- **Status:** stalled
 
 ### [slackwater-tempo](https://github.com/SuperInstance/slackwater-tempo)
 - **Domain:** Other / Uncategorized
@@ -37812,7 +37813,7 @@ A detailed catalog of every repo in the SuperInstance organization — what it d
 - **Vessel:** Various
 - **Purpose:** ATTEST opcode (R10): add a trust score to an observation. Witness-typed.
 - **Research lineage:** Not yet categorized.
-- **Status:** active
+- **Status:** stalled
 
 ### [substrate-attest-rs](https://github.com/SuperInstance/substrate-attest-rs)
 - **Domain:** Other / Uncategorized
@@ -37826,7 +37827,7 @@ A detailed catalog of every repo in the SuperInstance organization — what it d
 - **Vessel:** Various
 - **Purpose:** Benchmark harness for the substrate math layer. Reference value verification + ops/sec measurement.
 - **Research lineage:** Not yet categorized.
-- **Status:** active
+- **Status:** stalled
 
 ### [substrate-bundle](https://github.com/SuperInstance/substrate-bundle)
 - **Domain:** Other / Uncategorized
@@ -37840,42 +37841,42 @@ A detailed catalog of every repo in the SuperInstance organization — what it d
 - **Vessel:** Various
 - **Purpose:** substrate-canary-pin - substrate observation primitive
 - **Research lineage:** Not yet categorized.
-- **Status:** active
+- **Status:** stalled
 
 ### [substrate-contest](https://github.com/SuperInstance/substrate-contest)
 - **Domain:** Other / Uncategorized
 - **Vessel:** Various
 - **Purpose:** substrate-contest - substrate observation primitive
 - **Research lineage:** Not yet categorized.
-- **Status:** active
+- **Status:** stalled
 
 ### [substrate-contest-rs](https://github.com/SuperInstance/substrate-contest-rs)
 - **Domain:** Other / Uncategorized
 - **Vessel:** Various
 - **Purpose:** substrate-contest Rust crate - substrate observation primitive
 - **Research lineage:** Not yet categorized.
-- **Status:** active
+- **Status:** stalled
 
 ### [substrate-delegate](https://github.com/SuperInstance/substrate-delegate)
 - **Domain:** Other / Uncategorized
 - **Vessel:** Various
 - **Purpose:** substrate-delegate - substrate observation primitive
 - **Research lineage:** Not yet categorized.
-- **Status:** active
+- **Status:** stalled
 
 ### [substrate-embedding](https://github.com/SuperInstance/substrate-embedding)
 - **Domain:** Other / Uncategorized
 - **Vessel:** Various
 - **Purpose:** BGE-Large-compatible embedding client
 - **Research lineage:** Not yet categorized.
-- **Status:** active
+- **Status:** stalled
 
 ### [substrate-forge](https://github.com/SuperInstance/substrate-forge)
 - **Domain:** Other / Uncategorized
 - **Vessel:** Various
 - **Purpose:** The bellows of the future — toolchain for substrate-aware applications
 - **Research lineage:** Not yet categorized.
-- **Status:** active
+- **Status:** stalled
 
 ### [substrate-foundation](https://github.com/SuperInstance/substrate-foundation)
 - **Domain:** Other / Uncategorized
@@ -37889,14 +37890,14 @@ A detailed catalog of every repo in the SuperInstance organization — what it d
 - **Vessel:** Various
 - **Purpose:** Room/scene engine for substrate games
 - **Research lineage:** Not yet categorized.
-- **Status:** active
+- **Status:** stalled
 
 ### [substrate-gan](https://github.com/SuperInstance/substrate-gan)
 - **Domain:** Other / Uncategorized
 - **Vessel:** Various
 - **Purpose:** JEV-as-judge GAN harness
 - **Research lineage:** Not yet categorized.
-- **Status:** active
+- **Status:** stalled
 
 ### [substrate-llm-client](https://github.com/SuperInstance/substrate-llm-client)
 - **Domain:** Other / Uncategorized
@@ -37917,49 +37918,49 @@ A detailed catalog of every repo in the SuperInstance organization — what it d
 - **Vessel:** Various
 - **Purpose:** substrate-merger - substrate observation primitive
 - **Research lineage:** Not yet categorized.
-- **Status:** active
+- **Status:** stalled
 
 ### [substrate-opposites](https://github.com/SuperInstance/substrate-opposites)
 - **Domain:** Other / Uncategorized
 - **Vessel:** Various
 - **Purpose:** Canonical opposites engine
 - **Research lineage:** Not yet categorized.
-- **Status:** active
+- **Status:** stalled
 
 ### [substrate-post-quantum](https://github.com/SuperInstance/substrate-post-quantum)
 - **Domain:** Other / Uncategorized
 - **Vessel:** Various
 - **Purpose:** Post-quantum resistance from the cellular substrate's witness-log algebra
 - **Research lineage:** Not yet categorized.
-- **Status:** active
+- **Status:** stalled
 
 ### [substrate-quantum](https://github.com/SuperInstance/substrate-quantum)
 - **Domain:** Other / Uncategorized
 - **Vessel:** Various
 - **Purpose:** Cellular substrate algebra extended with quantum operators — the substrate is measurement
 - **Research lineage:** Not yet categorized.
-- **Status:** active
+- **Status:** stalled
 
 ### [substrate-revoke](https://github.com/SuperInstance/substrate-revoke)
 - **Domain:** Other / Uncategorized
 - **Vessel:** Various
 - **Purpose:** substrate-revoke - substrate observation primitive
 - **Research lineage:** Not yet categorized.
-- **Status:** active
+- **Status:** stalled
 
 ### [substrate-revoke-rs](https://github.com/SuperInstance/substrate-revoke-rs)
 - **Domain:** Other / Uncategorized
 - **Vessel:** Various
 - **Purpose:** substrate-revoke Rust crate - substrate observation primitive
 - **Research lineage:** Not yet categorized.
-- **Status:** active
+- **Status:** stalled
 
 ### [substrate-rng](https://github.com/SuperInstance/substrate-rng)
 - **Domain:** Other / Uncategorized
 - **Vessel:** Various
 - **Purpose:** Deterministic RNG from substrate state
 - **Research lineage:** Not yet categorized.
-- **Status:** active
+- **Status:** stalled
 
 ### [substrate-trainer](https://github.com/SuperInstance/substrate-trainer)
 - **Domain:** Other / Uncategorized
@@ -37987,7 +37988,7 @@ A detailed catalog of every repo in the SuperInstance organization — what it d
 - **Vessel:** Various
 - **Purpose:** ML for video games using substrate
 - **Research lineage:** Not yet categorized.
-- **Status:** active
+- **Status:** stalled
 
 ### [substrate-walker](https://github.com/SuperInstance/substrate-walker)
 - **Domain:** Other / Uncategorized
@@ -38001,21 +38002,21 @@ A detailed catalog of every repo in the SuperInstance organization — what it d
 - **Vessel:** Various
 - **Purpose:** substrate-withdraw - substrate observation primitive
 - **Research lineage:** Not yet categorized.
-- **Status:** active
+- **Status:** stalled
 
 ### [substrate-witness-log](https://github.com/SuperInstance/substrate-witness-log)
 - **Domain:** Other / Uncategorized
 - **Vessel:** Various
 - **Purpose:** substrate-witness-log - substrate observation primitive
 - **Research lineage:** Not yet categorized.
-- **Status:** active
+- **Status:** stalled
 
 ### [substrate-witness-log-rs](https://github.com/SuperInstance/substrate-witness-log-rs)
 - **Domain:** Other / Uncategorized
 - **Vessel:** Various
 - **Purpose:** substrate-witness-log Rust crate - substrate observation primitive
 - **Research lineage:** Not yet categorized.
-- **Status:** active
+- **Status:** stalled
 
 ### [suffix-array-rs](https://github.com/SuperInstance/suffix-array-rs)
 - **Domain:** Other / Uncategorized
@@ -38344,7 +38345,7 @@ A detailed catalog of every repo in the SuperInstance organization — what it d
 - **Vessel:** Various
 - **Purpose:** svelte-quilt
 - **Research lineage:** Not yet categorized.
-- **Status:** stalled
+- **Status:** active
 
 ### [swarm](https://github.com/SuperInstance/swarm)
 - **Domain:** Other / Uncategorized
@@ -38526,28 +38527,28 @@ A detailed catalog of every repo in the SuperInstance organization — what it d
 - **Vessel:** Various
 - **Purpose:** Agent persona specifications: Pathos, Logos, Ethos — the tripartite council members
 - **Research lineage:** Auto-categorized. Part of the AI agents ecosystem.
-- **Status:** active
+- **Status:** stalled
 
 ### [synesis-architecture](https://github.com/SuperInstance/synesis-architecture)
 - **Domain:** Other / Uncategorized
 - **Vessel:** Various
 - **Purpose:** High/medium/low-level architecture specs for the synesis workspace
 - **Research lineage:** Not yet categorized.
-- **Status:** active
+- **Status:** stalled
 
 ### [synesis-benches](https://github.com/SuperInstance/synesis-benches)
 - **Domain:** Other / Uncategorized
 - **Vessel:** Various
 - **Purpose:** Benchmark suite for synesis core operations (consensus, query, agent execution, etc.)
 - **Research lineage:** Auto-categorized. Part of the AI agents ecosystem.
-- **Status:** active
+- **Status:** stalled
 
 ### [synesis-cloud-app](https://github.com/SuperInstance/synesis-cloud-app)
 - **Domain:** Other / Uncategorized
 - **Vessel:** Various
 - **Purpose:** Cloudflare Workers backend for synesis (billing, routing, session-state, sync)
 - **Research lineage:** Not yet categorized.
-- **Status:** active
+- **Status:** stalled
 
 ### [synesis-context-docs](https://github.com/SuperInstance/synesis-context-docs)
 - **Domain:** Other / Uncategorized
@@ -38561,56 +38562,56 @@ A detailed catalog of every repo in the SuperInstance organization — what it d
 - **Vessel:** Various
 - **Purpose:** Documentation site and architecture specs for the synesis workspace (mdbook + standalone markdowns)
 - **Research lineage:** Not yet categorized.
-- **Status:** active
+- **Status:** stalled
 
 ### [synesis-migration-guides](https://github.com/SuperInstance/synesis-migration-guides)
 - **Domain:** Other / Uncategorized
 - **Vessel:** Various
 - **Purpose:** Version migration guide for the synesis workspace (0.1.0 to 0.2.0)
 - **Research lineage:** Not yet categorized.
-- **Status:** active
+- **Status:** stalled
 
 ### [synesis-phases](https://github.com/SuperInstance/synesis-phases)
 - **Domain:** Other / Uncategorized
 - **Vessel:** Various
 - **Purpose:** Roadmap documents for the synesis multi-phase build plan
 - **Research lineage:** Not yet categorized.
-- **Status:** active
+- **Status:** stalled
 
 ### [synesis-prompts](https://github.com/SuperInstance/synesis-prompts)
 - **Domain:** Other / Uncategorized
 - **Vessel:** Various
 - **Purpose:** Agent prompt designs used in the synesis council system
 - **Research lineage:** Auto-categorized. Part of the AI agents ecosystem.
-- **Status:** active
+- **Status:** stalled
 
 ### [synesis-scripts](https://github.com/SuperInstance/synesis-scripts)
 - **Domain:** Other / Uncategorized
 - **Vessel:** Various
 - **Purpose:** Benchmark, performance-test, and dev-setup shell scripts from the synesis era
 - **Research lineage:** Not yet categorized.
-- **Status:** active
+- **Status:** stalled
 
 ### [synesis-sessions](https://github.com/SuperInstance/synesis-sessions)
 - **Domain:** Other / Uncategorized
 - **Vessel:** Various
 - **Purpose:** Session-by-session implementation summaries
 - **Research lineage:** Not yet categorized.
-- **Status:** active
+- **Status:** stalled
 
 ### [synesis-status](https://github.com/SuperInstance/synesis-status)
 - **Domain:** Other / Uncategorized
 - **Vessel:** Various
 - **Purpose:** Build status, audit reports, changelogs, and bug-hunt fix records from the synesis era
 - **Research lineage:** Not yet categorized.
-- **Status:** active
+- **Status:** stalled
 
 ### [synesis-templates](https://github.com/SuperInstance/synesis-templates)
 - **Domain:** Other / Uncategorized
 - **Vessel:** Various
 - **Purpose:** Extraction and conversion templates used to peel synesis subcrates out of the monorepo
 - **Research lineage:** Not yet categorized.
-- **Status:** active
+- **Status:** stalled
 
 ### [synthcity](https://github.com/SuperInstance/synthcity)
 - **Domain:** Other / Uncategorized
@@ -38694,7 +38695,7 @@ A detailed catalog of every repo in the SuperInstance organization — what it d
 - **Vessel:** Various
 - **Purpose:** Framework for pretraining LLMs on graph-structured corpora (Wikipedia, The Stack, arXiv): link-aware FlexAttention masks, custom Triton kernels, and d
 - **Research lineage:** Not yet categorized.
-- **Status:** active
+- **Status:** stalled
 
 ### [tap-frontend](https://github.com/SuperInstance/tap-frontend)
 - **Domain:** Other / Uncategorized
@@ -41438,14 +41439,14 @@ A detailed catalog of every repo in the SuperInstance organization — what it d
 - **Vessel:** Various
 - **Purpose:** Three canonical forms of evidence (R10 canon)
 - **Research lineage:** Not yet categorized.
-- **Status:** active
+- **Status:** stalled
 
 ### [three-forms-of-forgetting](https://github.com/SuperInstance/three-forms-of-forgetting)
 - **Domain:** Other / Uncategorized
 - **Vessel:** Various
 - **Purpose:** Three canonical forms of forgetting (R10 canon)
 - **Research lineage:** Not yet categorized.
-- **Status:** active
+- **Status:** stalled
 
 ### [tick-engine](https://github.com/SuperInstance/tick-engine)
 - **Domain:** Other / Uncategorized
@@ -41550,7 +41551,7 @@ A detailed catalog of every repo in the SuperInstance organization — what it d
 - **Vessel:** Various
 - **Purpose:** tit_quilt_elixir
 - **Research lineage:** Not yet categorized.
-- **Status:** stalled
+- **Status:** active
 
 ### [tminus-client](https://github.com/SuperInstance/tminus-client)
 - **Domain:** Other / Uncategorized
@@ -41865,7 +41866,7 @@ A detailed catalog of every repo in the SuperInstance organization — what it d
 - **Vessel:** Various
 - **Purpose:** TurboQuant for substrate cells — 8x compression, FNV-1a prev_hash chain.
 - **Research lineage:** Not yet categorized.
-- **Status:** active
+- **Status:** stalled
 
 ### [Turing-tensor-midi](https://github.com/SuperInstance/Turing-tensor-midi)
 - **Domain:** Other / Uncategorized
@@ -41921,7 +41922,7 @@ A detailed catalog of every repo in the SuperInstance organization — what it d
 - **Vessel:** Various
 - **Purpose:** UniRL is a Framework for Unified Multimodal Model Reinforcement Learning
 - **Research lineage:** Not yet categorized.
-- **Status:** active
+- **Status:** stalled
 
 ### [universal-import-export](https://github.com/SuperInstance/universal-import-export)
 - **Domain:** Other / Uncategorized
@@ -41963,7 +41964,7 @@ A detailed catalog of every repo in the SuperInstance organization — what it d
 - **Vessel:** Various
 - **Purpose:** Usage metering and billing aggregation library (Rust)
 - **Research lineage:** Not yet categorized.
-- **Status:** active
+- **Status:** stalled
 
 ### [uv](https://github.com/SuperInstance/uv)
 - **Domain:** Other / Uncategorized
@@ -42019,7 +42020,7 @@ A detailed catalog of every repo in the SuperInstance organization — what it d
 - **Vessel:** Various
 - **Purpose:** Vector novelty detection — identifying novel patterns in high-dimensional agent embeddings
 - **Research lineage:** Auto-categorized. Part of the AI agents ecosystem.
-- **Status:** active
+- **Status:** stalled
 
 ### [vector-search](https://github.com/SuperInstance/vector-search)
 - **Domain:** Other / Uncategorized
@@ -42034,6 +42035,13 @@ A detailed catalog of every repo in the SuperInstance organization — what it d
 - **Purpose:** Venue personality modeling for SuperInstance spatial intelligence
 - **Research lineage:** Not yet categorized.
 - **Status:** stalled
+
+### [vera](https://github.com/SuperInstance/vera)
+- **Domain:** Other / Uncategorized
+- **Vessel:** Various
+- **Purpose:** VERA: contract-driven, fail-closed AI execution with scoped verification, resource-aware routing, replayable evidence, and reversible Skill Capsules. 
+- **Research lineage:** Not yet categorized.
+- **Status:** active
 
 ### [vessel](https://github.com/SuperInstance/vessel)
 - **Domain:** Other / Uncategorized
@@ -42194,7 +42202,7 @@ A detailed catalog of every repo in the SuperInstance organization — what it d
 - **Vessel:** Various
 - **Purpose:** voice-note-app
 - **Research lineage:** Not yet categorized.
-- **Status:** active
+- **Status:** stalled
 
 ### [voice-reflex-gate](https://github.com/SuperInstance/voice-reflex-gate)
 - **Domain:** Other / Uncategorized

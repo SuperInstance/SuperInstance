@@ -1,7 +1,7 @@
 # Index by Language
 
-**Generated:** 2026-12-21 12:45 UTC
-**Total repos:** 5352
+**Generated:** 2026-12-22 12:32 UTC
+**Total repos:** 5353
 
 ## C
 
@@ -913,6 +913,7 @@
 - **[transfer-entropy](https://github.com/SuperInstance/transfer-entropy)** — transfer-entropy
 - **[turbovec](https://github.com/SuperInstance/turbovec)** — A vector index built on TurboQuant, written in Rust with Python bindings
 - **[uv](https://github.com/SuperInstance/uv)** — An extremely fast Python package and project manager, written in Rust.
+- **[vera](https://github.com/SuperInstance/vera)** — VERA: contract-driven, fail-closed AI execution with scoped verification, resource-aware routing, re
 
 ## Rust
 

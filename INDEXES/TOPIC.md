@@ -1,7 +1,7 @@
 # Index by Topic
 
-**Generated:** 2026-12-21 12:45 UTC
-**Total repos:** 5352
+**Generated:** 2026-12-22 12:32 UTC
+**Total repos:** 5353
 
 ## A2A
 
@@ -5340,6 +5340,7 @@
 - **[uv](https://github.com/SuperInstance/uv)** — An extremely fast Python package and project manager, written in Rust.
 - **[vector-navigator](https://github.com/SuperInstance/vector-navigator)** — Vector space navigation and visualization for high-dimensional embeddings
 - **[venue-personality](https://github.com/SuperInstance/venue-personality)** — Venue personality modeling for SuperInstance spatial intelligence
+- **[vera](https://github.com/SuperInstance/vera)** — VERA: contract-driven, fail-closed AI execution with scoped verification, resource-aware routing, re
 - **[vessel](https://github.com/SuperInstance/vessel)** — Preserved workspace artifact
 - **[vessel-bridge](https://github.com/SuperInstance/vessel-bridge)** — Hardware abstraction layer for ESP32 to Jetson to Cloud — unified sensor/actuator/power API across v
 - **[vessel-constellation](https://github.com/SuperInstance/vessel-constellation)** — 4 vessels as N-body gravitational system with leapfrog integration, angular momentum conservation, a

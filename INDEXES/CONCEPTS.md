@@ -1,6 +1,6 @@
 # Concept Index
 
-**Generated:** 2026-12-21 12:45 UTC
+**Generated:** 2026-12-22 12:32 UTC
 
 Fleet concepts organized by topic. Each concept links to the repos that implement it.
 
@@ -6331,6 +6331,7 @@ Fleet concepts organized by topic. Each concept links to the repos that implemen
 - [uv](https://github.com/SuperInstance/uv)
 - [vector-navigator](https://github.com/SuperInstance/vector-navigator)
 - [venue-personality](https://github.com/SuperInstance/venue-personality)
+- [vera](https://github.com/SuperInstance/vera)
 - [vessel](https://github.com/SuperInstance/vessel)
 - [vessel-bridge](https://github.com/SuperInstance/vessel-bridge)
 - [vessel-constellation](https://github.com/SuperInstance/vessel-constellation)
