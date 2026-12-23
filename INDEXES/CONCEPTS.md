@@ -1,6 +1,6 @@
 # Concept Index
 
-**Generated:** 2026-12-22 12:32 UTC
+**Generated:** 2026-12-23 12:05 UTC
 
 Fleet concepts organized by topic. Each concept links to the repos that implement it.
 
@@ -2754,6 +2754,7 @@ Fleet concepts organized by topic. Each concept links to the repos that implemen
 - [plato-voice](https://github.com/SuperInstance/plato-voice)
 - [plato-workflow](https://github.com/SuperInstance/plato-workflow)
 - [platoclaw](https://github.com/SuperInstance/platoclaw)
+- [platos_engine](https://github.com/SuperInstance/platos_engine)
 - [playerlog-agent](https://github.com/SuperInstance/playerlog-agent)
 - [plugin-dashboard](https://github.com/SuperInstance/plugin-dashboard)
 - [pm-ar](https://github.com/SuperInstance/pm-ar)
@@ -3667,6 +3668,7 @@ Fleet concepts organized by topic. Each concept links to the repos that implemen
 - [platonic-randomness](https://github.com/SuperInstance/platonic-randomness)
 - [platos-shell](https://github.com/SuperInstance/platos-shell)
 - [platos-shell-ide](https://github.com/SuperInstance/platos-shell-ide)
+- [platos_engine](https://github.com/SuperInstance/platos_engine)
 - [playerlog-agent](https://github.com/SuperInstance/playerlog-agent)
 - [polln](https://github.com/SuperInstance/polln)
 - [ptx-room](https://github.com/SuperInstance/ptx-room)
@@ -4136,6 +4138,7 @@ Fleet concepts organized by topic. Each concept links to the repos that implemen
 - [axum](https://github.com/SuperInstance/axum)
 - [b-tree](https://github.com/SuperInstance/b-tree)
 - [b-tree-segment](https://github.com/SuperInstance/b-tree-segment)
+- [ba-capacity](https://github.com/SuperInstance/ba-capacity)
 - [back-deck-game](https://github.com/SuperInstance/back-deck-game)
 - [backgammon-roll](https://github.com/SuperInstance/backgammon-roll)
 - [backpressure-regulator](https://github.com/SuperInstance/backpressure-regulator)
@@ -4180,6 +4183,7 @@ Fleet concepts organized by topic. Each concept links to the repos that implemen
 - [braid-group-rs](https://github.com/SuperInstance/braid-group-rs)
 - [branch-bound](https://github.com/SuperInstance/branch-bound)
 - [branch-prediction](https://github.com/SuperInstance/branch-prediction)
+- [branch-rct](https://github.com/SuperInstance/branch-rct)
 - [branch-sandbox](https://github.com/SuperInstance/branch-sandbox)
 - [breakthrough-prospector](https://github.com/SuperInstance/breakthrough-prospector)
 - [breed-registry](https://github.com/SuperInstance/breed-registry)
@@ -4939,6 +4943,7 @@ Fleet concepts organized by topic. Each concept links to the repos that implemen
 - [knowledge-graph](https://github.com/SuperInstance/knowledge-graph)
 - [knowledge-vault](https://github.com/SuperInstance/knowledge-vault)
 - [knowledge-vault-rs](https://github.com/SuperInstance/knowledge-vault-rs)
+- [ksim](https://github.com/SuperInstance/ksim)
 - [kungfu](https://github.com/SuperInstance/kungfu)
 - [l-system-rs](https://github.com/SuperInstance/l-system-rs)
 - [l10n-rs](https://github.com/SuperInstance/l10n-rs)
@@ -5682,6 +5687,7 @@ Fleet concepts organized by topic. Each concept links to the repos that implemen
 - [reg-alloc](https://github.com/SuperInstance/reg-alloc)
 - [regime-detection](https://github.com/SuperInstance/regime-detection)
 - [reinforcement-grid](https://github.com/SuperInstance/reinforcement-grid)
+- [relam](https://github.com/SuperInstance/relam)
 - [relativity](https://github.com/SuperInstance/relativity)
 - [renormalization](https://github.com/SuperInstance/renormalization)
 - [renormalization-learning-rs](https://github.com/SuperInstance/renormalization-learning-rs)
@@ -6301,6 +6307,7 @@ Fleet concepts organized by topic. Each concept links to the repos that implemen
 - [training-architecture](https://github.com/SuperInstance/training-architecture)
 - [training-data-collector](https://github.com/SuperInstance/training-data-collector)
 - [transfer-entropy](https://github.com/SuperInstance/transfer-entropy)
+- [transition-channel](https://github.com/SuperInstance/transition-channel)
 - [travelog-ai](https://github.com/SuperInstance/travelog-ai)
 - [travlog-ai](https://github.com/SuperInstance/travlog-ai)
 - [trawl](https://github.com/SuperInstance/trawl)
@@ -6332,6 +6339,7 @@ Fleet concepts organized by topic. Each concept links to the repos that implemen
 - [vector-navigator](https://github.com/SuperInstance/vector-navigator)
 - [venue-personality](https://github.com/SuperInstance/venue-personality)
 - [vera](https://github.com/SuperInstance/vera)
+- [vera-native](https://github.com/SuperInstance/vera-native)
 - [vessel](https://github.com/SuperInstance/vessel)
 - [vessel-bridge](https://github.com/SuperInstance/vessel-bridge)
 - [vessel-constellation](https://github.com/SuperInstance/vessel-constellation)
@@ -6403,6 +6411,7 @@ Fleet concepts organized by topic. Each concept links to the repos that implemen
 - [zero-shot-auditor](https://github.com/SuperInstance/zero-shot-auditor)
 - [zeroclaw-dissertation](https://github.com/SuperInstance/zeroclaw-dissertation)
 - [zkp-rs](https://github.com/SuperInstance/zkp-rs)
+- [zword-research](https://github.com/SuperInstance/zword-research)
 
 ## Underwater
 
