@@ -1,7 +1,7 @@
 # Index by Language
 
-**Generated:** 2026-12-24 08:49 UTC
-**Total repos:** 5379
+**Generated:** 2026-12-24 12:14 UTC
+**Total repos:** 5380
 
 ## C
 
@@ -444,6 +444,7 @@
 - **[peanut-gallery-turbovec](https://github.com/SuperInstance/peanut-gallery-turbovec)** — Peanut Gallery + TurboQuant critique memory. Similar past critiques inform new ones.
 - **[pelagic-bootstrap](https://github.com/SuperInstance/pelagic-bootstrap)** — One-command Pelagic fleet setup — clone, onboard, link, verify
 - **[pelagic-twin](https://github.com/SuperInstance/pelagic-twin)** — Pelagic digital twin — identity, skills, trails, and recovery guide for successor agents
+- **[penrose-ks](https://github.com/SuperInstance/penrose-ks)** — Pattern-forming PDEs on Penrose tiling graphs — Swift-Hohenberg and Kuramoto-Sivashinsky on an aperi
 - **[penrose-memory](https://github.com/SuperInstance/penrose-memory)** — Aperiodic memory palace for AI agents. Navigate memories by distance + direction on a Penrose floor.
 - **[persona-engine](https://github.com/SuperInstance/persona-engine)** — Full persona engine: decompose, dial, compose personalities from audio. Fleet-native with vibe-codin
 - **[phi-address](https://github.com/SuperInstance/phi-address)** — Penrose content addressing — unique aperiodic addresses in the sum-zero lattice with golden-ratio ha

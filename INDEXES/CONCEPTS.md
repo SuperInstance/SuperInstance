@@ -1,6 +1,6 @@
 # Concept Index
 
-**Generated:** 2026-12-24 08:49 UTC
+**Generated:** 2026-12-24 12:14 UTC
 
 Fleet concepts organized by topic. Each concept links to the repos that implement it.
 
@@ -5383,6 +5383,7 @@ Fleet concepts organized by topic. Each concept links to the repos that implemen
 - [peanut-gallery-turbovec](https://github.com/SuperInstance/peanut-gallery-turbovec)
 - [pedigree](https://github.com/SuperInstance/pedigree)
 - [penrose](https://github.com/SuperInstance/penrose)
+- [penrose-ks](https://github.com/SuperInstance/penrose-ks)
 - [penrose-lattice](https://github.com/SuperInstance/penrose-lattice)
 - [percept-plugs](https://github.com/SuperInstance/percept-plugs)
 - [perception-cascade](https://github.com/SuperInstance/perception-cascade)

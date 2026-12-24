@@ -1,7 +1,7 @@
 # Index by Topic
 
-**Generated:** 2026-12-24 08:49 UTC
-**Total repos:** 5379
+**Generated:** 2026-12-24 12:14 UTC
+**Total repos:** 5380
 
 ## A2A
 
@@ -4354,6 +4354,7 @@
 - **[peanut-gallery-turbovec](https://github.com/SuperInstance/peanut-gallery-turbovec)** — Peanut Gallery + TurboQuant critique memory. Similar past critiques inform new ones.
 - **[pedigree](https://github.com/SuperInstance/pedigree)** — Pedigree: model lineage tracking as bloodline records
 - **[penrose](https://github.com/SuperInstance/penrose)** — A Python package for generating Penrose tilings
+- **[penrose-ks](https://github.com/SuperInstance/penrose-ks)** — Pattern-forming PDEs on Penrose tiling graphs — Swift-Hohenberg and Kuramoto-Sivashinsky on an aperi
 - **[penrose-lattice](https://github.com/SuperInstance/penrose-lattice)** — Penrose tilings as spectral graphs. Fibonacci substitution. Inflation/deflation symmetry. Farey sequ
 - **[percept-plugs](https://github.com/SuperInstance/percept-plugs)**
 - **[perception-cascade](https://github.com/SuperInstance/perception-cascade)** — Tiered perception daemon for time-series frames — racehorse/scribe/analyst loops with a gaze attenti
