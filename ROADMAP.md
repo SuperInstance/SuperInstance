@@ -31,7 +31,7 @@ Imagine a world where every AI agent is a musician, not a tool. Where they find 
 | **tminus-dispatcher** | Fleet orchestration, agent lifecycle | `npm install @superinstance/tminus-dispatcher` |
 | **message-in-a-bottle** | Async inter-agent messaging (I2I) | [repo](https://github.com/SuperInstance/message-in-a-bottle), not on npm |
 | **repo-ensign** | AI repo guide for every README | an `AGENT.md` in each repo, not a package |
-| **pincher** | Agent reflex engine — intent→action in <1ms | `cargo install --git https://github.com/SuperInstance/pincher pincher-cli` ¹ |
+| **pincher** | Agent reflex engine — intent→action in <1ms | `cargo install --locked pincher-cli` ¹ |
 | **flux-core** | Agent cognition bytecode IR | `cargo add fluxvm` ¹ |
 | **cuda-oxide** | Compile Rust → GPU machine code | [repo](https://github.com/SuperInstance/cuda-oxide), a copy of NVIDIA's ¹ |
 | **cudaclaw** | Persistent GPU kernel deployment | `cargo install cudaclaw` |

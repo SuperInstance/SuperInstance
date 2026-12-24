@@ -6,7 +6,7 @@ A unified reference for every installable package across the SuperInstance ecosy
 >
 > | Name | Registry | Whose it is | Ours |
 > |---|---|---|---|
-> | `pincher` | crates.io | an unrelated project | `cargo install --git https://github.com/SuperInstance/pincher pincher-cli` |
+> | `pincher` | crates.io | an unrelated project | [`pincher-cli`](https://crates.io/crates/pincher-cli) |
 > | `flux-core` | crates.io | an unrelated project | [`fluxvm`](https://crates.io/crates/fluxvm) |
 > | `cuda-oxide` | crates.io | NVIDIA | [our copy](https://github.com/SuperInstance/cuda-oxide) of their repo |
 > | `plato-sdk` | PyPI | another company | [the repo](https://github.com/SuperInstance/plato-sdk) |
@@ -53,7 +53,11 @@ Published crates are available on [crates.io](https://crates.io/users/SuperInsta
 | ✅ [`fluxvm`](https://crates.io/crates/fluxvm) | `0.1.1` | `cargo add fluxvm` | FLUX bytecode runtime in Rust — register-based VM with assembler, A2A protocol |
 | ✅ [`ternary-science`](https://crates.io/crates/ternary-science) | `0.1.1` | `cargo add ternary-science` | Negative Space Intelligence — GPU benchmarks, 5 conservation laws, scaling proofs |
 | ✅ [`categorical-agents`](https://crates.io/crates/categorical-agents) | `0.1.0` | `cargo add categorical-agents` | Categorical formalization of agent capabilities — functors, monads, composition |
-| ✅ [`constraint-theory-core`](https://crates.io/crates/constraint-theory-core) | `0.1.0` | `cargo add constraint-theory-core` | Deterministic manifold snapping with KD-tree indexing |
+| ✅ [`constraint-theory-core`](https://crates.io/crates/constraint-theory-core) | `0.1.1` | `cargo add constraint-theory-core` | Deterministic manifold snapping with KD-tree indexing. Wait for 0.2.0 if you need the *nearest* point: 0.1.1 misses it for some inputs |
+| ✅ [`ternary-types`](https://crates.io/crates/ternary-types) | `0.3.0` | `cargo add ternary-types` | Balanced ternary: the trit, vectors, matrices, 2-bit packing |
+| ✅ [`silo-core`](https://crates.io/crates/silo-core) | `0.1.0` | `cargo add silo-core` | Pure Z₃ maths for balanced trits: algebra, geometry, analysis |
+| ✅ [`pincher-core`](https://crates.io/crates/pincher-core) | `0.1.0` | `cargo add pincher-core` | Reflex engine, vector store and sandbox behind pincher |
+| ✅ [`pincher-cli`](https://crates.io/crates/pincher-cli) | `0.1.0` | `cargo install --locked pincher-cli` | The `pincher` command. A reflex runs when asked for in the words it was taught |
 | ✅ [`si-conservation-enforcer`](https://crates.io/crates/si-conservation-enforcer) | `0.1.1` | `cargo add si-conservation-enforcer` | Rust port — FLUX bytecode conservation-law enforcement for LLM outputs |
 | ✅ [`si-exocortex`](https://crates.io/crates/si-exocortex) | `0.1.1` | `cargo add si-exocortex` | Rust port — agent framework with conservation-law awareness |
 | 🚧 `si-flux-registry` | not yet published | Rust port — registry for agent policies, pre-compiled FLUX bytecode |
