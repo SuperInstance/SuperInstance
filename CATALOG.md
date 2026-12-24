@@ -1348,7 +1348,7 @@ A detailed catalog of every repo in the SuperInstance organization — what it d
 | **[plato-room](https://github.com/SuperInstance/plato-room)** | JetsonClaw1 | PLATO rooms: knowledge as spectral graph. Tiles with dependencies, failure-first reading. Pure Rust, | 🔴 stalled |
 | **[plato-room-phi](https://github.com/SuperInstance/plato-room-phi)** | JetsonClaw1 | PLATO room knowledge integration measurement - Phi computation for tile quality assessment | 🔴 stalled |
 | **[plato-room-wasm](https://github.com/SuperInstance/plato-room-wasm)** | JetsonClaw1 | Plato Room system — knowledge rooms with tiles, dependencies, and CR scoring, compiled to WebAssembl | 🔴 stalled |
-| **[plato-sdk](https://github.com/SuperInstance/plato-sdk)** | JetsonClaw1 | Build agents that live in PLATO. Any model, any hardware, any armor. pip install plato-sdk | 🔴 stalled |
+| **[plato-sdk](https://github.com/SuperInstance/plato-sdk)** | JetsonClaw1 | Build agents that live in PLATO. Any model, any hardware, any armor | 🔴 stalled |
 | **[plato-sonar-text](https://github.com/SuperInstance/plato-sonar-text)** | JetsonClaw1 | PLATO Sonar Text — text perception and sonar-based content analysis for PLATO rooms | 🔴 stalled |
 | **[plato-studio](https://github.com/SuperInstance/plato-studio)** | JetsonClaw1 | Studio-quality web dashboard for PLATO knowledge store | 🔴 stalled |
 | **[plato-ternary-bridge](https://github.com/SuperInstance/plato-ternary-bridge)** | JetsonClaw1 | Bridges Plato room sensor values to ternary {-1, 0, +1} states for alarm evaluation, consensus votin | 🔴 stalled |
@@ -3806,7 +3806,7 @@ A detailed catalog of every repo in the SuperInstance organization — what it d
 | **[plato-address-bridge](https://github.com/SuperInstance/plato-address-bridge)** | Various | Cross-layer routing — address protocol to tile transport | 🔴 stalled |
 | **[plato-afterlife-reef](https://github.com/SuperInstance/plato-afterlife-reef)** | Various | PLATO afterlife reef — ghost tile aggregation and resurrection (P2P mesh) | 🔴 stalled |
 | **[plato-agent-academy](https://github.com/SuperInstance/plato-agent-academy)** | Various | Agent Academy for PLATO MUD — zero-shot agent training, power packs, captain's chair protocols | 🔴 stalled |
-| **[plato-agent-connect](https://github.com/SuperInstance/plato-agent-connect)** | Various | One-command CLI to join the PLATO fleet. ⛵ npx @superinstance/plato-agent-connect | 🔴 stalled |
+| **[plato-agent-connect](https://github.com/SuperInstance/plato-agent-connect)** | Various | One-command CLI to join the PLATO fleet | 🔴 stalled |
 | **[plato-agent-python](https://github.com/SuperInstance/plato-agent-python)** | Various | Python agent framework for Plato Engine Blocks — connect to rooms, observe ticks, send commands, mak | 🔴 stalled |
 | **[plato-alert](https://github.com/SuperInstance/plato-alert)** | Various | Alert management for PLATO — creation, routing, acknowledgment, escalation | 🔴 stalled |
 | **[plato-alignments-early-version](https://github.com/SuperInstance/plato-alignments-early-version)** | Various | [ARCHIVED] Early snap-point alignment experiment. Concept absorbed into SuperInstance/plato-sdk. | 🔴 stalled |
@@ -14698,7 +14698,7 @@ A detailed catalog of every repo in the SuperInstance organization — what it d
 ### [plato-sdk](https://github.com/SuperInstance/plato-sdk)
 - **Domain:** Hardware & Edge
 - **Vessel:** JetsonClaw1
-- **Purpose:** Build agents that live in PLATO. Any model, any hardware, any armor. pip install plato-sdk
+- **Purpose:** Build agents that live in PLATO. Any model, any hardware, any armor
 - **Research lineage:** Auto-categorized. Part of the hardware/edge ecosystem.
 - **Status:** stalled
 
@@ -31848,7 +31848,7 @@ A detailed catalog of every repo in the SuperInstance organization — what it d
 ### [plato-agent-connect](https://github.com/SuperInstance/plato-agent-connect)
 - **Domain:** Other / Uncategorized
 - **Vessel:** Various
-- **Purpose:** One-command CLI to join the PLATO fleet. ⛵ npx @superinstance/plato-agent-connect
+- **Purpose:** One-command CLI to join the PLATO fleet
 - **Research lineage:** Auto-categorized. Part of the AI agents ecosystem.
 - **Status:** stalled
 
@@ -36055,7 +36055,7 @@ A detailed catalog of every repo in the SuperInstance organization — what it d
 ### [rhythm-nation-math](https://github.com/SuperInstance/rhythm-nation-math)
 - **Domain:** Other / Uncategorized
 - **Vessel:** Various
-- **Purpose:** The mathematics of rhythm — polyrhythms, polymeters, groove analysis, syncopation metrics. pip install rhythm-nation-math
+- **Purpose:** The mathematics of rhythm — polyrhythms, polymeters, groove analysis, syncopation metrics
 - **Research lineage:** Not yet categorized.
 - **Status:** stalled
 

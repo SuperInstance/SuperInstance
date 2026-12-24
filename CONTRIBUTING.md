@@ -92,10 +92,10 @@ SuperInstance is large — thousands of repos organized into ecosystems. Start h
 |----------|---------------|
 | [PACKAGES.md](./PACKAGES.md) | Every installable package across PyPI, crates.io, and npm |
 | [CATALOG.md](./CATALOG.md) | All repos indexed by category and layer |
-| [ARCHITECTURE.md](./ARCHITECTURE.md) | The definitive ecosystem reference — three pillars, roadmap, cross-repo relationships |
+| [ARCHITECTURE.md](./docs/essays/ARCHITECTURE.md) | The definitive ecosystem reference — three pillars, roadmap, cross-repo relationships |
 | [ROADMAP.md](./ROADMAP.md) | Fleet-wide roadmap with tiers, timelines, and ship-now initiatives |
-| [GOOD_FIRST_ISSUES.md](./GOOD_FIRST_ISSUES.md) | Concrete, scoped tasks that can be done in under 2 hours |
-| [TOPICS.md](./TOPICS.md) | Repos grouped by topic area |
+| [GOOD_FIRST_ISSUES.md](./docs/essays/GOOD_FIRST_ISSUES.md) | Concrete, scoped tasks that can be done in under 2 hours |
+| [TOPICS.md](./docs/essays/TOPICS.md) | Repos grouped by topic area |
 
 ### The three pillars
 
@@ -327,7 +327,7 @@ FLUX is spec-based — you can implement it in any language.
 1. **Read the spec:** [FLUX_BYTECODE_SPEC.md](https://github.com/SuperInstance/AI-Writings/blob/main/essays/FLUX_BYTECODE_SPEC.md) in [AI-Writings](https://github.com/SuperInstance/AI-Writings)
 2. **Implement all canonical opcodes.** The opcode table, encoding, and semantics are frozen. Every implementation must support the full instruction set.
 3. **Pass `tests/cross_impl.flx`.** This is the cross-implementation conformance test. Your implementation must produce byte-identical output and register state for every test case.
-4. **Add your implementation to the cross-implementation matrix** in [ARCHITECTURE.md](./ARCHITECTURE.md) and register it in [PACKAGES.md](./PACKAGES.md).
+4. **Add your implementation to the cross-implementation matrix** in [ARCHITECTURE.md](./docs/essays/ARCHITECTURE.md) and register it in [PACKAGES.md](./PACKAGES.md).
 
 **Naming convention:** `flux-<lang>` (e.g., `flux-lua`, `flux-ocaml`).
 
@@ -410,7 +410,7 @@ Everything happens on GitHub. No Slack, no Discord, no hidden channels.
 | **[GitHub Discussions](https://github.com/SuperInstance/SuperInstance/discussions)** | Questions, ideas, design conversations, show-and-tell |
 | **PR comments** | Code-specific discussion |
 | **[DOCS.md](./DOCS.md)** | Architecture context and cross-repo documentation index |
-| **[GOOD_FIRST_ISSUES.md](./GOOD_FIRST_ISSUES.md)** | Concrete tasks for new contributors |
+| **[GOOD_FIRST_ISSUES.md](./docs/essays/GOOD_FIRST_ISSUES.md)** | Concrete tasks for new contributors |
 
 **Response times:** This is an open-source project maintained by people who care. We respond as fast as we can. If you don't hear back in a few days, bump the thread politely — we probably missed it.
 
@@ -418,7 +418,7 @@ Everything happens on GitHub. No Slack, no Discord, no hidden channels.
 
 ## Areas Where We Need Help
 
-These are the areas where contributions would have the most impact right now. See the [full roadmap](./ARCHITECTURE.md#10-roadmap) and [ROADMAP.md](./ROADMAP.md) for details.
+These are the areas where contributions would have the most impact right now. See the [full roadmap](./docs/essays/ARCHITECTURE.md#10-roadmap) and [ROADMAP.md](./ROADMAP.md) for details.
 
 ### 30 Days — Protocol Hardening (July 2026)
 
@@ -437,9 +437,9 @@ These are the areas where contributions would have the most impact right now. Se
 
 ### 90 Days — Platform Launch (October–December 2026)
 
-- **`npx create-plato-game`:** Scaffold complete game projects from a single prompt
-- **`npm install @superinstance/band`:** Music cognition as a drop-in library — give it MIDI, it improvises back
-- **`npx create-character`:** Generate character sheets as portable `.nail` bundles
+- **A PLATO game maker** (not built yet): Scaffold complete game projects from a single prompt
+- **The band** (not built yet): Music cognition as a drop-in library — give it MIDI, it improvises back
+- **A character maker** (not built yet): Generate character sheets as portable `.nail` bundles
 - **Research benchmark suite:** Rigorous ternary vs binary vs float benchmarks on NVIDIA GPUs
 - **First research papers:** Constraint theory formalization for ICML/NeurIPS workshops
 

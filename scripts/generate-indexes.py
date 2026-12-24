@@ -16,6 +16,8 @@ import json, subprocess, os, re, base64
 from datetime import datetime
 from collections import defaultdict
 
+from check_installs import scrub
+
 REPO_LIST = '/tmp/all-repos.json'
 OUTPUT_DIR = os.path.join(os.path.dirname(__file__), '..', 'INDEXES')
 
@@ -122,7 +124,7 @@ def main():
     enhanced = []
     for r in repos:
         name = r['name']
-        desc = r.get('description', '') or ''
+        desc = scrub(r.get('description', '') or '')
         
         if name in MANUAL:
             info = MANUAL[name]

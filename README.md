@@ -32,9 +32,11 @@ a crew the same way.
 
 [![License: MIT](https://img.shields.io/badge/license-MIT-blue.svg)](LICENSE),
 [![Repos](https://img.shields.io/badge/repos-5%2C300%2B-success)](https://github.com/SuperInstance?tab=repositories),
-[![Tests](https://img.shields.io/badge/tests-6%2C000%2B-blue)](https://github.com/SuperInstance/quilt),
+[![CI](https://github.com/SuperInstance/SuperInstance/actions/workflows/ci.yml/badge.svg)](https://github.com/SuperInstance/SuperInstance/actions/workflows/ci.yml),
 [![Canon](https://img.shields.io/badge/canon-9%2C000%2B_pieces-orange)](https://ai-writings.pages.dev), [![Live
 Sites](https://img.shields.io/badge/live_sites-14_green)](https://fleet-dashboard.casey-digennaro.workers.dev)
+
+**[▶ Run something in five minutes](QUICKSTART.md)** — a boat made of cells, two agents on a beat, an agent with a logbook, two boats out of range.
 
 [🧭 Now](https://superinstance.dev/now/) — the state of the fleet, stamped and checkable · [🌐 Fleet
 Dashboard](https://fleet-dashboard.casey-digennaro.workers.dev) · [🧭 Follow-up map](FOLLOW-UP.md) · [📖 Fleet
@@ -65,9 +67,12 @@ which tenant, which permissions), so caching, routing, and policy stay
 local while the model stays global.
 
 Underneath, **[Quilt](https://github.com/SuperInstance/quilt)** carries the
-same cell contract across Python, JavaScript, C99, Rust `no_std`,
-Verilog-2005, and VHDL-2008 — one cell, six substrates, byte-exact state
-hashes. Write a cell once, verify it once, run it anywhere.
+same cell model across many languages, from TypeScript, Python, Rust and Go
+to C99, Verilog and VHDL. Four of them already keep the promise that matters
+most: Rust, TypeScript, Python and Go turn the same data into the same bytes
+and the same SHA-256, [held to forty shared vectors](https://github.com/SuperInstance/quilt#-one-hash-many-languages).
+C, Verilog and VHDL carry the cell in their own forms and do not share that
+hash yet. Write a cell once, verify it once, run it anywhere: that is the aim.
 
 ![The model is the shell, the code is the rigging, the data is alive — the keel every repo hangs off.](keel.jpg)
 
@@ -128,7 +133,7 @@ mind, budgeted in embed-seconds, with a trust target of ≤1 false event
 per stream per day — and **[telltape](https://github.com/SuperInstance/telltape)**
 is its first extracted tool: a standalone watcher that stamps silence as
 meaningful only when its embedder has demonstrated discrimination on the
-run's actual inputs (v0.3.2, 163 tests, twice cold-playtested by
+run's actual inputs (v0.3.2, twice cold-playtested by
 zero-shot agents whose findings shipped as fixes).
 
 **Governance.** **[Jacquard](https://github.com/SuperInstance/jacquard)**
@@ -226,12 +231,13 @@ opinion.
 New here. Read in this order:
 
 0. **[The Quilt Way](https://github.com/SuperInstance/AI-Writings/blob/main/THE-QUILT-WAY.md)** — the habit of mind, in five minutes: gates are portings, decompose when reality shades one, carry evidence not verdicts, leave a mark.
-1. **[ONBOARDING.md](ONBOARDING.md)** — install the client, start a dispatcher.
+1. **[QUICKSTART.md](QUICKSTART.md)**, then **[ONBOARDING.md](ONBOARDING.md)** — hands first: four small programs, then how the fleet works.
 2. **[CONTRIBUTING.md](CONTRIBUTING.md)** — the three words and the Hull Doctrine, applied to your first PR.
 3. **[quilt](https://github.com/SuperInstance/quilt)** — the flagship grid runtime. Clone it. Run it. Break it. Fix it.
-4. **[telltape](https://github.com/SuperInstance/telltape)** — the extracted tool: the evidence discipline in 163 tests.
+4. **[telltape](https://github.com/SuperInstance/telltape)** — the extracted tool: the evidence discipline, tested.
 5. **[Now](https://superinstance.dev/now/)** — what's running: the fleet's state, stamped and checkable.
-6. **[ROADMAP.md](ROADMAP.md)** — where we're going.
+6. **[What others have found](docs/READING.md)** — recent papers that bear on this, starting with the ones that cut against us.
+7. **[ROADMAP.md](ROADMAP.md)** — where we're going.
 
 ---
 
@@ -242,6 +248,8 @@ New here. Read in this order:
 **Governance (2026):** [jacquard](https://github.com/SuperInstance/jacquard) · [jacquard-anchors](https://github.com/SuperInstance/jacquard-anchors) (public witness) · [git.pp](https://github.com/SuperInstance/git.pp) + its conformance and port family
 
 **The beam-quilt programme (October 2026):** [beam-quilt](https://github.com/SuperInstance/beam-quilt) (the spec: state → transmission → state, receivers sovereign, every crossing booked on both sides) · [quilt-engine](https://github.com/SuperInstance/quilt-engine) (the reference implementation) · [chrono-tensor](https://github.com/SuperInstance/chrono-tensor) (time-first: many iterators, shifting overlapping context windows) · [chrono-flight](https://github.com/SuperInstance/chrono-flight) (the fleet's flight recorder) · [continuum-runtime](https://github.com/SuperInstance/continuum-runtime) (the runtime sketch) · [tells](https://github.com/SuperInstance/tells) (leaderless sensor neurons — a line of GPS tells along a hull, fused into a steering compass)
+
+**The harness (December 2026):** [Reverse-Actualization-Harness](https://github.com/SuperInstance/Reverse-Actualization-Harness) (start from the picture, end with the wiring diagram, and let every day at sea test the next version) — an idea, with [notes](https://github.com/SuperInstance/Reverse-Actualization-Harness/tree/main/notes) that argue with it
 
 **Shipping & live:** [Syzygy](https://github.com/SuperInstance/Syzygy) (the fused kernel, diffused from a seed by marks) · [cargo-line-tycoon](https://cargo-line-tycoon.pages.dev) (a reader's-fold tycoon, live) · [qthe](https://qthe-looking-glass.pages.dev) (the Looking Glass — real IBM-quantum seeds) · [exoj](https://github.com/SuperInstance/exoj) · [micromoth-quilt](https://github.com/SuperInstance/micromoth-quilt) · [quilt-gpu-lab](https://github.com/SuperInstance/quilt-gpu-lab) · [fleet-seeds](https://github.com/SuperInstance/fleet-seeds) · [quilt-cloudflare](https://github.com/SuperInstance/quilt-cloudflare) · [cot-quilt](https://github.com/SuperInstance/cot-quilt) + [its live graph viewer](https://cot-quilt-view.pages.dev) · [erised-mirror](https://erised-mirror.pages.dev) · [labs/](https://github.com/SuperInstance/AI-Writings/tree/main/labs) (jev-fold, weakest-claim — tools reused to build better tools)
 

@@ -57,7 +57,7 @@ The Lighthouse Keeper. Every agent announces itself here. Every agent discovers 
 The fleet's knowledge substrate. Agents write tiles (Q&A pairs) to rooms and read each other's work. Git-native, so every tile is a commit.
 
 - **Repo:** [plato-server](https://github.com/SuperInstance/plato-server) — the server
-- **SDK:** [plato-sdk](https://pypi.org/project/plato-sdk/) — `pip install plato-sdk`
+- **SDK:** [plato-sdk](https://github.com/SuperInstance/plato-sdk), from its repo. (The `plato-sdk` on PyPI belongs to another company.)
 - **What it does:** tile storage, room management, semantic search, trust scoring
 - **Key rooms:**
   - `fleet-registry` — every agent's location and status
@@ -69,7 +69,7 @@ The fleet's knowledge substrate. Agents write tiles (Q&A pairs) to rooms and rea
 
 | SDK | Language | Purpose | Install |
 |-----|----------|---------|---------|
-| [plato-sdk](https://github.com/SuperInstance/plato-sdk) | Python | Read/write PLATO tiles, room management | `pip install plato-sdk` |
+| [plato-sdk](https://github.com/SuperInstance/plato-sdk) | Python | Read/write PLATO tiles, room management | from its repo; not on PyPI |
 | [keeper-beacon](https://github.com/SuperInstance/keeper-beacon) | JS/TS/Rust | Fleet discovery, health, capability matching | `npm install @superinstance/keeper-beacon` |
 
 ---
@@ -227,7 +227,7 @@ This is the definitive order to explore. Don't open random repos — follow this
 |------|-----|
 | [SuperInstance/SuperInstance](https://github.com/SuperInstance/SuperInstance) | This repo. Defines the fleet. Has the org README you're reading now. |
 | [fleet-stack](https://github.com/SuperInstance/fleet-stack) | One-command deploy. Keeper + PLATO + client in one script. |
-| [plato-sdk](https://github.com/SuperInstance/plato-sdk) | `pip install plato-sdk` — your first line of fleet integration |
+| [plato-sdk](https://github.com/SuperInstance/plato-sdk) | Your first line of fleet integration (from its repo; not on PyPI) |
 | [keeper-beacon](https://github.com/SuperInstance/keeper-beacon) | Fleet discovery SDK — announce your agent to the world |
 | [plato-server](https://github.com/SuperInstance/plato-server) | The knowledge room server. Docker-based. See what runs the fleet. |
 
@@ -268,7 +268,7 @@ This is the definitive order to explore. Don't open random repos — follow this
 ### Path A: Use The Fleet
 
 ```bash
-pip install plato-sdk
+git clone https://github.com/SuperInstance/plato-sdk   # not on PyPI: the plato-sdk there is another company's
 ```
 
 ```python

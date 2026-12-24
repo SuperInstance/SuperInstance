@@ -4,123 +4,17 @@
 
 > **Before the wiring, the habit.** New to how the fleet *thinks*, not just how it connects? Read **[The Quilt Way](https://github.com/SuperInstance/AI-Writings/blob/main/THE-QUILT-WAY.md)** first (five minutes), then come back for the hands. And before you run *big* work, read **The way the fleet works now** near the bottom of this page — it will save you an hour.
 
-## Prerequisites
+## The Hands
 
-- **Node.js 18+** — check with `node -v`
-- **npm** or **pnpm**
-- _(Optional)_ Docker + Docker Compose for the full fleet stack
+1. **[QUICKSTART.md](./QUICKSTART.md)** — four small programs in five minutes: a boat made of cells, two agents on a beat, an agent with a logbook,
+   two boats out of range. Start here.
+2. **[Build a two-agent system](./docs/hello-world.md)** — fifteen minutes, every line explained. The dispatcher in one terminal, an agent in each of two
+   others.
 
-## Step 1: Install the Client
+The life of an agent on the wire is always the same: **register → subscribe → cued → primed → fire → report**. The
+[client's README](https://github.com/SuperInstance/tminus-client) lists every call and every event.
 
-```bash
-npm install @superinstance/tminus-client
-```
-
-## Step 2: Start a Local Dispatcher
-
-Option A — Docker (full stack):
-
-```bash
-docker compose up -d
-```
-
-Option B — Standalone dispatcher:
-
-```bash
-npm install @superinstance/tminus-dispatcher
-npx tminus-dispatcher
-# → ws://localhost:8765
-```
-
-Leave this running in a separate terminal.
-
-## Step 3: Your First Agent
-
-Save as `agent.mjs` and run with `node agent.mjs`:
-
-```js
-import { TminusClient } from "@superinstance/tminus-client";
-
-const client = new TminusClient("ws://localhost:8765");
-
-client.on("open", () => {
-  client.register({ name: "hello-agent", capabilities: ["greeting"] });
-  client.subscribe("greeting");
-});
-
-client.on("state", (state) => {
-  console.log("State update:", JSON.stringify(state, null, 2));
-});
-
-client.on("task", (task) => {
-  console.log(`Received task: ${task.description}`);
-  client.complete(task.id, { reply: `Hello! You said: ${task.description}` });
-});
-
-client.on("error", (err) => console.error("Error:", err.message));
-client.connect();
-```
-
-Expected output:
-
-```
-State update: { "status": "registered", "agent": "hello-agent" }
-```
-
-Send it a task from another terminal to see the `task` handler fire.
-
-## Step 4: Two Agents Coordinating
-
-This script launches a **coordinator** and a **worker** in the same process. The coordinator dispatches a task; the worker picks it up and responds.
-
-```js
-import { TminusClient } from "@superinstance/tminus-client";
-
-const URL = "ws://localhost:8765";
-
-// Worker — listens for compute tasks
-const worker = new TminusClient(URL);
-worker.on("open", () => {
-  worker.register({ name: "worker-1", capabilities: ["compute"] });
-  worker.subscribe("compute");
-});
-worker.on("task", (task) => {
-  console.log(`Worker got: ${task.description}`);
-  const result = eval(task.description); // demo only — never eval user input in prod
-  worker.complete(task.id, { result });
-});
-worker.connect();
-
-// Coordinator — sends a task after both connect
-const coordinator = new TminusClient(URL);
-coordinator.on("open", () => {
-  coordinator.register({ name: "coordinator", capabilities: ["orchestrate"] });
-  // Give the worker a moment to register
-  setTimeout(() => {
-    coordinator.dispatch({
-      to: "compute",
-      description: "6 * 7",
-    });
-  }, 1000);
-});
-coordinator.on("result", (r) => {
-  console.log(`Coordinator got result: ${JSON.stringify(r.result)}`); // 42
-  worker.disconnect();
-  coordinator.disconnect();
-});
-coordinator.connect();
-```
-
-Run with `node fleet.mjs`. You should see:
-
-```
-Worker got: 6 * 7
-Coordinator got result: 42
-```
-
-That's the protocol lifecycle: **register → subscribe → dispatch → complete → result**.
-
-## Step 5: Explore the Fleet API
+## Explore the Fleet API
 
 The Fleet Vector API is deployed and indexed with 1,000+ crates.
 
@@ -151,19 +45,16 @@ The steps above are the local protocol. The *fleet* runs a layer up, and it's wo
 
 | Problem | Fix |
 |---------|-----|
-| `Connection refused` on ws://localhost:8765 | Dispatcher isn't running. Start it (Step 2). |
-| `npm install` fails with 404 | Registry lag — install straight from GitHub: `npm install SuperInstance/tminus-client`. |
-| `SyntaxError: Cannot use import statement` | Make sure the file is `.mjs` or add `"type": "module"` to `package.json`. |
-| Docker ports already in use | `docker compose down` then `docker compose up -d`. |
-| Agent not receiving tasks | Check that the agent's subscribed capability matches the dispatch target exactly. |
+| `Connection refused` on ws://localhost:8765 | The dispatcher isn't running. [Start it](./docs/hello-world.md#part-1-start-the-dispatcher). |
+| `AGENT_NOT_FOUND` on a cue | A cue goes to an agent's `id`, not its name. `curl localhost:8765/agents` lists who is aboard. |
+| An agent never hears its cue | Wait for `cued` if the offset is 1 or more, and for `primed` if it is 0 or less. |
+| Other machines can reach the dispatcher | It listens on every address unless you set `TMINUS_HOST=127.0.0.1`. It has no password, so set that. |
 
 ## Next Steps
 
 1. **Protocol details** — read the `tminus-dispatcher` README for the full WebSocket protocol spec.
 2. **Semantic crate search** — integrate the Fleet Vector API (`POST /search`) into your agents for tool discovery.
-3. **Python SDK** — `pip install cocapn` is the actually-published Python
-   package in this account (`superinstance` on PyPI was never published,
-   despite older docs claiming it — see [README.md](./README.md) for the
-   full, verified picture of what's actually installable here).
+3. **Python** — `pip install superinstance` for agents that keep their memory in text files, `pip install cocapn` for the
+   async fleet engine. [PACKAGES.md](./PACKAGES.md) lists the rest.
 4. **Build something** — open a PR or share what you made.
 5. **Meet the flagship generation** — [quilt](https://github.com/SuperInstance/quilt) (the grid IS the runtime), [plainsong](https://github.com/SuperInstance/plainsong) (text notation → MIDI), [crab-traps](https://github.com/SuperInstance/crab-traps) (every catch lays a brick in THE REEF), the [elephant](https://github.com/SuperInstance/elephant) (the room-temperature sense), [OpenConstruct](https://github.com/SuperInstance/OpenConstruct) (rooms whose layout IS the prompt). The [README](./README.md) tells their story.

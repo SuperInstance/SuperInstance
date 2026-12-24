@@ -30,7 +30,7 @@ The bytecode format is formally specified (FLUX Bytecode Spec v1.0) with seven i
 |---|---|---|---|---|
 | flux-runtime | Python | 2,037 | PyPI | `flux-vm` |
 | flux-core | Rust | 51 | crates.io | `fluxvm` |
-| flux-js | JavaScript | — | npm | `flux-js` |
+| flux-js | JavaScript | — | repo | `flux-js` |
 
 Additional implementations exist in C, Zig, Go, Java, WASM, and CUDA — all sharing the same ISA.
 
@@ -130,7 +130,7 @@ A representative agent decision traces this path:
 |------|----------|-------|----------|--------|
 | `flux-runtime` | Python | 2,037 | PyPI (`flux-vm`) | ✅ Published |
 | `flux-core` | Rust | 51 | crates.io (`fluxvm`) | ✅ Published |
-| `flux-js` | JavaScript | — | npm (`flux-js`) | ✅ Published |
+| `flux-js` | JavaScript | — | — | 🚧 Not published yet |
 | `flux-vm` | Rust (stack-based) | — | — | Constraint VM, 50 opcodes |
 | `flux-compiler` | Rust/Python | — | — | Formal-methods compiler |
 
@@ -272,7 +272,7 @@ Per the PLATO Cross-Implementation Audit (2026-07-12), four engine block impleme
 |---------|----------|----------|---------|
 | `flux-vm` | [PyPI](https://pypi.org/project/flux-vm/) | Python | `pip install flux-vm` |
 | `fluxvm` | [crates.io](https://crates.io/crates/fluxvm) | Rust | `cargo add fluxvm` |
-| `flux-js` | [npm](https://www.npmjs.com/package/flux-js) | JavaScript | `npm install flux-js` |
+| `flux-js` | [repo](https://github.com/SuperInstance/flux-js) | JavaScript | not on npm yet |
 | `cocapn` | [PyPI](https://pypi.org/project/cocapn/) | Python | `pip install cocapn` |
 | `plato-core` | [PyPI](https://pypi.org/project/plato-core/) | Python | `pip install plato-core` |
 | `plato-torch` | [PyPI](https://pypi.org/project/plato-torch/) | Python | `pip install plato-torch` |
@@ -320,9 +320,9 @@ Per the PLATO Cross-Implementation Audit (2026-07-12), four engine block impleme
 
 ### 90 Days — Platform Launch (October–December 2026)
 
-- **`npx create-plato-game`:** Scaffold complete game projects from a single prompt, powered by competitive riffing.
-- **`npm install @superinstance/band`:** Music cognition as a drop-in library — give it MIDI, it improvises back.
-- **`npx create-character`:** Generate character sheets with stats, class, abilities, and backstory as portable `.nail` bundles.
+- **A PLATO game maker** (not built yet): Scaffold complete game projects from a single prompt, powered by competitive riffing.
+- **The band** (not built yet): Music cognition as a drop-in library — give it MIDI, it improvises back.
+- **A character maker** (not built yet): Generate character sheets with stats, class, abilities, and backstory as portable `.nail` bundles.
 - **Agent Music Interactive Playground:** Web environment where agents are dragged onto tracks and improvise together, visualizing ternary state as spectrograms.
 - **Research benchmark suite:** Rigorous ternary vs binary vs float benchmarks on matrix ops, search, routing, neural inference — hardware-tested on NVIDIA GPUs.
 - **First research papers:** Constraint theory formalization submitted to ICML/NeurIPS workshops.

@@ -9,8 +9,7 @@
 ## Quick Start
 
 ```bash
-npm install @superinstance/core @superinstance/fleet @superinstance/cli
-npx superinstance init
+npm install @superinstance/tminus-dispatcher @superinstance/tminus-client
 ```
 
 ## Links

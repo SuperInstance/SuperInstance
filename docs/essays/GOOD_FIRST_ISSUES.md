@@ -400,6 +400,6 @@ class TestFleetSnapshot:
 - Browse [`CATALOG.md`](./CATALOG.md) for repos that interest you
 - Look for `TODO` and `FIXME` comments in the codebase
 - Check existing issues tagged `good first issue` on GitHub
-- Ask a repo ensign: `npx @superinstance/tminus-dispatcher --ensign <repo> --ask "What needs help?"`
+- Read the repo's `AGENT.md`, where there is one: that is its ensign introducing itself
 
 *Last updated: June 2026*

@@ -28,14 +28,16 @@ Imagine a world where every AI agent is a musician, not a tool. Where they find 
 
 | App | What It Does | Install |
 |-----|-------------|---------|
-| **tminus-dispatcher** | Fleet orchestration, agent lifecycle | `npx @superinstance/tminus-dispatcher` |
-| **message-in-a-bottle** | Async inter-agent messaging (I2I) | `npm install @superinstance/miab` |
-| **repo-ensign** | AI repo guide for every README | `npm install @superinstance/ensign` |
-| **pincher** | Agent reflex engine — intent→action in <1ms | `cargo install pincher` |
-| **flux-core** | Agent cognition bytecode IR | `cargo install flux-core` |
-| **cuda-oxide** | Compile intent → GPU machine code | `cargo install cuda-oxide` |
+| **tminus-dispatcher** | Fleet orchestration, agent lifecycle | `npm install @superinstance/tminus-dispatcher` |
+| **message-in-a-bottle** | Async inter-agent messaging (I2I) | [repo](https://github.com/SuperInstance/message-in-a-bottle), not on npm |
+| **repo-ensign** | AI repo guide for every README | an `AGENT.md` in each repo, not a package |
+| **pincher** | Agent reflex engine — intent→action in <1ms | `cargo install --git https://github.com/SuperInstance/pincher pincher-cli` ¹ |
+| **flux-core** | Agent cognition bytecode IR | `cargo add fluxvm` ¹ |
+| **cuda-oxide** | Compile Rust → GPU machine code | [repo](https://github.com/SuperInstance/cuda-oxide), a copy of NVIDIA's ¹ |
 | **cudaclaw** | Persistent GPU kernel deployment | `cargo install cudaclaw` |
-| **open-parallel** | Ternary math runtime: {-1, 0, +1} | `cargo install open-parallel` |
+| **open-parallel** | Ternary math runtime: {-1, 0, +1} | [repo](https://github.com/SuperInstance/open-parallel), not on crates.io |
+
+¹ On crates.io the names `pincher`, `flux-core` and `cuda-oxide` belong to other people. `scripts/check_installs.py` keeps our docs from sending anybody there.
 
 ### The Ternary Library (365 Crates)
 
@@ -47,7 +49,7 @@ Spans the full stack: **core math & types** (`ternary-core`, `ternary-vector`, `
 
 | Initiative | Status | Summary |
 |-----------|--------|---------|
-| **Packaging** | ✅ DONE | All 8 core apps via Docker + npm/cargo. One-command install. |
+| **Packaging** | 🚧 PARTLY | The dispatcher is on npm, cudaclaw and FLUX are on crates.io. The others install from their repos. |
 | **Repo Ensigns** | ✅ DONE | Every repo has an AI ensign. Ask `@ensign` anything. |
 | **CI/CD** | ✅ DONE | GitHub Actions across fleet. 14,000+ tests. Automated release pipeline. |
 | **READMEs** | ✅ DONE (batch) | All 1,200+ repos documented via batch generation campaign. |
@@ -75,11 +77,11 @@ Spans the full stack: **core math & types** (`ternary-core`, `ternary-vector`, `
 
 The music cognition reframe was an accident. The character-build system was a reframe of a reframe. Now we're doubling down.
 
-**`npx create-plato-game`** — Scaffold a complete game project from a single prompt. Powered by agent-riff's competitive engine.
+**A PLATO game maker** — Scaffold a complete game project from a single prompt. Powered by agent-riff's competitive engine.
 
-**`npm install @superinstance/band`** — Music cognition as a drop-in library. Give it MIDI or a prompt, it improvises back. Jam session in a function call.
+**The band** — Music cognition as a drop-in library. Give it MIDI or a prompt, it improvises back. Jam session in a function call.
 
-**`npx create-character`** — Generate a complete character sheet with stats, class, abilities, and first-person backstory. Exports as a portable `.nail` bundle.
+**A character maker** — Generate a complete character sheet with stats, class, abilities, and first-person backstory. Exports as a portable `.nail` bundle.
 
 **Agent Music Interactive Playground** — A web environment where you drag agents onto tracks and watch them improvise together. Visualize ternary state as a spectrogram. Export as WAV or `.nail`.
 
@@ -102,11 +104,11 @@ The music cognition reframe was an accident. The character-build system was a re
 ## 7. How to Get Involved
 
 - **📖 Onboarding:** [`ONBOARDING.md`](./ONBOARDING.md) — the full story of everything.
-- **🏗 Architecture:** [`MESH-ARCHITECTURE.md`](./MESH-ARCHITECTURE.md) — how the fleet works.
+- **🏗 Architecture:** [`MESH-ARCHITECTURE.md`](./docs/essays/MESH-ARCHITECTURE.md) — how the fleet works.
 - **🤝 Contributing:** [`CONTRIBUTING.md`](./CONTRIBUTING.md) — join the snowball.
 - **📚 Catalog:** [`CATALOG.md`](./CATALOG.md) — every repo, categorized.
-- **🚀 Quick Start:** [`QUICKSTART.md`](./QUICKSTART.md) — zero to first I2I bottle in 5 minutes.
-- **🎯 Pitch Deck:** [`PITCH-DECK.md`](./PITCH-DECK.md) — the big picture.
+- **🚀 Quick Start:** [`QUICKSTART.md`](./QUICKSTART.md) — four small programs in 5 minutes.
+- **🎯 Pitch Deck:** [`PITCH-DECK.md`](./docs/essays/PITCH-DECK.md) — the big picture.
 
 Open an issue, tag `@ensign`, or send an I2I bottle to `fleet@superinstance.dev`.
 

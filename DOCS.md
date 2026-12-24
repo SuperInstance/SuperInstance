@@ -24,14 +24,14 @@ This is the central documentation index for the SuperInstance ecosystem. Every l
 | Resource | Link |
 |----------|------|
 | **Start Here — Onboarding** | [ONBOARDING.md](./ONBOARDING.md) |
-| **The Fleet, Right Now — a welcome** | [THE-FLEET-NOW.md](./THE-FLEET-NOW.md) |
+| **The Fleet, Right Now — a welcome** | [THE-FLEET-NOW.md](./docs/essays/THE-FLEET-NOW.md) |
 | **Quickstart Guide** | [QUICKSTART.md](./QUICKSTART.md) |
-| **Architecture Overview** | [ARCHITECTURE.md](./ARCHITECTURE.md) |
+| **Architecture Overview** | [ARCHITECTURE.md](./docs/essays/ARCHITECTURE.md) |
 | **Roadmap** | [ROADMAP.md](./ROADMAP.md) |
 | **Contributing** | [CONTRIBUTING.md](./CONTRIBUTING.md) |
-| **Pitch Deck** | [PITCH-DECK.md](./PITCH-DECK.md) |
-| **Killer Apps** | [KILLER-APPS.md](./KILLER-APPS.md) |
-| **Mesh Architecture** | [MESH-ARCHITECTURE.md](./MESH-ARCHITECTURE.md) |
+| **Pitch Deck** | [PITCH-DECK.md](./docs/essays/PITCH-DECK.md) |
+| **Killer Apps** | [KILLER-APPS.md](./docs/essays/KILLER-APPS.md) |
+| **Mesh Architecture** | [MESH-ARCHITECTURE.md](./docs/essays/MESH-ARCHITECTURE.md) |
 | **Organization Profile** | [SuperInstance/.github](https://github.com/SuperInstance/.github) |
 
 ### Starter Projects
@@ -79,7 +79,7 @@ flowchart LR
 
 | Language | Repo | Docs Page | Install |
 |----------|------|-----------|---------|
-| **Python** (reference) | [flux-runtime](https://github.com/SuperInstance/flux-runtime) | [PyPI](https://pypi.org/project/flux-runtime/) | `pip install flux-runtime` |
+| **Python** (reference) | [flux-runtime](https://github.com/SuperInstance/flux-runtime) | [PyPI](https://pypi.org/project/flux-vm/) | `pip install flux-vm` |
 | **Rust** (crates.io) | [flux-core](https://github.com/SuperInstance/flux-core) | [crates.io](https://crates.io/crates/fluxvm) | `cargo add fluxvm` |
 | **JavaScript** (npm) | [flux-js](https://github.com/SuperInstance/flux-js) | [📖 Docs](https://superinstance.github.io/flux-js/) | repo only — not yet on npm |
 | **Unified Rust** | [flux](https://github.com/SuperInstance/flux) | — | SSA IR, polyglot parser, A2A protocol |
@@ -300,14 +300,14 @@ See [PACKAGES.md](./PACKAGES.md) for the complete catalog of 500+ repositories o
 - [INDEX.md](./INDEX.md) — Top-level repo index
 - [CATALOG.md](./CATALOG.md) — Component catalog
 - [VECTOR-INDEX.md](./VECTOR-INDEX.md) — Semantic vector index
-- [GOOD_FIRST_ISSUES.md](./GOOD_FIRST_ISSUES.md) — Good first issues for contributors
+- [GOOD_FIRST_ISSUES.md](./docs/essays/GOOD_FIRST_ISSUES.md) — Good first issues for contributors
 
 ---
 
 ## Additional Resources
 
 - [Character Sheet: IS_DOT_NAIL](https://github.com/SuperInstance/AI-Writings/blob/main/essays/CHARACTER_SHEET_IS_DOT_NAIL.md)
-- [Publishing Guide](./PUBLISHING.md)
+- [Publishing Guide](./docs/essays/PUBLISHING.md)
 - [Security Policy](./SECURITY.md)
 - [Code of Conduct](https://github.com/SuperInstance/.github)
 

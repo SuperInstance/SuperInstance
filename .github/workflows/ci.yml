@@ -5,55 +5,53 @@ on:
     branches: [main]
   pull_request:
     branches: [main]
+  schedule:
+    - cron: "17 13 * * 1" # A published package can break, or a name change hands, without a commit here.
+
+permissions:
+  contents: read
 
 jobs:
-  build-and-test:
+  installs:
+    name: Every install command is ours
     runs-on: ubuntu-latest
-
     steps:
-      - name: Checkout
-        uses: actions/checkout@v4
-
-      - name: Setup Node.js 24
-        uses: actions/setup-node@v4
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
         with:
-          node-version: 24
+          python-version: "3.12"
+      - run: python scripts/check_installs.py --online
 
-      - name: Install dependencies
-        run: npm install @superinstance/tminus-client @superinstance/tminus-dispatcher
+  quickstart:
+    name: The quickstart, as a reader runs it
+    runs-on: ubuntu-latest
+    defaults:
+      run:
+        working-directory: examples/quickstart
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 22
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - run: npm install
+      - run: npm test
+      - run: pip install superinstance git+https://github.com/SuperInstance/SmartCRDT
+      - run: python logbook.py
+      - run: python two_boats.py
 
-      - name: Smoke test packages
-        run: |
-          node -e "
-            const fs = require('fs');
-            const path = require('path');
-            // tminus-client: safe to import (pure CJS module).
-            const client = require('@superinstance/tminus-client');
-            if (!client || Object.keys(client).length === 0) throw new Error('tminus-client exports nothing');
-            console.log('✅ tminus-client exports:', Object.keys(client).join(', '));
-            // tminus-dispatcher: importing it BOOTS A WS SERVER (top-level side effect),
-            // and it is not CJS-requireable (exports nothing via require). Smoke = install integrity.
-            for (const name of ['@superinstance/tminus-client', '@superinstance/tminus-dispatcher']) {
-              const pj = path.join('node_modules', name, 'package.json');
-              const pkg = JSON.parse(fs.readFileSync(pj, 'utf8'));
-              if (!pkg.name || !pkg.version) throw new Error(name + ': package.json missing name/version');
-              console.log('✅ ' + name + '@' + pkg.version + ' installed (entry: ' + (pkg.main || 'exports-map') + ')');
-            }
-          "
-            const client = require('@superinstance/tminus-client');
-            const dispatcher = require('@superinstance/tminus-dispatcher');
-            if (!client || Object.keys(client).length === 0) throw new Error('tminus-client exports nothing');
-            if (!dispatcher || Object.keys(dispatcher).length === 0) throw new Error('tminus-dispatcher exports nothing');
-            console.log('✅ Smoke test passed — both packages export valid modules');
-          "
-
-      - name: Run repo tests
-        if: ${{ hashFiles('package.json') != '' }}
-        run: |
-          pkg_test=$(node -e "const p=require('./package.json'); process.stdout.write(p.scripts && p.scripts.test ? 'yes' : 'no')")
-          if [ "$pkg_test" = "yes" ]; then
-            npm install
-            npm test
-          else
-            echo "No test script found in package.json — skipping"
-          fi
+  sdk:
+    name: Python SDK
+    runs-on: ubuntu-latest
+    strategy:
+      matrix:
+        python: ["3.10", "3.13"]
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: ${{ matrix.python }}
+      - run: pip install -e '.[dev]'
+      - run: pytest -q
