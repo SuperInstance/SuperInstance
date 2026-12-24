@@ -1,6 +1,6 @@
 # Concept Index
 
-**Generated:** 2026-12-23 12:05 UTC
+**Generated:** 2026-12-24 08:49 UTC
 
 Fleet concepts organized by topic. Each concept links to the repos that implement it.
 
@@ -2754,6 +2754,7 @@ Fleet concepts organized by topic. Each concept links to the repos that implemen
 - [plato-voice](https://github.com/SuperInstance/plato-voice)
 - [plato-workflow](https://github.com/SuperInstance/plato-workflow)
 - [platoclaw](https://github.com/SuperInstance/platoclaw)
+- [platos-engine-mcp](https://github.com/SuperInstance/platos-engine-mcp)
 - [platos_engine](https://github.com/SuperInstance/platos_engine)
 - [playerlog-agent](https://github.com/SuperInstance/playerlog-agent)
 - [plugin-dashboard](https://github.com/SuperInstance/plugin-dashboard)
@@ -3666,6 +3667,8 @@ Fleet concepts organized by topic. Each concept links to the repos that implemen
 - [platoclaw](https://github.com/SuperInstance/platoclaw)
 - [platonic-creative-suite](https://github.com/SuperInstance/platonic-creative-suite)
 - [platonic-randomness](https://github.com/SuperInstance/platonic-randomness)
+- [platos-engine-http](https://github.com/SuperInstance/platos-engine-http)
+- [platos-engine-mcp](https://github.com/SuperInstance/platos-engine-mcp)
 - [platos-shell](https://github.com/SuperInstance/platos-shell)
 - [platos-shell-ide](https://github.com/SuperInstance/platos-shell-ide)
 - [platos_engine](https://github.com/SuperInstance/platos_engine)
@@ -3768,12 +3771,14 @@ Fleet concepts organized by topic. Each concept links to the repos that implemen
 - [polyvocoder-bindings](https://github.com/SuperInstance/polyvocoder-bindings)
 - [polyvocoder-sql](https://github.com/SuperInstance/polyvocoder-sql)
 - [quf-vhdl](https://github.com/SuperInstance/quf-vhdl)
+- [quilt-adapters](https://github.com/SuperInstance/quilt-adapters)
 - [quilt-c](https://github.com/SuperInstance/quilt-c)
 - [quilt-canary](https://github.com/SuperInstance/quilt-canary)
 - [quilt-canary-port](https://github.com/SuperInstance/quilt-canary-port)
 - [quilt-chapel](https://github.com/SuperInstance/quilt-chapel)
 - [quilt-claude-charts](https://github.com/SuperInstance/quilt-claude-charts)
 - [quilt-cobol](https://github.com/SuperInstance/quilt-cobol)
+- [quilt-core](https://github.com/SuperInstance/quilt-core)
 - [quilt-cpp](https://github.com/SuperInstance/quilt-cpp)
 - [quilt-csharp](https://github.com/SuperInstance/quilt-csharp)
 - [quilt-edge-arch](https://github.com/SuperInstance/quilt-edge-arch)
@@ -3783,11 +3788,13 @@ Fleet concepts organized by topic. Each concept links to the repos that implemen
 - [quilt-haskell](https://github.com/SuperInstance/quilt-haskell)
 - [quilt-j](https://github.com/SuperInstance/quilt-j)
 - [quilt-julia](https://github.com/SuperInstance/quilt-julia)
+- [quilt-link](https://github.com/SuperInstance/quilt-link)
 - [quilt-linker](https://github.com/SuperInstance/quilt-linker)
 - [quilt-lua](https://github.com/SuperInstance/quilt-lua)
 - [quilt-metal](https://github.com/SuperInstance/quilt-metal)
 - [quilt-mojo](https://github.com/SuperInstance/quilt-mojo)
 - [quilt-opt](https://github.com/SuperInstance/quilt-opt)
+- [quilt-opt-rust](https://github.com/SuperInstance/quilt-opt-rust)
 - [quilt-polyformalism-dsl](https://github.com/SuperInstance/quilt-polyformalism-dsl)
 - [quilt-pydantic-ai](https://github.com/SuperInstance/quilt-pydantic-ai)
 - [quilt-quantum-canary](https://github.com/SuperInstance/quilt-quantum-canary)
@@ -3823,6 +3830,7 @@ Fleet concepts organized by topic. Each concept links to the repos that implemen
 - [snap-lut](https://github.com/SuperInstance/snap-lut)
 - [superinstance-ffi](https://github.com/SuperInstance/superinstance-ffi)
 - [ternary-spatial](https://github.com/SuperInstance/ternary-spatial)
+- [triple-snap](https://github.com/SuperInstance/triple-snap)
 - [validation-bits](https://github.com/SuperInstance/validation-bits)
 
 ## Registry
@@ -3948,6 +3956,7 @@ Fleet concepts organized by topic. Each concept links to the repos that implemen
 - [ternary-reassembly](https://github.com/SuperInstance/ternary-reassembly)
 - [topological-flow](https://github.com/SuperInstance/topological-flow)
 - [training-throttle](https://github.com/SuperInstance/training-throttle)
+- [training-throttle-rust](https://github.com/SuperInstance/training-throttle-rust)
 
 ## Uncategorized
 
@@ -4035,6 +4044,7 @@ Fleet concepts organized by topic. Each concept links to the repos that implemen
 - [RTSnavigator](https://github.com/SuperInstance/RTSnavigator)
 - [Real-Time-Collaboration](https://github.com/SuperInstance/Real-Time-Collaboration)
 - [RealLog](https://github.com/SuperInstance/RealLog)
+- [Reverse-Actualization-Harness](https://github.com/SuperInstance/Reverse-Actualization-Harness)
 - [Sandbox-Lifecycle-Manager](https://github.com/SuperInstance/Sandbox-Lifecycle-Manager)
 - [Scrapcraft](https://github.com/SuperInstance/Scrapcraft)
 - [StarBench](https://github.com/SuperInstance/StarBench)
@@ -5295,6 +5305,7 @@ Fleet concepts organized by topic. Each concept links to the repos that implemen
 - [night-wheel](https://github.com/SuperInstance/night-wheel)
 - [nightlog-ai](https://github.com/SuperInstance/nightlog-ai)
 - [nmea-bridge](https://github.com/SuperInstance/nmea-bridge)
+- [nmea-journal](https://github.com/SuperInstance/nmea-journal)
 - [nmea-quilt-cell](https://github.com/SuperInstance/nmea-quilt-cell)
 - [noise-gen-rs](https://github.com/SuperInstance/noise-gen-rs)
 - [normal-form](https://github.com/SuperInstance/normal-form)
@@ -5383,6 +5394,8 @@ Fleet concepts organized by topic. Each concept links to the repos that implemen
 - [personlog-ai](https://github.com/SuperInstance/personlog-ai)
 - [petlog-ai](https://github.com/SuperInstance/petlog-ai)
 - [phase-five-research](https://github.com/SuperInstance/phase-five-research)
+- [phi-address](https://github.com/SuperInstance/phi-address)
+- [phi-lattice](https://github.com/SuperInstance/phi-lattice)
 - [pid-control](https://github.com/SuperInstance/pid-control)
 - [pie-minimax](https://github.com/SuperInstance/pie-minimax)
 - [pincher](https://github.com/SuperInstance/pincher)
@@ -5435,6 +5448,7 @@ Fleet concepts organized by topic. Each concept links to the repos that implemen
 - [q16-trajectories](https://github.com/SuperInstance/q16-trajectories)
 - [qdrant](https://github.com/SuperInstance/qdrant)
 - [qoder-action](https://github.com/SuperInstance/qoder-action)
+- [qprobe-rust](https://github.com/SuperInstance/qprobe-rust)
 - [qthe-codec](https://github.com/SuperInstance/qthe-codec)
 - [qthe-verify](https://github.com/SuperInstance/qthe-verify)
 - [quantum-audio-honesty](https://github.com/SuperInstance/quantum-audio-honesty)
@@ -5495,6 +5509,7 @@ Fleet concepts organized by topic. Each concept links to the repos that implemen
 - [quilt-cowboy-jev](https://github.com/SuperInstance/quilt-cowboy-jev)
 - [quilt-crabbox](https://github.com/SuperInstance/quilt-crabbox)
 - [quilt-crew-handbook](https://github.com/SuperInstance/quilt-crew-handbook)
+- [quilt-cycle](https://github.com/SuperInstance/quilt-cycle)
 - [quilt-deck](https://github.com/SuperInstance/quilt-deck)
 - [quilt-doctor](https://github.com/SuperInstance/quilt-doctor)
 - [quilt-dpcpp](https://github.com/SuperInstance/quilt-dpcpp)
@@ -5584,6 +5599,7 @@ Fleet concepts organized by topic. Each concept links to the repos that implemen
 - [quilt-softjoints](https://github.com/SuperInstance/quilt-softjoints)
 - [quilt-spreadsheet-inference](https://github.com/SuperInstance/quilt-spreadsheet-inference)
 - [quilt-state](https://github.com/SuperInstance/quilt-state)
+- [quilt-state-rust](https://github.com/SuperInstance/quilt-state-rust)
 - [quilt-status](https://github.com/SuperInstance/quilt-status)
 - [quilt-stone](https://github.com/SuperInstance/quilt-stone)
 - [quilt-storefront](https://github.com/SuperInstance/quilt-storefront)
@@ -5601,6 +5617,7 @@ Fleet concepts organized by topic. Each concept links to the repos that implemen
 - [quilt-trace](https://github.com/SuperInstance/quilt-trace)
 - [quilt-tracker](https://github.com/SuperInstance/quilt-tracker)
 - [quilt-tui](https://github.com/SuperInstance/quilt-tui)
+- [quilt-types-rust](https://github.com/SuperInstance/quilt-types-rust)
 - [quilt-vault](https://github.com/SuperInstance/quilt-vault)
 - [quilt-velato](https://github.com/SuperInstance/quilt-velato)
 - [quilt-verilog](https://github.com/SuperInstance/quilt-verilog)
@@ -5935,6 +5952,7 @@ Fleet concepts organized by topic. Each concept links to the repos that implemen
 - [superinstance-hdc-core](https://github.com/SuperInstance/superinstance-hdc-core)
 - [superinstance-lab](https://github.com/SuperInstance/superinstance-lab)
 - [superinstance-math](https://github.com/SuperInstance/superinstance-math)
+- [superinstance-pchi-plugins](https://github.com/SuperInstance/superinstance-pchi-plugins)
 - [superinstance-planning](https://github.com/SuperInstance/superinstance-planning)
 - [superinstance-runtime](https://github.com/SuperInstance/superinstance-runtime)
 - [superinstance-spreadsheet](https://github.com/SuperInstance/superinstance-spreadsheet)
@@ -6295,6 +6313,7 @@ Fleet concepts organized by topic. Each concept links to the repos that implemen
 - [token-vault](https://github.com/SuperInstance/token-vault)
 - [token-wavelet](https://github.com/SuperInstance/token-wavelet)
 - [tool-judge](https://github.com/SuperInstance/tool-judge)
+- [tool-judge-rust](https://github.com/SuperInstance/tool-judge-rust)
 - [tools](https://github.com/SuperInstance/tools)
 - [topo-sonata-rs](https://github.com/SuperInstance/topo-sonata-rs)
 - [topology-bench](https://github.com/SuperInstance/topology-bench)
