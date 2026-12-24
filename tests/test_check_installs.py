@@ -20,6 +20,7 @@ def test_finds_what_a_reader_would_run():
 def test_leaves_sources_of_our_own_alone():
     assert not names("cargo install --git https://github.com/SuperInstance/pincher pincher-cli")
     assert not names("npm install SuperInstance/tminus-client")
+    assert not names("pip install git+https://github.com/SuperInstance/SmartCRDT")
     assert not names("pip install -e . && npm install\n\nThen pip install -r requirements.txt")
 
 

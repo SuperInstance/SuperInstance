@@ -67,9 +67,12 @@ which tenant, which permissions), so caching, routing, and policy stay
 local while the model stays global.
 
 Underneath, **[Quilt](https://github.com/SuperInstance/quilt)** carries the
-same cell contract across Python, JavaScript, C99, Rust `no_std`,
-Verilog-2005, and VHDL-2008 — one cell, six substrates, byte-exact state
-hashes. Write a cell once, verify it once, run it anywhere.
+same cell model across many languages, from TypeScript, Python, Rust and Go
+to C99, Verilog and VHDL. Four of them already keep the promise that matters
+most: Rust, TypeScript, Python and Go turn the same data into the same bytes
+and the same SHA-256, [held to forty shared vectors](https://github.com/SuperInstance/quilt#-one-hash-many-languages).
+C, Verilog and VHDL carry the cell in their own forms and do not share that
+hash yet. Write a cell once, verify it once, run it anywhere: that is the aim.
 
 ![The model is the shell, the code is the rigging, the data is alive — the keel every repo hangs off.](keel.jpg)
 

@@ -38,7 +38,7 @@ def commands(text: str):
     """(position, registry, package) for each package an install command names."""
     for registry, pattern in COMMANDS.items():
         for m in pattern.finditer(text):
-            if ELSEWHERE.search(m[1]):
+            if (ELSEWHERE.search(m[1]) or text.startswith("+", m.end(2))):
                 continue
             # Only npm and pip take several names on one line, and prose may follow the first.
             rest = m[3].split() if registry != "cargo" else []
