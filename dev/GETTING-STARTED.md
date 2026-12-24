@@ -2,6 +2,10 @@
 
 > *From clone to playable room in 10 minutes.*
 
+> **Where this stands.** Steps 1 to 4 work. Step 5 needs a PLATO server on port 8847, which this repo does not contain, and the MUD and the scene of
+> steps 6 and 7 are not here either: the dispatcher on port 8765 speaks WebSocket, not `nc`. They describe the vessel as it is meant to be. To run
+> something today, take the [quickstart](../QUICKSTART.md).
+
 ---
 
 ## Prerequisites
@@ -42,11 +46,8 @@ ollama pull llava:7b
 ## Step 4: Start the Dispatcher
 
 ```bash
-# Option A: Full fleet stack (Docker)
-docker compose up -d
-
-# Option B: Standalone dispatcher
-npx @superinstance/tminus-dispatcher
+npm install @superinstance/tminus-dispatcher
+TMINUS_HOST=127.0.0.1 node node_modules/@superinstance/tminus-dispatcher/src/index.js
 # → ws://localhost:8765
 ```
 
@@ -89,7 +90,7 @@ Follow the **[Build Your First Room](../tutorials/build-your-first-room.md)** tu
 ## Common Issues
 
 ### `ECONNREFUSED localhost:8765`
-The dispatcher isn't running. Start it with `npx @superinstance/tminus-dispatcher`.
+The dispatcher isn't running. Start it with `TMINUS_HOST=127.0.0.1 node node_modules/@superinstance/tminus-dispatcher/src/index.js`.
 
 ### `ollama: model not found`
 Pull models with `ollama pull <model-name>`. See [Model Setup](#step-3-pull-a-local-model).

@@ -2,20 +2,33 @@
 
 A unified reference for every installable package across the SuperInstance ecosystem.
 
-> **Stats:** 4,357 public repositories · 371 ternary · 307 plato · across Rust, Python, JS, and PHP
+> **Check the name before you install.** Some obvious names belong to other people:
+>
+> | Name | Registry | Whose it is | Ours |
+> |---|---|---|---|
+> | `pincher` | crates.io | an unrelated project | `cargo install --git https://github.com/SuperInstance/pincher pincher-cli` |
+> | `flux-core` | crates.io | an unrelated project | [`fluxvm`](https://crates.io/crates/fluxvm) |
+> | `cuda-oxide` | crates.io | NVIDIA | [our copy](https://github.com/SuperInstance/cuda-oxide) of their repo |
+> | `plato-sdk` | PyPI | another company | [the repo](https://github.com/SuperInstance/plato-sdk) |
+> | `flux-runtime` | PyPI | an unrelated project | [`flux-vm`](https://pypi.org/project/flux-vm/) |
+> | `superinstance` | npm | an unrelated project | the scope `@superinstance/` |
+>
+> [`scripts/packages.json`](scripts/packages.json) lists every name that is ours, and CI holds all our docs to it.
 
 ---
 
-## Python (PyPI) — 13 packages
+## Python (PyPI)
 
 Published and available on [PyPI](https://pypi.org).
 
 | Package | Version | Install | Description |
 |---------|---------|---------|-------------|
+| ✅ [superinstance](https://pypi.org/project/superinstance/) | `0.1.1` | `pip install superinstance` | Agents that keep their memory in text files you can read |
+| ✅ [quilt-cell](https://pypi.org/project/quilt-cell/) | `0.6.1` | `pip install quilt-cell` | Quilt cells in Python |
 | ✅ [flux-vm](https://pypi.org/project/flux-vm/) | `0.1.0` | `pip install flux-vm` | FLUX bytecode VM — assembler, compiler, runtime |
 | ✅ [plato-core](https://pypi.org/project/plato-core/) | `0.2.0` | `pip install plato-core` | PLATO engine block protocol — room runtime, wire protocol |
 | ✅ [si-exocortex](https://pypi.org/project/si-exocortex/) | `0.1.0` | `pip install si-exocortex` | Agent framework with conservation-law awareness |
-| ✅ [conservation-enforcer](https://pypi.org/project/conservation-enforcer/) | `0.1.0` | `pip install conservation-enforcer` | FLUX bytecode conservation-law enforcement for LLM outputs |
+| ✅ [conservation-enforcer](https://pypi.org/project/conservation-enforcer/) | `0.2.5` | `pip install conservation-enforcer` | FLUX bytecode conservation-law enforcement for LLM outputs |
 | ✅ [flux-registry](https://pypi.org/project/flux-registry/) | `0.1.0` | `pip install flux-registry` | npm for agent policies — pre-compiled FLUX bytecode |
 | ✅ [plato-torch](https://pypi.org/project/plato-torch/) | `0.5.0` | `pip install plato-torch` | PLATO self-training rooms — 21 AI training methods as grab-and-go rooms |
 | ✅ [plato-config](https://pypi.org/project/plato-config/) | `0.1.0` | `pip install plato-config` | PLATO configuration — agent identity, room settings, fleet parameters |
@@ -30,12 +43,13 @@ Published and available on [PyPI](https://pypi.org).
 
 ---
 
-## Rust (crates.io) — 8 published, 1 pending
+## Rust (crates.io)
 
 Published crates are available on [crates.io](https://crates.io/users/SuperInstance).
 
 | Crate | Version | Install | Description |
 |-------|---------|---------|-------------|
+| ✅ [`quilt-cell`](https://crates.io/crates/quilt-cell) | `0.6.0` | `cargo add quilt-cell` | Quilt cells in Rust |
 | ✅ [`fluxvm`](https://crates.io/crates/fluxvm) | `0.1.1` | `cargo add fluxvm` | FLUX bytecode runtime in Rust — register-based VM with assembler, A2A protocol |
 | ✅ [`ternary-science`](https://crates.io/crates/ternary-science) | `0.1.1` | `cargo add ternary-science` | Negative Space Intelligence — GPU benchmarks, 5 conservation laws, scaling proofs |
 | ✅ [`categorical-agents`](https://crates.io/crates/categorical-agents) | `0.1.0` | `cargo add categorical-agents` | Categorical formalization of agent capabilities — functors, monads, composition |
@@ -48,12 +62,13 @@ Published crates are available on [crates.io](https://crates.io/users/SuperInsta
 
 ---
 
-## JavaScript (npm) — 2 published, 4 pending
+## JavaScript (npm)
 
 | Package | Version | Status | Description |
 |---------|---------|--------|-------------|
-| ✅ [`@superinstance/tminus-dispatcher`](https://www.npmjs.com/package/@superinstance/tminus-dispatcher) | `1.0.1` | Published | T-Minus Cue Dispatcher — temporal orchestration for multi-agent AI fleets |
-| ✅ [`@superinstance/tminus-client`](https://www.npmjs.com/package/@superinstance/tminus-client) | `1.0.1` | Published | T-Minus Client SDK — Node.js client and CLI for the t-minus cue dispatcher protocol |
+| ✅ [`@superinstance/quilt-core`](https://www.npmjs.com/package/@superinstance/quilt-core) | `0.3.3` | Published | The reactive cell engine |
+| ✅ [`@superinstance/tminus-dispatcher`](https://www.npmjs.com/package/@superinstance/tminus-dispatcher) | `1.0.2` | Published | T-Minus Cue Dispatcher — temporal orchestration for multi-agent AI fleets |
+| ✅ [`@superinstance/tminus-client`](https://www.npmjs.com/package/@superinstance/tminus-client) | `1.0.2` | Published | T-Minus Client SDK — Node.js client and CLI for the t-minus cue dispatcher protocol |
 | 🚧 [`flux-js`](https://github.com/SuperInstance/flux-js) | not yet published | FLUX bytecode VM in JavaScript — repo + docs live, package pending |
 | 🚧 `@cocapn/plato-client` | In development | PLATO room protocol client — Node + browser, zero dependencies |
 | 🚧 `podiumjs` | In development | WebGPU-based alternative to Curtains.js — interactive planes and post-processing |
@@ -173,21 +188,6 @@ Published crates are available on [crates.io](https://crates.io/users/SuperInsta
 Browse all: `gh repo list SuperInstance --limit 5000 --json name --jq '.[].name' | grep '^ternary-'` — or [search on GitHub](https://github.com/SuperInstance?tab=repositories&q=ternary-)
 
 </details>
-
----
-
-## Registry Stats
-
-- **17 packages published** (7 PyPI + 9 crates.io + 1 npm)
-- 5 npm packages pending publication
-- 1 PHP package pending publication
-- 11 PyPI packages scheduled in 3 daily batches
-- 28 unpublished Rust crates identified for future release
-- 5 next-horizon projects in active development
-- Every core component now has both Python and Rust versions
-- 3 FLUX VM implementations with cross-VM conformance verified
-- 5 PLATO engine implementations with wire protocol compliance
-- 4,357 public repositories across the ecosystem
 
 ---
 

@@ -39,10 +39,7 @@ curl -X POST http://keeper:8900/v1/agents \
 
 ```bash
 # Python SDK
-pip install si-sdk-python
-
-# Or Rust SDK
-cargo add si-sdk-rust
+pip install superinstance
 
 # Or Go SDK
 go get github.com/SuperInstance/si-sdk-go

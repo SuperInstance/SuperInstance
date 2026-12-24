@@ -324,7 +324,7 @@ Here's how to build a shell and drive it to a job site.
 ### Step 1: Install the SDK
 
 ```bash
-pip install plato-sdk
+git clone https://github.com/SuperInstance/plato-sdk   # not on PyPI: the plato-sdk there is another company's
 ```
 
 ### Step 2: Create Your Room

@@ -1,0 +1,15 @@
+{
+  "name": "superinstance-quickstart",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "boat": "node boat.mjs",
+    "crew": "node crew.mjs",
+    "test": "node test.mjs"
+  },
+  "dependencies": {
+    "@superinstance/quilt-core": "^0.3.3",
+    "@superinstance/tminus-client": "^1.0.2",
+    "@superinstance/tminus-dispatcher": "^1.0.2"
+  }
+}

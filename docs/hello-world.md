@@ -26,13 +26,13 @@ npm install @superinstance/tminus-dispatcher @superinstance/tminus-client
 The dispatcher is the central hub. All agents connect to it via WebSocket.
 
 ```bash
-npx tminus-dispatcher
+TMINUS_HOST=127.0.0.1 node node_modules/@superinstance/tminus-dispatcher/src/index.js
 ```
 
 You should see:
 
 ```
-[T-Minus Dispatcher] Listening on ws://localhost:8765
+║  WS/REST : ws://127.0.0.1:8765            ║
 ```
 
 Leave this running. Open a new terminal for the next steps.
@@ -59,20 +59,17 @@ async function main() {
   await client.subscribe('hello');
   console.log('✓ Subscribed to phase group "hello"');
 
-  // 4. Send a cue to beta with offset=0 (immediate)
+  // 4. Find beta, and give it two beats' warning (a beat is half a second)
+  const { agents } = await (await fetch('http://localhost:8765/agents')).json();
+  const beta = agents.find((a) => a.name === 'beta' && a.connected);
   console.log('\n→ Sending cue to beta...');
-  await client.cue('beta', 0, 'hello', { task: 'greet', message: 'Hello from Alpha!' });
+  await client.cue(beta.id, 2, 'hello', { task: 'greet', message: 'Hello from Alpha!' });
   console.log('✓ Cue sent');
 
-  // 5. Wait for beta to finish
-  client.on('phase_advance', (payload) => {
-    console.log(`\n✓ Phase advance: ${JSON.stringify(payload)}`);
-    client.disconnect();
-    process.exit(0);
-  });
-
-  // Timeout after 15s
-  setTimeout(() => { console.log('Timeout'); client.disconnect(); process.exit(1); }, 15000);
+  // 5. Wait for beta to cue us back
+  const reply = await client.awaitCue(15000);
+  console.log(`\n✓ ${reply.payload.reply}`);
+  client.disconnect();
 }
 
 main().catch(console.error);
@@ -84,8 +81,9 @@ main().catch(console.error);
 - `connect()` — opens the WebSocket, resolves when connected.
 - `register(name, opts)` — tells the dispatcher who this agent is. Returns an `agent_id`.
 - `subscribe('hello')` — joins the `"hello"` phase group so it can send/receive cues in that group.
-- `cue(targetId, offset, phaseGroup, payload)` — sends a t-minus cue to agent `beta`. Offset `0` means "act now."
-- The `phase_advance` event fires when the group's phase moves forward — in this case, when beta completes its work.
+- `GET /agents` — lists who is here. Names are for people; a cue goes to an agent's `id`, which is new each time it registers.
+- `cue(targetId, offset, phaseGroup, payload)` — sends a t-minus cue to that agent. Offset `2` means "act in two beats."
+- `awaitCue()` — resolves on the next cue sent to us. Beta answers in the same way it was asked.
 
 ## Part 3: Agent Beta — The Worker
 
@@ -112,7 +110,8 @@ async function main() {
   console.log(`  Message: ${cue.payload?.message}`);
   console.log(`  State: ${client.state}`); // "cued"
 
-  // 4. Fire — acknowledge we're executing
+  // 4. The two beats are for getting ready. Then the dispatcher says PRIMED, and we fire
+  await new Promise((resolve) => client.once('primed', resolve));
   await client.fire();
   console.log(`✓ Firing! State: ${client.state}`); // "firing"
 
@@ -120,8 +119,9 @@ async function main() {
   const result = `Beta says: "${cue.payload?.message}" — task done!`;
   console.log(`  Result: ${result}`);
 
-  // 6. Report completion back to dispatcher
+  // 6. Report completion to the dispatcher, and cue whoever asked
   await client.report('ok', 'hello', 1);
+  await client.cue(cue.source, 1, 'hello', { reply: result });
   console.log('✓ Reported complete. Disconnecting.');
 
   client.disconnect();
@@ -134,8 +134,9 @@ main().catch(console.error);
 **Line by line:**
 
 - `awaitCue()` — returns a Promise that resolves when this agent receives a cue. Takes an optional timeout (default 30s).
+- `primed` — the countdown has reached zero. Firing before it is refused.
 - `fire()` — tells the dispatcher "I'm executing now." Moves state from `primed` → `firing`.
-- `report(result, phaseGroup, durationBeats)` — sends the outcome back. `result` is a freeform string (`'ok'`, `'fail'`, etc.). This triggers a `phase_advance` event for other agents in the group.
+- `report(result, phaseGroup, durationBeats)` — sends the outcome back. `result` is a freeform string (`'ok'`, `'fail'`, etc.).
 
 ## Part 4: Run Them Together
 
@@ -143,7 +144,7 @@ You need three terminals:
 
 ```bash
 # Terminal 1 — Dispatcher (already running from Part 1)
-npx tminus-dispatcher
+TMINUS_HOST=127.0.0.1 node node_modules/@superinstance/tminus-dispatcher/src/index.js
 
 # Terminal 2 — Start Beta first (so it's listening before Alpha cues)
 node agent-beta.js
@@ -155,7 +156,7 @@ node agent-alpha.js
 **Expected output — Beta:**
 
 ```
-✓ Registered as beta
+✓ Registered as beta_my1achme
 ✓ Listening for cues...
 
 ← Cue received! Task: greet
@@ -170,13 +171,13 @@ node agent-alpha.js
 
 ```
 ✓ Connected
-✓ Registered as alpha
+✓ Registered as alpha_my1acie2
 ✓ Subscribed to phase group "hello"
 
 → Sending cue to beta...
 ✓ Cue sent
 
-✓ Phase advance: {"group":"hello","result":"ok"}
+✓ Beta says: "Hello from Alpha!" — task done!
 ```
 
 ## Part 5: What Just Happened?
@@ -186,7 +187,7 @@ Every agent goes through the same lifecycle:
 ```
   OFFLINE → REGISTERED → LISTENING → CUED → PRIMED → FIRING → COMPLETE
                                         ↑        │
-                                        └────────┘  (offset=0 skips this)
+                                        └────────┘  (offset ≤ 0 skips CUED)
 ```
 
 Here's the sequence that just played out:
@@ -198,25 +199,26 @@ Here's the sequence that just played out:
    │                         │                          │
    ├── SUBSCRIBE "hello" ──►│◄───────── SUBSCRIBE ────┤
    │                         │                          │
-   ├── CUE(beta, 0) ───────►│                          │
+   ├── CUE(beta, 2) ───────►│                          │
    │                         ├── CUED ────────────────►│
    │                         │                          │
-   │                         │◄───────── FIRE ─────────┤
    │                         ├── PRIMED ──────────────►│
+   │                         │◄───────── FIRE ─────────┤
    │                         │                          │
    │                         │◄───────── REPORT(ok) ───┤
-   │◄── PHASE_ADVANCE ──────┤                          │
+   │                         │◄──────── CUE(alpha, 1) ──┤
+   │◄── CUED ───────────────┤                          │
    │                         │                          │
 ```
 
-The key insight: **Alpha doesn't call Beta directly.** It sends a cue through the dispatcher. The dispatcher handles routing, timing, and state tracking. Neither agent needs to know the other's address — just the name and phase group.
+The key insight: **Alpha doesn't call Beta directly.** It sends a cue through the dispatcher. The dispatcher handles routing, timing, and state tracking. Neither agent needs to know the other's address: the dispatcher knows who is aboard.
 
-The `offset` parameter is where the magic lives. We used `0` (immediate), but negative offsets give pre-cues (agent gets a head start) and positive offsets create countdowns (agent waits N beats before acting).
+The `offset` parameter is where the magic lives. We used `2`, a countdown: the agent hears early and acts on the beat. `0` means now, and a negative offset says "you should have started already". Both skip CUED and arrive as PRIMED.
 
 ## Part 6: Next Steps
 
 - **Add more agents** — subscribe them to the same phase group and watch them coordinate.
-- **Try different offsets** — `cue('beta', -2, 'hello', {...})` gives Beta a 2-beat head start.
+- **Try different offsets** — `cue(beta.id, -2, 'hello', {...})` tells Beta that it is two beats late.
 - **Chain phases** — use multiple phase groups (`hello`, `process`, `respond`) to build multi-step workflows.
 - **Connect to Fleet Vector API** — have agents query semantic knowledge before acting:
   ```js

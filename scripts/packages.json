@@ -1,0 +1,25 @@
+{
+  "_": "Every package that our docs may tell somebody to install. scripts/check_installs.py enforces it. Add a name to `ours` only after publishing it.",
+  "ours": {
+    "cargo": ["categorical-agents", "constraint-theory-core", "cudaclaw", "flux-policy-tester", "fluxvm", "quilt-cell", "si-conservation-enforcer", "si-exocortex", "si-plato-core", "superinstance-keel", "ternary-science"],
+    "npm": ["@superinstance/keeper-beacon", "@superinstance/qgit", "@superinstance/quilt-core", "@superinstance/tminus-client", "@superinstance/tminus-dispatcher", "cocapn", "symmetry-math"],
+    "pip": ["cocapn", "conservation-enforcer", "flux-registry", "flux-vm", "operational-fiction", "palaver-math", "plato-attention-tracker", "plato-config", "plato-core", "plato-fflearning", "plato-meta-tiles", "plato-papers", "plato-torch", "quilt-cell", "si-exocortex", "si-superinstance", "sunset-ecosystem", "superinstance", "tensor-spline"]
+  },
+  "tools": {
+    "cargo": [],
+    "npm": ["npm", "serve", "wrangler"],
+    "pip": ["build", "headroom-ai", "httpx", "twine"]
+  },
+  "strangers": {
+    "cargo": {
+      "cuda-oxide": "NVIDIA's; our repo is a copy of theirs",
+      "flux-core": "an unrelated project; ours is `fluxvm`",
+      "pincher": "an unrelated project; ours installs with `cargo install --git https://github.com/SuperInstance/pincher pincher-cli`"
+    },
+    "npm": { "superinstance": "an unrelated project" },
+    "pip": {
+      "flux-runtime": "an unrelated project; ours is `flux-vm`",
+      "plato-sdk": "another company's SDK; ours is only at https://github.com/SuperInstance/plato-sdk"
+    }
+  }
+}

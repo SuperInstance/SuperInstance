@@ -12,7 +12,7 @@ The profile reads: *"Commercial fisherman in Sitka, Alaska → Building AI that 
 
 Disarming and memorable. A fisherman building fleet AI creates intrigue. But the mismatch between profile (fisherman) and projects (constraint theory, formal verification, custom ISA) raises questions.
 
-**Org README: genuinely excellent.** Three-shell architecture with ASCII diagrams, working code sample (`pip install plato-sdk`, `PlatoClient()`), clear learning loop explanation. Best onboarding asset in the org.
+**Org README: genuinely excellent.** Three-shell architecture with ASCII diagrams, working code sample (`plato-sdk`, `PlatoClient()`), clear learning loop explanation. Best onboarding asset in the org.
 
 ### Problems Identified
 

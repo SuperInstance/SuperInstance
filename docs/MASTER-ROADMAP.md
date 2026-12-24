@@ -24,7 +24,7 @@
 | Repo | Description | Language |
 |------|-------------|----------|
 | `plato-server` | PLATO — knowledge rooms, tile storage, fleet memory backbone | TypeScript |
-| `plato-sdk` | Build agents that live in PLATO. pip install plato-sdk | Python |
+| `plato-sdk` | Build agents that live in PLATO | Python |
 | `plato-client-js` | PLATO room protocol client — Node + browser, zero deps | JavaScript |
 | `cocapn-glue-core` | Keeper↔Fleet binary wire protocol — msgpack heartbeat, commands, tile forwarding | TypeScript |
 | `fleet-coordinate` | Fleet coordination math — Laman rigidity, H¹ emergence, ZHC consensus | TypeScript |
@@ -280,7 +280,7 @@
 | Repo | Tests | CI/CD | Published Package | Docs (1-5) |
 |------|-------|-------|-----------------|------------|
 | plato-server | ? | ? | No (self-hosted) | 3 |
-| plato-sdk | ? | ✅ | Yes (PyPI: @superinstance/plato-sdk) | 3 |
+| plato-sdk | ? | ✅ | No (the PyPI name is another company's) | 3 |
 | plato-client-js | ? | ✅ | Yes (npm: @superinstance/plato-client-js) | 3 |
 | cocapn-glue-core | ? | ? | No | 1 |
 | fleet-coordinate | 0 | ❌ | No | 2 |

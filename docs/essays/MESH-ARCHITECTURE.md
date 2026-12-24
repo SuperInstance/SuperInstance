@@ -538,7 +538,7 @@ layer = SplineLinear(64, 32, n_control_points=8)
 ```
 Works perfectly. No mesh, no registry, no overhead.
 
-### 6.2 Pair: `pip install tensor-spline plato-rooms`
+### 6.2 Pair: `tensor-spline` with `plato-rooms`
 
 ```python
 from plato_rooms import PyTorchRoom
@@ -551,7 +551,7 @@ room.train(model, dataset, adapter_config=adapter_cfg)
 # → internally: if MeshRegistry.has("layer.spline_linear"): use spline LoRA
 ```
 
-### 6.3 Trio: `pip install plato-micro tensor-spline eisenstein-embed`
+### 6.3 Trio: `plato-micro`, `tensor-spline` and `eisenstein-embed`
 
 ```python
 from plato_micro import deploy_micro
@@ -561,7 +561,7 @@ from plato_micro import deploy_micro
 deploy_micro("drift-detect", target="cpu-tiny")
 ```
 
-### 6.4 Full Mesh: `pip install plato-{core,rooms,micro,intelligence,fleet} tensor-spline eisenstein-embed`
+### 6.4 Full Mesh: `plato-{core,rooms,micro,intelligence,fleet}`, `tensor-spline` and `eisenstein-embed`
 
 ```python
 from plato_intelligence import IntelligenceRoom

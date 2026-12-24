@@ -17,6 +17,8 @@ The previous --limit 2000 silently dropped ~2/5 of the org (3,951 repos,
 """
 
 import json, subprocess, os, sys
+
+from check_installs import scrub
 from datetime import datetime, timezone
 
 REPO_DATA_FILE = os.path.join(os.path.dirname(__file__), '..', 'repo-catalog-data.json')
@@ -181,7 +183,7 @@ def main():
     domains = {}
     for r in repos:
         name = r['name']
-        desc = r.get('description', '') or ''
+        desc = scrub(r.get('description', '') or '')
         info = auto_categorize(name, desc, KNOWN_REPOS)
         # Curated entries keep their status; auto entries derive it from
         # real repo metadata (pushedAt / isArchived) so the status column

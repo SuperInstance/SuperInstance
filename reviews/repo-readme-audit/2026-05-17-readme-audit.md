@@ -46,7 +46,7 @@
 ---
 
 ### 4. plato-sdk ⭐⭐⭐
-**What it does:** Python SDK, `pip install plato-sdk`
+**What it does:** Python SDK, `plato-sdk`
 
 **README verdict:** Excellent. Complete API ref, 12+ code examples, TileBuilder cheat sheet, armor/skill tables, agent system docs. Ship-ready.
 

@@ -188,7 +188,7 @@ Server pushes new tiles as they're written. Enables live dashboards without poll
 | Language | Package | Registry |
 |----------|---------|----------|
 | TypeScript/JS | `@superinstance/plato-sdk` | npm |
-| Python | `plato-sdk` | PyPI |
+| Python | [`plato-sdk`](https://github.com/SuperInstance/plato-sdk) | repo only |
 | Rust | `plato-client` | crates.io |
 | PHP | `plato-client-php` | Composer |
 

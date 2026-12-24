@@ -169,62 +169,18 @@
 
 <h3>Option B — Standalone dispatcher</h3>
 <pre>npm install @superinstance/tminus-dispatcher
-npx tminus-dispatcher
+TMINUS_HOST=127.0.0.1 node node_modules/@superinstance/tminus-dispatcher/src/index.js
 <span class="comment"># → ws://localhost:8765</span></pre>
 
 <div class="note"><strong>Tip:</strong> Leave this running in a separate terminal.</div>
 
-<h2 id="step3"><span class="step-num">3</span> Your First Agent</h2>
-<p>Save as <code>agent.mjs</code> and run with <code>node agent.mjs</code>:</p>
-<pre>import { TminusClient } from "@superinstance/tminus-client";
+<h2 id="step3"><span class="step-num">3</span> Your First Two Agents</h2>
+<p>The <a href="hello-world.md">hello-world tutorial</a> builds them in fifteen minutes and explains every line. For something quicker, the
+<a href="https://github.com/SuperInstance/SuperInstance/blob/main/QUICKSTART.md">quickstart</a> has four small programs in five minutes.</p>
 
-const client = new TminusClient("ws://localhost:8765");
+<div class="note"><strong>Lifecycle:</strong> register → subscribe → cued → primed → fire → report</div>
 
-client.on("open", () =&gt; {
-  client.register({ name: "hello-agent", capabilities: ["greeting"] });
-  client.subscribe("greeting");
-});
-
-client.on("task", (task) =&gt; {
-  console.log(`Received task: ${task.description}`);
-  client.complete(task.id, { reply: `Hello! You said: ${task.description}` });
-});
-
-client.connect();</pre>
-
-<p>Expected output: <code>State update: { "status": "registered", "agent": "hello-agent" }</code></p>
-
-<h2 id="step4"><span class="step-num">4</span> Two Agents Coordinating</h2>
-<p>A <strong>coordinator</strong> dispatches a task; a <strong>worker</strong> picks it up and responds.</p>
-<pre>import { TminusClient } from "@superinstance/tminus-client";
-const URL = "ws://localhost:8765";
-
-const worker = new TminusClient(URL);
-worker.on("open", () =&gt; {
-  worker.register({ name: "worker-1", capabilities: ["compute"] });
-  worker.subscribe("compute");
-});
-worker.on("task", (task) =&gt; {
-  console.log(`Worker got: ${task.description}`);
-  worker.complete(task.id, { result: eval(task.description) });
-});
-worker.connect();
-
-const coordinator = new TminusClient(URL);
-coordinator.on("open", () =&gt; {
-  coordinator.register({ name: "coordinator", capabilities: ["orchestrate"] });
-  setTimeout(() =&gt; {
-    coordinator.dispatch({ to: "compute", description: "6 * 7" });
-  }, 1000);
-});
-coordinator.on("result", (r) =&gt; {
-  console.log(`Result: ${JSON.stringify(r.result)}`); <span class="comment">// 42</span>
-});
-coordinator.connect();</pre>
-
-<div class="note"><strong>Lifecycle:</strong> register → subscribe → dispatch → complete → result</div>
-
-<h2 id="step5"><span class="step-num">5</span> Explore the Fleet API</h2>
+<h2 id="step5"><span class="step-num">4</span> Explore the Fleet API</h2>
 <pre><span class="comment"># Search crates semantically</span>
 curl -X POST https://fleet-vector-api.casey-digennaro.workers.dev/search \
   -H "Content-Type: application/json" \
@@ -237,10 +193,10 @@ curl https://fleet-vector-api.casey-digennaro.workers.dev/stats</pre>
 <table>
   <tr><th>Problem</th><th>Fix</th></tr>
   <tr><td><code>Connection refused</code> on ws://localhost:8765</td><td>Dispatcher isn't running. Start it (Step 2).</td></tr>
-  <tr><td><code>npm install</code> fails with 404</td><td>Use the GitHub install URL from Step 1.</td></tr>
+  <tr><td><code>npm install</code> fails with 404</td><td>Install from GitHub: <code>npm install SuperInstance/tminus-client</code>.</td></tr>
   <tr><td><code>SyntaxError: Cannot use import statement</code></td><td>Use <code>.mjs</code> extension or add <code>"type": "module"</code> to package.json.</td></tr>
   <tr><td>Docker ports already in use</td><td><code>docker compose down</code> then <code>docker compose up -d</code>.</td></tr>
-  <tr><td>Agent not receiving tasks</td><td>Check subscribed capability matches the dispatch target exactly.</td></tr>
+  <tr><td>Agent not receiving tasks</td><td>A cue goes to an agent's <code>id</code>, not its name. <code>curl localhost:8765/agents</code> lists both.</td></tr>
 </table>
 
 <h2 id="next">Next Steps</h2>

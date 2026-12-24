@@ -47,7 +47,7 @@ What you're seeing is the fundamental pattern: **probe → discover → test →
 Time to get your hands dirty.
 
 ```bash
-pip install plato-sdk
+git clone https://github.com/SuperInstance/plato-sdk   # not on PyPI: the plato-sdk there is another company's
 ```
 
 Now submit your first tile:

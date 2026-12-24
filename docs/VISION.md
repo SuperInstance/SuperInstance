@@ -111,10 +111,11 @@ This ecosystem writes onboarding docs for AI agents, so here is the
 onboarding truth an agent actually needs:
 
 1. **Verify every install claim against the registry.** Docs in this
-   account have claimed `pip install superinstance`, `cargo install
-   pincher`, and `npm i @superinstance/core` — none of which exist. The
+   account have pointed at `pincher` on crates.io, which is a
+   stranger's program, and at `@superinstance/core` on npm, which
+   does not exist. `scripts/check_installs.py` now checks them. The
    actually-published artifacts (npm `@superinstance/tminus-*` and
-   `@superinstance/sdk`; PyPI `cocapn` and `si-superinstance`) are the
+   `@superinstance/sdk`; PyPI `superinstance`, `cocapn` and `si-superinstance`) are the
    quiet ones. Never trust an install line you haven't checked.
 2. **The three identity docs contradict each other.** README pitches a
    Python memory SDK, ONBOARDING pitches a Node WebSocket fleet,
