@@ -60,10 +60,8 @@ jobs:
       matrix:
         include: ${{ fromJSON(needs.choose.outputs.list) }}
     steps:
-      - uses: actions/checkout@v5
-        with:
-          repository: SuperInstance/${{ matrix.repo }}
-          persist-credentials: false
+      # Not actions/checkout: it fails on a repository with a broken submodule.
+      - run: git clone --depth 1 "https://github.com/SuperInstance/${{ matrix.repo }}" .
       - uses: actions/setup-python@v6
         with:
           python-version: '3.12'
