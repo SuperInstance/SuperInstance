@@ -16,6 +16,10 @@ on:
         description: 'A repository name from the list, or "all"'
         default: all
         required: true
+      ref:
+        description: 'A branch or tag to build (default: the default branch)'
+        default: ''
+        required: false
   # Builds everything and publishes nothing.
   pull_request:
     paths: [.github/workflows/publish-pypi.yml]
@@ -61,7 +65,17 @@ jobs:
         include: ${{ fromJSON(needs.choose.outputs.list) }}
     steps:
       # Not actions/checkout: it fails on a repository with a broken submodule.
-      - run: git clone --depth 1 "https://github.com/SuperInstance/${{ matrix.repo }}" .
+      # A release branch or tag can be published: an older version that
+      # was never uploaded is built from its own ref, not from main.
+      - name: Clone
+        env:
+          REF: ${{ inputs.ref }}
+        run: |
+          if [ -n "$REF" ]; then
+            git clone --depth 1 --branch "$REF" "https://github.com/SuperInstance/${{ matrix.repo }}" .
+          else
+            git clone --depth 1 "https://github.com/SuperInstance/${{ matrix.repo }}" .
+          fi
       - uses: actions/setup-python@v6
         with:
           python-version: '3.12'
