@@ -1,6 +1,6 @@
 # Concept Index
 
-**Generated:** 2026-12-24 12:14 UTC
+**Generated:** 2026-12-26 11:33 UTC
 
 Fleet concepts organized by topic. Each concept links to the repos that implement it.
 
@@ -3746,6 +3746,7 @@ Fleet concepts organized by topic. Each concept links to the repos that implemen
 - [zeroclaw-loop](https://github.com/SuperInstance/zeroclaw-loop)
 - [zeroclaw-plato](https://github.com/SuperInstance/zeroclaw-plato)
 - [zeroclaws](https://github.com/SuperInstance/zeroclaws)
+- [zword-receipts](https://github.com/SuperInstance/zword-receipts)
 
 ## Polyformalism
 
@@ -4629,6 +4630,7 @@ Fleet concepts organized by topic. Each concept links to the repos that implemen
 - [fabric-mcp](https://github.com/SuperInstance/fabric-mcp)
 - [failure-atlas](https://github.com/SuperInstance/failure-atlas)
 - [failure-detector](https://github.com/SuperInstance/failure-detector)
+- [fair-shake](https://github.com/SuperInstance/fair-shake)
 - [falcon-7b-tools](https://github.com/SuperInstance/falcon-7b-tools)
 - [falcon-hash](https://github.com/SuperInstance/falcon-hash)
 - [fallback-strategy](https://github.com/SuperInstance/fallback-strategy)
@@ -4658,6 +4660,7 @@ Fleet concepts organized by topic. Each concept links to the repos that implemen
 - [financial-conservation](https://github.com/SuperInstance/financial-conservation)
 - [finite-difference-pde](https://github.com/SuperInstance/finite-difference-pde)
 - [fir-filter](https://github.com/SuperInstance/fir-filter)
+- [first-bits](https://github.com/SuperInstance/first-bits)
 - [fisher-information](https://github.com/SuperInstance/fisher-information)
 - [fisher-rao](https://github.com/SuperInstance/fisher-rao)
 - [fishinglog-ai-pages](https://github.com/SuperInstance/fishinglog-ai-pages)
@@ -4692,6 +4695,7 @@ Fleet concepts organized by topic. Each concept links to the repos that implemen
 - [fredholm-equation](https://github.com/SuperInstance/fredholm-equation)
 - [free-energy](https://github.com/SuperInstance/free-energy)
 - [free-probability](https://github.com/SuperInstance/free-probability)
+- [freecps](https://github.com/SuperInstance/freecps)
 - [freefall-thor](https://github.com/SuperInstance/freefall-thor)
 - [frobenius-norm](https://github.com/SuperInstance/frobenius-norm)
 - [frontends](https://github.com/SuperInstance/frontends)
@@ -5995,6 +5999,7 @@ Fleet concepts organized by topic. Each concept links to the repos that implemen
 - [syzygy-studio](https://github.com/SuperInstance/syzygy-studio)
 - [syzygy-video](https://github.com/SuperInstance/syzygy-video)
 - [t-minus-rs](https://github.com/SuperInstance/t-minus-rs)
+- [tack-and-tell](https://github.com/SuperInstance/tack-and-tell)
 - [tap-frontend](https://github.com/SuperInstance/tap-frontend)
 - [tap-gamenight](https://github.com/SuperInstance/tap-gamenight)
 - [task-batcher](https://github.com/SuperInstance/task-batcher)
@@ -6348,6 +6353,7 @@ Fleet concepts organized by topic. Each concept links to the repos that implemen
 - [typst](https://github.com/SuperInstance/typst)
 - [ues-protocol](https://github.com/SuperInstance/ues-protocol)
 - [ui-design-system](https://github.com/SuperInstance/ui-design-system)
+- [undisguise](https://github.com/SuperInstance/undisguise)
 - [unicode-rs](https://github.com/SuperInstance/unicode-rs)
 - [universal-import-export](https://github.com/SuperInstance/universal-import-export)
 - [universe-chain](https://github.com/SuperInstance/universe-chain)
