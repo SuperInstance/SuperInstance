@@ -26,7 +26,7 @@ permissions:
 env:
   REPOS: >-
     conservation-enforcer elephant exocortex flux-isa flux-registry
-    flux-runtime jev-quilt operational-fiction palaver-math-pypi
+    flux-runtime freecps jev-quilt operational-fiction palaver-math-pypi
     plato-attention-tracker plato-config plato-fflearning plato-meta-tiles
     plato-papers plato-portal plato-torch superinstance-spreadsheet/python
     tensor-spline
