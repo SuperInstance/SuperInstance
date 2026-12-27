@@ -1,7 +1,7 @@
 {
  "checks_executed": "fresh shallow clone; manifest/root scan; cargo test --doc (CARGO_BUILD_JOBS=2) unless --no-doctests",
  "generated_by": "scripts/maturity_stamp.py",
- "ready_for_agent": 35,
+ "ready_for_agent": 48,
  "ready_rule": "forbid_unsafe AND zero_deps AND doctest pass AND not deprecated; CONTRACT.md stamped, not gating v1",
  "results": {
   "ab-testing": {
@@ -49,6 +49,20 @@
    "status": "canonical",
    "zero_deps": true
   },
+  "b-tree-rs": {
+   "basis": "executed: clone+manifest+root scan+cargo test --doc",
+   "contract_md": false,
+   "deps": [],
+   "detail": "",
+   "doctest": true,
+   "doctest_secs": 0.1,
+   "forbid_unsafe": false,
+   "id": "b-tree-rs",
+   "ready_for_agent": false,
+   "repo": "SuperInstance/b-tree-rs",
+   "status": "canonical",
+   "zero_deps": true
+  },
   "bayesopt-core": {
    "basis": "executed: clone+manifest+root scan+cargo test --doc",
    "contract_md": true,
@@ -65,14 +79,14 @@
   },
   "bwt-compress": {
    "basis": "executed: clone+manifest+root scan+cargo test --doc",
-   "contract_md": false,
+   "contract_md": true,
    "deps": [],
    "detail": "",
    "doctest": true,
-   "doctest_secs": 0.4,
-   "forbid_unsafe": false,
+   "doctest_secs": 0.2,
+   "forbid_unsafe": true,
    "id": "bwt-compress",
-   "ready_for_agent": false,
+   "ready_for_agent": true,
    "repo": "SuperInstance/bwt-compress",
    "status": "canonical",
    "zero_deps": true
@@ -114,6 +128,20 @@
    "status": "canonical",
    "zero_deps": false
   },
+  "cellular-automata-rs": {
+   "basis": "executed: clone+manifest+root scan+cargo test --doc",
+   "contract_md": false,
+   "deps": [],
+   "detail": "",
+   "doctest": true,
+   "doctest_secs": 0.3,
+   "forbid_unsafe": false,
+   "id": "cellular-automata-rs",
+   "ready_for_agent": false,
+   "repo": "SuperInstance/cellular-automata-rs",
+   "status": "canonical",
+   "zero_deps": true
+  },
   "certified-spectral-gap": {
    "basis": "executed: clone+manifest+root scan+cargo test --doc",
    "contract_md": false,
@@ -126,6 +154,20 @@
    "ready_for_agent": false,
    "repo": "SuperInstance/certified-spectral-gap",
    "status": "deprecated",
+   "zero_deps": true
+  },
+  "channel-capacity": {
+   "basis": "executed: clone+manifest+root scan+cargo test --doc",
+   "contract_md": false,
+   "deps": [],
+   "detail": "",
+   "doctest": true,
+   "doctest_secs": 0.2,
+   "forbid_unsafe": false,
+   "id": "channel-capacity",
+   "ready_for_agent": false,
+   "repo": "SuperInstance/channel-capacity",
+   "status": "canonical",
    "zero_deps": true
   },
   "cmidi-conservation": {
@@ -176,6 +218,20 @@
    "status": "canonical",
    "zero_deps": true
   },
+  "collision-detect": {
+   "basis": "executed: clone+manifest+root scan+cargo test --doc",
+   "contract_md": false,
+   "deps": [],
+   "detail": "",
+   "doctest": true,
+   "doctest_secs": 0.2,
+   "forbid_unsafe": false,
+   "id": "collision-detect",
+   "ready_for_agent": false,
+   "repo": "SuperInstance/collision-detect",
+   "status": "canonical",
+   "zero_deps": true
+  },
   "compress-huffman-rs": {
    "basis": "executed: clone+manifest+root scan+cargo test --doc",
    "contract_md": true,
@@ -187,6 +243,34 @@
    "id": "compress-huffman-rs",
    "ready_for_agent": true,
    "repo": "SuperInstance/compress-huffman-rs",
+   "status": "canonical",
+   "zero_deps": true
+  },
+  "compress-lz77-rs": {
+   "basis": "executed: clone+manifest+root scan+cargo test --doc",
+   "contract_md": false,
+   "deps": [],
+   "detail": "",
+   "doctest": true,
+   "doctest_secs": 0.3,
+   "forbid_unsafe": false,
+   "id": "compress-lz77-rs",
+   "ready_for_agent": false,
+   "repo": "SuperInstance/compress-lz77-rs",
+   "status": "canonical",
+   "zero_deps": true
+  },
+  "compress-rle-rs": {
+   "basis": "executed: clone+manifest+root scan+cargo test --doc",
+   "contract_md": false,
+   "deps": [],
+   "detail": "",
+   "doctest": true,
+   "doctest_secs": 0.2,
+   "forbid_unsafe": false,
+   "id": "compress-rle-rs",
+   "ready_for_agent": false,
+   "repo": "SuperInstance/compress-rle-rs",
    "status": "canonical",
    "zero_deps": true
   },
@@ -205,6 +289,20 @@
    "repo": "SuperInstance/compression-algorithms",
    "status": "canonical",
    "zero_deps": false
+  },
+  "consensus-raft": {
+   "basis": "executed: clone+manifest+root scan+cargo test --doc",
+   "contract_md": false,
+   "deps": [],
+   "detail": "",
+   "doctest": true,
+   "doctest_secs": 0.3,
+   "forbid_unsafe": false,
+   "id": "consensus-raft",
+   "ready_for_agent": false,
+   "repo": "SuperInstance/consensus-raft",
+   "status": "canonical",
+   "zero_deps": true
   },
   "conservation-checker": {
    "basis": "executed: clone+manifest+root scan+cargo test --doc",
@@ -373,14 +471,14 @@
   },
   "convex-hull-rs": {
    "basis": "executed: clone+manifest+root scan+cargo test --doc",
-   "contract_md": false,
+   "contract_md": true,
    "deps": [],
    "detail": "",
    "doctest": true,
-   "doctest_secs": 0.6,
-   "forbid_unsafe": false,
+   "doctest_secs": 0.3,
+   "forbid_unsafe": true,
    "id": "convex-hull-rs",
-   "ready_for_agent": false,
+   "ready_for_agent": true,
    "repo": "SuperInstance/convex-hull-rs",
    "status": "canonical",
    "zero_deps": true
@@ -422,14 +520,14 @@
   },
   "cuda-assembler": {
    "basis": "executed: clone+manifest+root scan+cargo test --doc",
-   "contract_md": false,
+   "contract_md": true,
    "deps": [],
    "detail": "",
    "doctest": true,
-   "doctest_secs": 0.7,
-   "forbid_unsafe": false,
+   "doctest_secs": 0.4,
+   "forbid_unsafe": true,
    "id": "cuda-assembler",
-   "ready_for_agent": false,
+   "ready_for_agent": true,
    "repo": "SuperInstance/cuda-assembler",
    "status": "canonical",
    "zero_deps": true
@@ -579,6 +677,24 @@
    "status": "canonical",
    "zero_deps": false
   },
+  "eisenstein-quantize": {
+   "basis": "executed: clone+manifest+root scan+cargo test --doc",
+   "contract_md": false,
+   "deps": [
+    "num-rational",
+    "num-traits",
+    "ternary-types"
+   ],
+   "detail": "",
+   "doctest": true,
+   "doctest_secs": 3.7,
+   "forbid_unsafe": false,
+   "id": "eisenstein-quantize",
+   "ready_for_agent": false,
+   "repo": "SuperInstance/eisenstein-quantize",
+   "status": "canonical",
+   "zero_deps": false
+  },
   "entropy-codec": {
    "basis": "executed: clone+manifest+root scan+cargo test --doc",
    "contract_md": true,
@@ -659,6 +775,20 @@
    "ready_for_agent": true,
    "repo": "SuperInstance/evolving-state-ledger",
    "status": "experimental",
+   "zero_deps": true
+  },
+  "fair-shake": {
+   "basis": "executed: clone+manifest+root scan+cargo test --doc",
+   "contract_md": false,
+   "deps": [],
+   "detail": "",
+   "doctest": true,
+   "doctest_secs": 0.3,
+   "forbid_unsafe": true,
+   "id": "fair-shake",
+   "ready_for_agent": true,
+   "repo": "SuperInstance/fair-shake",
+   "status": "canonical",
    "zero_deps": true
   },
   "fibration-timing": {
@@ -805,14 +935,14 @@
   },
   "freecps-core": {
    "basis": "executed: clone+manifest+root scan+cargo test --doc",
-   "contract_md": false,
+   "contract_md": true,
    "deps": [],
    "detail": "",
    "doctest": true,
-   "doctest_secs": 1.4,
-   "forbid_unsafe": false,
+   "doctest_secs": 0.7,
+   "forbid_unsafe": true,
    "id": "freecps-core",
-   "ready_for_agent": false,
+   "ready_for_agent": true,
    "repo": "SuperInstance/freecps-rs",
    "status": "canonical",
    "zero_deps": true
@@ -1044,6 +1174,20 @@
    "status": "canonical",
    "zero_deps": false
   },
+  "line-sweep-rs": {
+   "basis": "executed: clone+manifest+root scan+cargo test --doc",
+   "contract_md": false,
+   "deps": [],
+   "detail": "",
+   "doctest": true,
+   "doctest_secs": 0.4,
+   "forbid_unsafe": false,
+   "id": "line-sweep-rs",
+   "ready_for_agent": false,
+   "repo": "SuperInstance/line-sweep-rs",
+   "status": "canonical",
+   "zero_deps": true
+  },
   "negative-space-testing": {
    "basis": "executed: clone+manifest+root scan+cargo test --doc",
    "contract_md": false,
@@ -1057,6 +1201,26 @@
    "id": "negative-space-testing",
    "ready_for_agent": false,
    "repo": "SuperInstance/negative-space-testing",
+   "status": "canonical",
+   "zero_deps": false
+  },
+  "network-science": {
+   "basis": "executed: clone+manifest+root scan+cargo test --doc",
+   "contract_md": false,
+   "deps": [
+    "nalgebra",
+    "rand",
+    "rand_distr",
+    "rayon",
+    "serde"
+   ],
+   "detail": "",
+   "doctest": true,
+   "doctest_secs": 12.5,
+   "forbid_unsafe": false,
+   "id": "network-science",
+   "ready_for_agent": false,
+   "repo": "SuperInstance/network-science",
    "status": "canonical",
    "zero_deps": false
   },
@@ -1111,14 +1275,14 @@
   },
   "penrose-memory": {
    "basis": "executed: clone+manifest+root scan+cargo test --doc",
-   "contract_md": false,
+   "contract_md": true,
    "deps": [],
    "detail": "",
    "doctest": true,
-   "doctest_secs": 18.3,
-   "forbid_unsafe": false,
+   "doctest_secs": 12.3,
+   "forbid_unsafe": true,
    "id": "penrose-memory",
-   "ready_for_agent": false,
+   "ready_for_agent": true,
    "repo": "SuperInstance/penrose-memory",
    "status": "canonical",
    "zero_deps": true
@@ -1225,14 +1389,14 @@
   },
   "plato-lab-guard": {
    "basis": "executed: clone+manifest+root scan+cargo test --doc",
-   "contract_md": false,
+   "contract_md": true,
    "deps": [],
    "detail": "",
    "doctest": true,
-   "doctest_secs": 0.5,
-   "forbid_unsafe": false,
+   "doctest_secs": 0.3,
+   "forbid_unsafe": true,
    "id": "plato-lab-guard",
-   "ready_for_agent": false,
+   "ready_for_agent": true,
    "repo": "SuperInstance/plato-lab-guard",
    "status": "canonical",
    "zero_deps": true
@@ -1264,6 +1428,24 @@
    "repo": "SuperInstance/proof-carrying-decision",
    "status": "experimental",
    "zero_deps": true
+  },
+  "pythagorean48": {
+   "basis": "executed: clone+manifest+root scan+cargo test --doc",
+   "contract_md": false,
+   "deps": [
+    "num-bigint",
+    "num-rational",
+    "num-traits"
+   ],
+   "detail": "",
+   "doctest": true,
+   "doctest_secs": 1.9,
+   "forbid_unsafe": true,
+   "id": "pythagorean48",
+   "ready_for_agent": false,
+   "repo": "SuperInstance/pythagorean48",
+   "status": "canonical",
+   "zero_deps": false
   },
   "pythagorean48-codes": {
    "basis": "executed: clone+manifest+root scan+cargo test --doc",
@@ -1313,14 +1495,14 @@
   },
   "rigid-body": {
    "basis": "executed: clone+manifest+root scan+cargo test --doc",
-   "contract_md": false,
+   "contract_md": true,
    "deps": [],
    "detail": "",
    "doctest": true,
    "doctest_secs": 0.2,
-   "forbid_unsafe": false,
+   "forbid_unsafe": true,
    "id": "rigid-body",
-   "ready_for_agent": false,
+   "ready_for_agent": true,
    "repo": "SuperInstance/rigid-body",
    "status": "canonical",
    "zero_deps": true
@@ -1337,6 +1519,20 @@
    "repo": "SuperInstance/kalman-filter",
    "status": "canonical",
    "zero_deps": null
+  },
+  "robo-pid-control": {
+   "basis": "executed: clone+manifest+root scan+cargo test --doc",
+   "contract_md": false,
+   "deps": [],
+   "detail": "",
+   "doctest": true,
+   "doctest_secs": 0.3,
+   "forbid_unsafe": false,
+   "id": "robo-pid-control",
+   "ready_for_agent": false,
+   "repo": "SuperInstance/pid-control",
+   "status": "canonical",
+   "zero_deps": true
   },
   "rusty-series": {
    "basis": "executed: clone+manifest+root scan+cargo test --doc",
@@ -1451,6 +1647,23 @@
    "id": "si-homomorphic-hash",
    "ready_for_agent": false,
    "repo": "SuperInstance/homomorphic-hash",
+   "status": "canonical",
+   "zero_deps": false
+  },
+  "si-merkle-tree": {
+   "basis": "executed: clone+manifest+root scan+cargo test --doc",
+   "contract_md": false,
+   "deps": [
+    "blake3",
+    "sha2"
+   ],
+   "detail": "",
+   "doctest": true,
+   "doctest_secs": 1.5,
+   "forbid_unsafe": false,
+   "id": "si-merkle-tree",
+   "ready_for_agent": false,
+   "repo": "SuperInstance/merkle-tree",
    "status": "canonical",
    "zero_deps": false
   },
@@ -1576,6 +1789,20 @@
    "status": "canonical",
    "zero_deps": true
   },
+  "tack-and-tell": {
+   "basis": "executed: clone+manifest+root scan+cargo test --doc",
+   "contract_md": false,
+   "deps": [],
+   "detail": "",
+   "doctest": true,
+   "doctest_secs": 0.3,
+   "forbid_unsafe": true,
+   "id": "tack-and-tell",
+   "ready_for_agent": true,
+   "repo": "SuperInstance/tack-and-tell",
+   "status": "canonical",
+   "zero_deps": true
+  },
   "tda-rs": {
    "basis": "executed: clone+manifest+root scan+cargo test --doc",
    "contract_md": false,
@@ -1595,6 +1822,36 @@
    "repo": "SuperInstance/tda-rs",
    "status": "canonical",
    "zero_deps": false
+  },
+  "tempo-core": {
+   "basis": "executed: clone+manifest+root scan+cargo test --doc",
+   "contract_md": false,
+   "deps": [
+    "serde"
+   ],
+   "detail": "",
+   "doctest": true,
+   "doctest_secs": 2.9,
+   "forbid_unsafe": false,
+   "id": "tempo-core",
+   "ready_for_agent": false,
+   "repo": "SuperInstance/slackwater-rust",
+   "status": "canonical",
+   "zero_deps": false
+  },
+  "ternary-bloom-filter": {
+   "basis": "executed: clone+manifest+root scan+cargo test --doc",
+   "contract_md": false,
+   "deps": [],
+   "detail": "",
+   "doctest": true,
+   "doctest_secs": 0.1,
+   "forbid_unsafe": false,
+   "id": "ternary-bloom-filter",
+   "ready_for_agent": false,
+   "repo": "SuperInstance/ternary-bloom-filter",
+   "status": "canonical",
+   "zero_deps": true
   },
   "ternary-cell": {
    "basis": "executed: clone+manifest+root scan+cargo test --doc",
@@ -1654,13 +1911,13 @@
   },
   "ternary-graph": {
    "basis": "executed: clone+manifest+root scan+cargo test --doc",
-   "contract_md": false,
+   "contract_md": true,
    "deps": [
     "ternary-types"
    ],
    "detail": "",
    "doctest": true,
-   "doctest_secs": 1.6,
+   "doctest_secs": 1.3,
    "forbid_unsafe": true,
    "id": "ternary-graph",
    "ready_for_agent": false,
@@ -1684,15 +1941,57 @@
   },
   "ternary-lattice": {
    "basis": "executed: clone+manifest+root scan+cargo test --doc",
+   "contract_md": true,
+   "deps": [],
+   "detail": "",
+   "doctest": true,
+   "doctest_secs": 0.2,
+   "forbid_unsafe": true,
+   "id": "ternary-lattice",
+   "ready_for_agent": true,
+   "repo": "SuperInstance/ternary-lattice",
+   "status": "canonical",
+   "zero_deps": true
+  },
+  "ternary-matrix": {
+   "basis": "executed: clone+manifest+root scan+cargo test --doc",
    "contract_md": false,
    "deps": [],
    "detail": "",
    "doctest": true,
    "doctest_secs": 0.4,
    "forbid_unsafe": false,
-   "id": "ternary-lattice",
+   "id": "ternary-matrix",
    "ready_for_agent": false,
-   "repo": "SuperInstance/ternary-lattice",
+   "repo": "SuperInstance/ternary-matrix",
+   "status": "canonical",
+   "zero_deps": true
+  },
+  "ternary-priority-queue": {
+   "basis": "executed: clone+manifest+root scan+cargo test --doc",
+   "contract_md": false,
+   "deps": [],
+   "detail": "",
+   "doctest": true,
+   "doctest_secs": 0.1,
+   "forbid_unsafe": false,
+   "id": "ternary-priority-queue",
+   "ready_for_agent": false,
+   "repo": "SuperInstance/ternary-priority-queue",
+   "status": "canonical",
+   "zero_deps": true
+  },
+  "ternary-sketch": {
+   "basis": "executed: clone+manifest+root scan+cargo test --doc",
+   "contract_md": false,
+   "deps": [],
+   "detail": "",
+   "doctest": true,
+   "doctest_secs": 0.1,
+   "forbid_unsafe": false,
+   "id": "ternary-sketch",
+   "ready_for_agent": false,
+   "repo": "SuperInstance/ternary-sketch",
    "status": "canonical",
    "zero_deps": true
   },
@@ -1712,6 +2011,20 @@
    "status": "canonical",
    "zero_deps": false
   },
+  "ternary-version": {
+   "basis": "executed: clone+manifest+root scan+cargo test --doc",
+   "contract_md": false,
+   "deps": [],
+   "detail": "",
+   "doctest": true,
+   "doctest_secs": 0.3,
+   "forbid_unsafe": false,
+   "id": "ternary-version",
+   "ready_for_agent": false,
+   "repo": "SuperInstance/ternary-version",
+   "status": "canonical",
+   "zero_deps": true
+  },
   "token-stream": {
    "basis": "executed: clone+manifest+root scan+cargo test --doc",
    "contract_md": true,
@@ -1723,6 +2036,48 @@
    "id": "token-stream",
    "ready_for_agent": true,
    "repo": "SuperInstance/token-stream",
+   "status": "canonical",
+   "zero_deps": true
+  },
+  "tool-judge": {
+   "basis": "executed: clone+manifest+root scan+cargo test --doc",
+   "contract_md": false,
+   "deps": [],
+   "detail": "",
+   "doctest": true,
+   "doctest_secs": 0.5,
+   "forbid_unsafe": true,
+   "id": "tool-judge",
+   "ready_for_agent": true,
+   "repo": "SuperInstance/tool-judge-rust",
+   "status": "canonical",
+   "zero_deps": true
+  },
+  "triple-snap": {
+   "basis": "executed: clone+manifest+root scan+cargo test --doc",
+   "contract_md": false,
+   "deps": [],
+   "detail": "",
+   "doctest": true,
+   "doctest_secs": 0.4,
+   "forbid_unsafe": true,
+   "id": "triple-snap",
+   "ready_for_agent": true,
+   "repo": "SuperInstance/triple-snap",
+   "status": "canonical",
+   "zero_deps": true
+  },
+  "trit-algebra": {
+   "basis": "executed: clone+manifest+root scan+cargo test --doc",
+   "contract_md": false,
+   "deps": [],
+   "detail": "",
+   "doctest": true,
+   "doctest_secs": 0.4,
+   "forbid_unsafe": true,
+   "id": "trit-algebra",
+   "ready_for_agent": true,
+   "repo": "SuperInstance/trit-algebra",
    "status": "canonical",
    "zero_deps": true
   },
@@ -1771,5 +2126,5 @@
    "zero_deps": false
   }
  },
- "stamped": 113
+ "stamped": 137
 }

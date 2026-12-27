@@ -81,3 +81,5 @@ unstamped is not unready.
 MIT. Public by default; the push history is the timestamp.
 
 Lane A2 2026-12-27 (appended): stamp slice +24 canonical (113 stamped), ready_for_agent 27 -> 35 (fir-filter, interval-tree-rs, graph-search-rs, huffman-entropy, spectral-est, symplectic-opt, decision-tree-rs, wave-conservation: forbid-unsafe + zero-dep + doctest + CONTRACT.md). Real when_NOT_to_use +168 (218 -> 386). Contract cards +16 in flagship contracts/ (the 8 ready parts that lacked cards, plus the 8 newly ready).
+
+Lane B2 2026-12-27 (appended): stamped 137 (was 113; +24 newly stamped canonical), ready_for_agent 48 (was 35). Real when_NOT_to_use 414 (was 386; +28 outside-role replaced, quilt parts skipped pending Casey). Contract cards +9 in flagship contracts/ (bwt-compress, convex-hull-rs, cuda-assembler, freecps-core, penrose-memory, plato-lab-guard, rigid-body, ternary-lattice, ternary-graph). Synergy: near-miss routing in each card names the neighbouring part that wins, so COMBINATIONS handoffs can cite CONTRACT.md instead of source.
