@@ -31,9 +31,9 @@ say so in its contract — an honest odd shape beats a forced fit.
 
 ## Recipes
 
-`recipes/` holds assembly kits: parts already wired together,
+`RECIPES/` holds assembly kits: parts already wired together,
 compile-verified, for jobs that recur. Check the recipe index
-(`recipes/README.md`) before assembling from loose parts. A recipe
+(`RECIPES/README.md`) before assembling from loose parts. A recipe
 you improve goes back as a better recipe, with your mark on it.
 
 ## Maturity
@@ -59,10 +59,11 @@ marks, not because anyone was trained.
 
 Proven: the parts, the cell contract, the receipts discipline —
 they run today, see [README.md](README.md) and
-[QUICKSTART.md](QUICKSTART.md). Landing now: the catalog, the
-contract standard, and the recipes are being built by sibling
-crews and mirrored into `parts/`, `contracts/`, `recipes/` —
-pointers there say what is real and what is still coming.
+[QUICKSTART.md](QUICKSTART.md). Landing now: the catalog and the
+contract standard are being built by sibling crews and mirrored
+into `parts/` and `contracts/` — pointers there say what is real
+and what is still coming. `RECIPES/` is landed: 15 assembly kits,
+compile-verified, index at `RECIPES/README.md`.
 Planned, not yet proven: a true greenhorn test — a fresh minimal
 agent, this page only, measured on real jobs. Until that runs,
 treat this page as a chart, not a guarantee.
