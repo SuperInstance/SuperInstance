@@ -1,0 +1,33 @@
+[package]
+name = "recipes-verify"
+version = "0.1.0"
+edition = "2021"
+license = "MIT"
+publish = false
+description = "Compile+run harness: one bin per RECIPES/*.md example, verbatim."
+
+[dependencies]
+agent-perception = { git = "https://github.com/SuperInstance/agent-perception" } # 0.1.0, pending-registry
+bearing-uncertainty = "0.1.0"
+spectral-gap-cert = { git = "https://github.com/SuperInstance/spectral-gap-cert" } # 0.1.2, pending-registry
+conservation-core = "0.1.3"
+deadband-filter = "0.1.0"
+deadband-primitive = { git = "https://github.com/SuperInstance/deadband-primitive" } # 0.1.1, pending-registry
+e-process = { git = "https://github.com/SuperInstance/e-process" } # 0.1.0, pending-registry
+entropy-codec = "0.1.3"
+entropy-estimators = { git = "https://github.com/SuperInstance/entropy-estimators" } # 0.1.1, pending-registry
+escrow-budget = { git = "https://github.com/SuperInstance/escrow-budget" } # 0.1.0, pending-registry
+escrow-crdt = { git = "https://github.com/SuperInstance/escrow-crdt" } # 0.1.1, pending-registry
+evolving-state-ledger = { git = "https://github.com/SuperInstance/evolving-state-ledger" } # 0.1.1, pending-registry
+flux-vm-core = "0.1.3"
+fuel-meter = "0.1.0"
+gaussian-eisenstein = { git = "https://github.com/SuperInstance/gaussian-eisenstein" } # 0.1.1, pending-registry
+harmonic-entropy = { git = "https://github.com/SuperInstance/harmonic-entropy" } # 0.1.0, pending-registry
+invariant-flow = { git = "https://github.com/SuperInstance/invariant-flow" } # 0.1.1, pending-registry
+obstruction-consensus = { git = "https://github.com/SuperInstance/obstruction-consensus" } # 0.1.0, pending-registry
+plato-tile-core = "0.1.3"
+proof-carrying-decision = { git = "https://github.com/SuperInstance/proof-carrying-decision" } # 0.1.1, pending-registry
+sensor-geometry = { git = "https://github.com/SuperInstance/sensor-geometry" } # 0.1.1, pending-registry
+seqe-guard = { git = "https://github.com/SuperInstance/seqe-guard" } # 0.1.0, pending-registry
+spectral-gap = "0.1.0"
+splat-lattice = { git = "https://github.com/SuperInstance/splat-lattice" } # 0.2.1, pending-registry

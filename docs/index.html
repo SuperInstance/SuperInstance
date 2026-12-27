@@ -1,0 +1,363 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>SuperInstance Docs</title>
+<meta name="description" content="SuperInstance — Build intelligent agent fleets. Documentation, API reference, and SDKs.">
+<link rel="icon" type="image/svg+xml" href="https://superinstance-assets.casey-digennaro.workers.dev/favicon.svg">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet">
+<style>
+*, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+
+:root {
+  --bg: #0a0a0f;
+  --sidebar-bg: #0d0d14;
+  --card-bg: #12121a;
+  --accent: #00E6D6;
+  --accent-dim: rgba(0,230,214,0.15);
+  --text: #e0e0e8;
+  --text-dim: #8888a0;
+  --border: #1e1e2e;
+  --sidebar-w: 260px;
+  --font-text: 'Inter', system-ui, -apple-system, sans-serif;
+  --font-mono: 'JetBrains Mono', 'Fira Code', monospace;
+}
+
+html { scroll-behavior: smooth; }
+body { font-family: var(--font-text); background: var(--bg); color: var(--text); line-height: 1.6; }
+
+/* ── Sidebar ─────────────────────────────────────── */
+.sidebar {
+  position: fixed; top: 0; left: 0; bottom: 0;
+  width: var(--sidebar-w); background: var(--sidebar-bg);
+  border-right: 1px solid var(--border);
+  overflow-y: auto; z-index: 100;
+  padding: 52px 0 24px;
+  transition: transform 0.3s ease;
+}
+.sidebar-logo {
+  padding: 0 20px 20px; font-size: 1.1rem; font-weight: 700;
+  color: var(--accent); font-family: var(--font-mono);
+  border-bottom: 1px solid var(--border); margin-bottom: 12px;
+  display: flex; align-items: center; gap: 8px;
+}
+.sidebar-logo span { color: var(--text-dim); font-weight: 400; font-size: 0.8rem; }
+
+.sidebar-section { padding: 8px 0; }
+.sidebar-section-title {
+  padding: 6px 20px; font-size: 0.7rem; font-weight: 600;
+  text-transform: uppercase; letter-spacing: 0.08em;
+  color: var(--text-dim);
+}
+.sidebar a {
+  display: block; padding: 5px 20px 5px 28px;
+  color: var(--text); text-decoration: none;
+  font-size: 0.85rem; border-radius: 0;
+  transition: background 0.15s, color 0.15s;
+}
+.sidebar a:hover, .sidebar a.active {
+  background: var(--accent-dim); color: var(--accent);
+}
+.sidebar a.sub { padding-left: 40px; font-size: 0.8rem; color: var(--text-dim); }
+.sidebar a.sub:hover, .sidebar a.sub.active { color: var(--accent); }
+
+.sidebar a.hidden { display: none; }
+
+/* ── Hamburger ───────────────────────────────────── */
+.hamburger {
+  display: none; position: fixed; top: 14px; left: 14px; z-index: 200;
+  background: var(--card-bg); border: 1px solid var(--border);
+  color: var(--accent); font-size: 1.4rem; cursor: pointer;
+  width: 40px; height: 40px; border-radius: 8px;
+  align-items: center; justify-content: center; line-height: 1;
+}
+.overlay { display: none; position: fixed; inset: 0; background: rgba(0,0,0,0.6); z-index: 90; }
+
+/* ── Main ─────────────────────────────────────────── */
+.main {
+  margin-left: var(--sidebar-w);
+  min-height: 100vh; padding-top: 52px;
+  display: flex; flex-direction: column;
+}
+
+/* ── Search ───────────────────────────────────────── */
+.search-bar {
+  padding: 20px 40px; border-bottom: 1px solid var(--border);
+  background: var(--sidebar-bg);
+}
+.search-bar input {
+  width: 100%; max-width: 560px;
+  background: var(--card-bg); border: 1px solid var(--border);
+  color: var(--text); padding: 10px 16px 10px 40px;
+  border-radius: 8px; font-size: 0.9rem; font-family: var(--font-text);
+  outline: none; transition: border-color 0.2s;
+}
+.search-bar input:focus { border-color: var(--accent); }
+.search-wrap { position: relative; max-width: 560px; }
+.search-wrap .icon {
+  position: absolute; left: 14px; top: 50%; transform: translateY(-50%);
+  color: var(--text-dim); font-size: 0.9rem; pointer-events: none;
+}
+
+/* ── Content ──────────────────────────────────────── */
+.content { padding: 48px 40px; flex: 1; max-width: 900px; }
+
+.hero { margin-bottom: 48px; }
+.hero h1 {
+  font-size: 2.4rem; font-weight: 700; margin-bottom: 8px;
+  background: linear-gradient(135deg, var(--accent), #6bffc8);
+  -webkit-background-clip: text; -webkit-text-fill-color: transparent;
+  background-clip: text;
+}
+.hero p { font-size: 1.15rem; color: var(--text-dim); max-width: 520px; }
+
+/* ── Cards Grid ───────────────────────────────────── */
+.cards { display: grid; grid-template-columns: repeat(3, 1fr); gap: 16px; margin-bottom: 48px; }
+.card {
+  background: var(--card-bg); border: 1px solid var(--border);
+  border-radius: 12px; padding: 24px;
+  text-decoration: none; color: var(--text);
+  transition: border-color 0.2s, transform 0.15s, box-shadow 0.2s;
+}
+.card:hover {
+  border-color: var(--accent); transform: translateY(-2px);
+  box-shadow: 0 4px 20px rgba(0,230,214,0.08);
+}
+.card-icon { font-size: 1.6rem; margin-bottom: 12px; display: block; }
+.card h3 { font-size: 1rem; font-weight: 600; margin-bottom: 6px; }
+.card p { font-size: 0.85rem; color: var(--text-dim); line-height: 1.5; }
+
+/* ── Footer ───────────────────────────────────────── */
+.footer {
+  padding: 24px 40px; border-top: 1px solid var(--border);
+  font-size: 0.8rem; color: var(--text-dim);
+  display: flex; gap: 24px; flex-wrap: wrap; align-items: center;
+}
+.footer a { color: var(--accent); text-decoration: none; }
+.footer a:hover { text-decoration: underline; }
+
+/* ── Responsive ───────────────────────────────────── */
+@media (max-width: 860px) {
+  .sidebar { transform: translateX(-100%); }
+  .sidebar.open { transform: translateX(0); }
+  .overlay.open { display: block; }
+  .hamburger { display: flex; }
+  .main { margin-left: 0; }
+  .content { padding: 72px 20px 32px; }
+  .search-bar { padding: 16px 20px; }
+  .cards { grid-template-columns: repeat(2, 1fr); }
+}
+@media (max-width: 520px) {
+  .cards { grid-template-columns: 1fr; }
+  .hero h1 { font-size: 1.8rem; }
+}
+
+  /* Unified Top Nav */
+  .top-nav {
+    position: fixed; top: 0; left: 0; right: 0; z-index: 1000;
+    background: rgba(10,10,15,0.92); backdrop-filter: blur(16px);
+    border-bottom: 1px solid #1a1a2e; height: 52px;
+    display: flex; align-items: center; padding: 0 1.5rem; gap: 1.5rem;
+  }
+  .top-nav .nav-logo {
+    font-family: 'JetBrains Mono', monospace; font-weight: 700;
+    color: #00E6D6; text-decoration: none; font-size: 1rem;
+  }
+  .top-nav .nav-links { display: flex; gap: 0.25rem; }
+  .top-nav .nav-links a {
+    font-family: 'JetBrains Mono', monospace; font-size: 0.78rem;
+    color: #888; text-decoration: none; padding: 0.35rem 0.65rem;
+    border-radius: 6px; transition: all 0.15s;
+  }
+  .top-nav .nav-links a:hover, .top-nav .nav-links a.active {
+    color: #00E6D6; background: rgba(0,230,214,0.15);
+  }
+  .top-nav .nav-links a svg { vertical-align: middle; }
+  @media (max-width: 640px) {
+    .top-nav { padding: 0 0.75rem; gap: 0.5rem; }
+    .top-nav .nav-links { gap: 0; }
+    .top-nav .nav-links a { padding: 0.35rem 0.4rem; font-size: 0.7rem; }
+  }
+  /* Breadcrumb */
+  .breadcrumb {
+    font-family: 'JetBrains Mono', monospace; font-size: 0.78rem;
+    color: #888; display: flex; gap: 0.5rem; align-items: center;
+  }
+  .breadcrumb a { color: #00E6D6; text-decoration: none; }
+  .breadcrumb a:hover { text-decoration: underline; }
+  .breadcrumb .sep { color: #1a1a2e; }
+  /* Unified Footer */
+  .site-footer {
+    padding: 1.5rem 2rem; border-top: 1px solid #1a1a2e;
+    font-size: 0.8rem; color: #888;
+    display: flex; gap: 1.5rem; flex-wrap: wrap; align-items: center;
+  }
+  .site-footer a { color: #00E6D6; text-decoration: none; }
+  .site-footer a:hover { text-decoration: underline; }
+</style>
+</head>
+<body>
+
+<!-- Hamburger -->
+<!-- Unified Top Nav -->
+<nav class="top-nav">
+  <a href="index.html" class="nav-logo">⬡ SuperInstance</a>
+  <div class="nav-links">
+    <a href="index.html" class="active">Docs</a>
+    <a href="api.html">API</a>
+    <a href="playground.html">Playground</a>
+    <a href="status.html">Status</a>
+    <a href="https://github.com/superinstance" target="_blank" rel="noopener"><svg width="16" height="16" viewBox="0 0 16 16" fill="currentColor"><path d="M8 0C3.58 0 0 3.58 0 8c0 3.54 2.29 6.53 5.47 7.59.4.07.55-.17.55-.38 0-.19-.01-.82-.01-1.49-2.01.37-2.53-.49-2.69-.94-.09-.23-.48-.94-.82-1.13-.28-.15-.68-.52-.01-.53.63-.01 1.08.58 1.23.82.72 1.21 1.87.87 2.33.66.07-.52.28-.87.51-1.07-1.78-.2-3.64-.89-3.64-3.95 0-.87.31-1.59.82-2.15-.08-.2-.36-1.02.08-2.12 0 0 .67-.21 2.2.82.64-.18 1.32-.27 2-.27.68 0 1.36.09 2 .27 1.53-1.04 2.2-.82 2.2-.82.44 1.1.16 1.92.08 2.12.51.56.82 1.27.82 2.15 0 3.07-1.87 3.75-3.65 3.95.29.25.54.73.54 1.48 0 1.07-.01 1.93-.01 2.2 0 .21.15.46.55.38A8.013 8.013 0 0016 8c0-4.42-3.58-8-8-8z"></path></svg></a>
+  </div>
+</nav>
+<button class="hamburger" onclick="toggleSidebar()" aria-label="Menu">☰</button>
+<div class="overlay" id="overlay" onclick="toggleSidebar()"></div>
+
+<!-- Sidebar -->
+<aside class="sidebar" id="sidebar">
+  <div class="sidebar-logo">⬡ SuperInstance <span>docs</span></div>
+
+  <div class="sidebar-section">
+    <div class="sidebar-section-title">Getting Started</div>
+    <a href="onboarding.html" data-label="Quickstart">Quickstart</a>
+    <a href="onboarding.html" data-label="Installation">Installation</a>
+    <a href="hello-world.md" data-label="Hello World">Hello World</a>
+  </div>
+
+  <div class="sidebar-section">
+    <div class="sidebar-section-title">Concepts</div>
+    <a href="architecture.html" data-label="Conservation Law">Conservation Law</a>
+    <a href="concepts.html#fleet-model" data-label="Fleet Model">Fleet Model</a>
+    <a href="concepts.html#ternary-computing" data-label="Ternary Computing">Ternary Computing</a>
+    <a href="concepts.html#bottles-protocol" data-label="Bottles Protocol">Bottles Protocol</a>
+    <a href="concepts.html#t-minus-dispatcher" data-label="T-Minus Dispatcher">T-Minus Dispatcher</a>
+  </div>
+
+  <div class="sidebar-section">
+    <div class="sidebar-section-title">API Reference</div>
+    <a href="api.html#search" data-label="Search">Search</a>
+    <a href="api.html#similar" data-label="Similar">Similar</a>
+    <a href="api.html#recommend" data-label="Recommend">Recommend</a>
+    <a href="api.html#ingest" data-label="Ingest">Ingest</a>
+    <a href="api.html#stats" data-label="Stats Clusters Dashboard">Stats / Clusters / Dashboard</a>
+  </div>
+
+  <div class="sidebar-section">
+    <div class="sidebar-section-title">SDKs</div>
+    <a href="sdk-nodejs.html" data-label="Node.js tminus-client">Node.js <code style="font-family:var(--font-mono);font-size:0.8em;color:var(--accent)">tminus-client</code></a>
+    <a href="sdk-python.html" data-label="Python fleet SDK">Python <code style="font-family:var(--font-mono);font-size:0.8em;color:var(--accent)">fleet SDK</code></a>
+  </div>
+
+  <div class="sidebar-section">
+    <div class="sidebar-section-title">Examples</div>
+    <a href="playground.html" data-label="API Playground">API Playground</a>
+    <a href="examples.html#react-demo" data-label="React Demo">React Demo</a>
+  </div>
+
+  <div class="sidebar-section">
+    <a href="contributing.html" data-label="Contributing">Contributing</a>
+    <a href="changelog.html" data-label="Changelog">Changelog</a>
+  </div>
+</aside>
+
+<!-- Main -->
+<div class="main">
+  <!-- Search -->
+  <div class="search-bar">
+    <div class="search-wrap">
+      <span class="icon">⌕</span>
+      <input type="text" id="search" placeholder="Search docs…" autocomplete="off">
+    </div>
+  </div>
+
+  <!-- Content -->
+  <div class="breadcrumb"><a href="index.html">Docs</a> <span class="sep">›</span> Overview</div>
+  <div class="content">
+    <div class="hero">
+      <h1>SuperInstance Docs</h1>
+      <p>Build intelligent fleets that conserve energy. Everything you need to ship fast.</p>
+    </div>
+
+    <div class="cards">
+      <a class="card" href="onboarding.html">
+        <span class="card-icon">🚀</span>
+        <h3>Getting Started</h3>
+        <p>Install, configure, and run your first fleet in under five minutes.</p>
+      </a>
+      <a class="card" href="api.html">
+        <span class="card-icon">⚡</span>
+        <h3>API Reference</h3>
+        <p>Search, similarity, recommendations, ingestion — every endpoint covered.</p>
+      </a>
+      <a class="card" href="sdk-nodejs.html">
+        <span class="card-icon">📦</span>
+        <h3>SDKs</h3>
+        <p>Node.js and Python clients with full type support and streaming.</p>
+      </a>
+      <a class="card" href="architecture.html">
+        <span class="card-icon">🧠</span>
+        <h3>Concepts</h3>
+        <p>Conservation law, fleet model, ternary computing, and the T-Minus dispatcher.</p>
+      </a>
+      <a class="card" href="playground.html">
+        <span class="card-icon">🧪</span>
+        <h3>Examples</h3>
+        <p>Live API playground and React integration to copy-paste from.</p>
+      </a>
+      <a class="card" href="contributing.html">
+        <span class="card-icon">🤝</span>
+        <h3>Contributing</h3>
+        <p>Open source guide — PRs, issues, style conventions, and release process.</p>
+      </a>
+    </div>
+  </div>
+
+  <!-- Footer -->
+  <footer class="footer site-footer">
+    <span>© 2026 SuperInstance</span>
+    <a href="https://github.com/superinstance">GitHub</a>
+    <a href="/security.html">Security</a>
+  <a href="https://www.npmjs.com/~superinstance">npm</a>
+    <a href="https://fleet-vector-api.casey-digennaro.workers.dev/stats">API Status</a>
+  </footer>
+</div>
+
+<script>
+// ── Sidebar toggle (mobile) ──
+function toggleSidebar() {
+  document.getElementById('sidebar').classList.toggle('open');
+  document.getElementById('overlay').classList.toggle('open');
+}
+
+// ── Search filter ──
+const searchInput = document.getElementById('search');
+const sidebarLinks = document.querySelectorAll('.sidebar a[data-label]');
+const sections = document.querySelectorAll('.sidebar-section');
+
+searchInput.addEventListener('input', () => {
+  const q = searchInput.value.toLowerCase().trim();
+
+  sidebarLinks.forEach(link => {
+    const label = link.getAttribute('data-label').toLowerCase();
+    link.classList.toggle('hidden', q !== '' && !label.includes(q));
+  });
+
+  // Hide section titles if all links in that section are hidden
+  sections.forEach(sec => {
+    const links = sec.querySelectorAll('a[data-label]');
+    const anyVisible = [...links].some(l => !l.classList.contains('hidden'));
+    sec.style.display = anyVisible ? '' : 'none';
+  });
+});
+
+// ── Active link highlight ──
+const current = location.pathname.split('/').pop() || 'index.html';
+sidebarLinks.forEach(link => {
+  const href = link.getAttribute('href').split('#')[0];
+  if (href === current) link.classList.add('active');
+});
+</script>
+</body>
+</html>

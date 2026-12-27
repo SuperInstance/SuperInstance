@@ -1,0 +1,40 @@
+name: anti-strip guard
+on:
+  pull_request:
+  push:
+    branches: [main]
+permissions:
+  contents: read
+jobs:
+  anti-strip:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          fetch-depth: 0
+      - name: Count deleted files
+        env:
+          PR_TITLE: ${{ github.event.pull_request.title }}
+          PR_BODY: ${{ github.event.pull_request.body }}
+          BEFORE: ${{ github.event.before }}
+          EVENT_NAME: ${{ github.event_name }}
+          PR_BASE: ${{ github.event.pull_request.base.sha }}
+        run: |
+          set -eu
+          if [ "$EVENT_NAME" = "pull_request" ]; then
+            DELETED=$(git diff --diff-filter=D --name-only "$PR_BASE" HEAD | wc -l)
+            MARKER_TEXT="$PR_TITLE $PR_BODY"
+          else
+            if [ -z "$BEFORE" ] || [ "$BEFORE" = "0000000000000000000000000000000000000000" ]; then
+              echo "No base to diff; skipping."; exit 0
+            fi
+            DELETED=$(git diff --diff-filter=D --name-only "$BEFORE" HEAD | wc -l)
+            MARKER_TEXT=$(git log --format=%B "$BEFORE..HEAD" || true)
+          fi
+          echo "Deleted files: $DELETED"
+          if [ "$DELETED" -gt 20 ]; then
+            case "$MARKER_TEXT" in
+              *ALLOW-LARGE-DELETION*) echo "Marker present; large deletion approved." ;;
+              *) echo "::error::Deleting $DELETED files (>20) without ALLOW-LARGE-DELETION marker. See GUARD.md."; exit 1 ;;
+            esac
+          fi

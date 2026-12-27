@@ -1,0 +1,222 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Onboarding — SuperInstance</title>
+<meta name="description" content="SuperInstance — Build intelligent agent fleets. Documentation, API reference, and SDKs.">
+<link rel="icon" type="image/svg+xml" href="https://superinstance-assets.casey-digennaro.workers.dev/favicon.svg">
+<style>
+  @import url('https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@400;500;600;700&family=Inter:wght@400;500;600;700&display=swap');
+  :root {
+    --bg: #0a0a0f; --bg-elevated: #12121a; --bg-card: #16161f;
+    --bg-code: #1a1a25; --border: #2a2a3a; --text: #e4e4ed;
+    --text-muted: #8888a0; --accent: #00E6D6; --accent-dim: rgba(0,230,214,0.15);
+    --radius: 8px; --mono: 'JetBrains Mono', monospace; --sans: 'Inter', sans-serif;
+  }
+  * { margin: 0; padding: 0; box-sizing: border-box; }
+  body { font-family: var(--sans); background: var(--bg); color: var(--text); line-height: 1.7; }
+
+  nav {
+    position: fixed; top: 0; left: 0; right: 0; z-index: 100;
+    background: rgba(10,10,15,0.85); backdrop-filter: blur(20px);
+    border-bottom: 1px solid var(--border); padding: 0 2rem; height: 60px;
+    display: flex; align-items: center; gap: 2rem;
+  }
+  nav .logo { font-family: var(--mono); font-weight: 700; color: var(--accent); text-decoration: none; }
+  nav .nav-links { display: flex; gap: 0.25rem; }
+  nav .nav-links a {
+    font-family: var(--mono); font-size: 0.78rem; color: var(--text-muted);
+    text-decoration: none; padding: 0.35rem 0.65rem; border-radius: 6px;
+  }
+  nav .nav-links a:hover, nav .nav-links a.active { color: var(--accent); background: var(--accent-dim); }
+
+  .page-header {
+    margin-top: 52px; padding: 3rem 2rem 2rem; border-bottom: 1px solid var(--border);
+    background: linear-gradient(180deg, rgba(0,230,214,0.04) 0%, transparent 70%);
+  }
+  .page-header h1 { font-family: var(--mono); font-size: 2rem; margin-bottom: 0.5rem; }
+  .page-header p { color: var(--text-muted); max-width: 640px; }
+
+  main { max-width: 860px; margin: 0 auto; padding: 2rem 2rem 6rem; }
+
+  h2 {
+    font-family: var(--mono); font-size: 1.3rem; margin: 2.5rem 0 1rem;
+    padding-bottom: 0.5rem; border-bottom: 1px solid var(--border);
+    scroll-margin-top: 80px;
+  }
+  h3 { font-family: var(--mono); font-size: 1.05rem; margin: 1.5rem 0 0.75rem; color: var(--accent); }
+  p { margin: 0.75rem 0; }
+  ul { margin: 0.75rem 0; padding-left: 1.5rem; }
+  li { margin: 0.35rem 0; color: var(--text-muted); }
+  code { font-family: var(--mono); font-size: 0.85em; background: var(--bg-code); padding: 0.15em 0.4em; border-radius: 4px; }
+
+  pre {
+    background: var(--bg-code); border: 1px solid var(--border);
+    border-radius: var(--radius); padding: 1rem 1.25rem;
+    overflow-x: auto; font-family: var(--mono); font-size: 0.82rem;
+    line-height: 1.6; margin: 1rem 0;
+  }
+  pre .comment { color: #5a5a72; }
+
+  .note {
+    background: var(--accent-dim); border-left: 3px solid var(--accent);
+    border-radius: 0 var(--radius) var(--radius) 0;
+    padding: 1rem 1.25rem; font-size: 0.9rem; margin: 1.5rem 0;
+  }
+  .note strong { color: var(--accent); }
+
+  table { width: 100%; border-collapse: collapse; margin: 1rem 0; font-size: 0.9rem; }
+  th { text-align: left; font-family: var(--mono); color: var(--accent); padding: 0.5rem; border-bottom: 1px solid var(--border); }
+  td { padding: 0.5rem; border-bottom: 1px solid var(--border); color: var(--text-muted); }
+
+  .step-num {
+    display: inline-flex; align-items: center; justify-content: center;
+    width: 28px; height: 28px; border-radius: 50%;
+    background: var(--accent-dim); color: var(--accent);
+    font-family: var(--mono); font-size: 0.85rem; font-weight: 700;
+    margin-right: 0.5rem;
+  }
+
+  footer { text-align: center; padding: 3rem 2rem; border-top: 1px solid var(--border); color: #5a5a72; font-size: 0.85rem; }
+  footer a { color: var(--accent); text-decoration: none; }
+
+  @media (max-width: 640px) {
+    nav { padding: 0 1rem; } nav .nav-links { display: none; }
+    main { padding: 1.5rem 1rem 4rem; }
+  }
+
+  /* Unified Top Nav */
+  .top-nav {
+    position: fixed; top: 0; left: 0; right: 0; z-index: 1000;
+    background: rgba(10,10,15,0.92); backdrop-filter: blur(16px);
+    border-bottom: 1px solid #1a1a2e; height: 52px;
+    display: flex; align-items: center; padding: 0 1.5rem; gap: 1.5rem;
+  }
+  .top-nav .nav-logo {
+    font-family: 'JetBrains Mono', monospace; font-weight: 700;
+    color: #00E6D6; text-decoration: none; font-size: 1rem;
+  }
+  .top-nav .nav-links { display: flex; gap: 0.25rem; }
+  .top-nav .nav-links a {
+    font-family: 'JetBrains Mono', monospace; font-size: 0.78rem;
+    color: #888; text-decoration: none; padding: 0.35rem 0.65rem;
+    border-radius: 6px; transition: all 0.15s;
+  }
+  .top-nav .nav-links a:hover, .top-nav .nav-links a.active {
+    color: #00E6D6; background: rgba(0,230,214,0.15);
+  }
+  .top-nav .nav-links a svg { vertical-align: middle; }
+  @media (max-width: 640px) {
+    .top-nav { padding: 0 0.75rem; gap: 0.5rem; }
+    .top-nav .nav-links { gap: 0; }
+    .top-nav .nav-links a { padding: 0.35rem 0.4rem; font-size: 0.7rem; }
+  }
+  /* Breadcrumb */
+  .breadcrumb {
+    font-family: 'JetBrains Mono', monospace; font-size: 0.78rem;
+    color: #888; display: flex; gap: 0.5rem; align-items: center;
+  }
+  .breadcrumb a { color: #00E6D6; text-decoration: none; }
+  .breadcrumb a:hover { text-decoration: underline; }
+  .breadcrumb .sep { color: #1a1a2e; }
+  /* Unified Footer */
+  .site-footer {
+    padding: 1.5rem 2rem; border-top: 1px solid #1a1a2e;
+    font-size: 0.8rem; color: #888;
+    display: flex; gap: 1.5rem; flex-wrap: wrap; align-items: center;
+  }
+  .site-footer a { color: #00E6D6; text-decoration: none; }
+  .site-footer a:hover { text-decoration: underline; }
+</style>
+</head>
+<body>
+
+<!-- Unified Top Nav -->
+<nav class="top-nav">
+  <a href="index.html" class="nav-logo">⬡ SuperInstance</a>
+  <div class="nav-links">
+    <a href="index.html">Docs</a>
+    <a href="api.html">API</a>
+    <a href="playground.html">Playground</a>
+    <a href="status.html">Status</a>
+    <a href="https://github.com/superinstance" target="_blank" rel="noopener"><svg width="16" height="16" viewBox="0 0 16 16" fill="currentColor"><path d="M8 0C3.58 0 0 3.58 0 8c0 3.54 2.29 6.53 5.47 7.59.4.07.55-.17.55-.38 0-.19-.01-.82-.01-1.49-2.01.37-2.53-.49-2.69-.94-.09-.23-.48-.94-.82-1.13-.28-.15-.68-.52-.01-.53.63-.01 1.08.58 1.23.82.72 1.21 1.87.87 2.33.66.07-.52.28-.87.51-1.07-1.78-.2-3.64-.89-3.64-3.95 0-.87.31-1.59.82-2.15-.08-.2-.36-1.02.08-2.12 0 0 .67-.21 2.2.82.64-.18 1.32-.27 2-.27.68 0 1.36.09 2 .27 1.53-1.04 2.2-.82 2.2-.82.44 1.1.16 1.92.08 2.12.51.56.82 1.27.82 2.15 0 3.07-1.87 3.75-3.65 3.95.29.25.54.73.54 1.48 0 1.07-.01 1.93-.01 2.2 0 .21.15.46.55.38A8.013 8.013 0 0016 8c0-4.42-3.58-8-8-8z"></path></svg></a>
+  </div>
+</nav>
+
+<section class="page-header">
+  <h1>🚀 Onboarding Guide</h1>
+  <p>Install the SDK, start a dispatcher, and build your first agent in 5 minutes.</p>
+</section>
+<div class="breadcrumb"><a href="index.html">Docs</a> <span class="sep">›</span> Getting Started</div>
+
+<main>
+
+<h2 id="prereqs">Prerequisites</h2>
+<ul>
+  <li><strong>Node.js 18+</strong> — check with <code>node -v</code></li>
+  <li><strong>npm</strong> or <strong>pnpm</strong></li>
+  <li><em>(Optional)</em> Docker + Docker Compose for the full fleet stack</li>
+</ul>
+
+<h2 id="step1"><span class="step-num">1</span> Install the Client</h2>
+<pre>npm install @superinstance/tminus-client</pre>
+
+<h2 id="step2"><span class="step-num">2</span> Start a Local Dispatcher</h2>
+
+<h3>Option A — Docker (full stack)</h3>
+<pre>docker compose up -d</pre>
+
+<h3>Option B — Standalone dispatcher</h3>
+<pre>npm install @superinstance/tminus-dispatcher
+TMINUS_HOST=127.0.0.1 node node_modules/@superinstance/tminus-dispatcher/src/index.js
+<span class="comment"># → ws://localhost:8765</span></pre>
+
+<div class="note"><strong>Tip:</strong> Leave this running in a separate terminal.</div>
+
+<h2 id="step3"><span class="step-num">3</span> Your First Two Agents</h2>
+<p>The <a href="hello-world.md">hello-world tutorial</a> builds them in fifteen minutes and explains every line. For something quicker, the
+<a href="https://github.com/SuperInstance/SuperInstance/blob/main/QUICKSTART.md">quickstart</a> has four small programs in five minutes.</p>
+
+<div class="note"><strong>Lifecycle:</strong> register → subscribe → cued → primed → fire → report</div>
+
+<h2 id="step5"><span class="step-num">4</span> Explore the Fleet API</h2>
+<pre><span class="comment"># Search crates semantically</span>
+curl -X POST https://fleet-vector-api.casey-digennaro.workers.dev/search \
+  -H "Content-Type: application/json" \
+  -d '{"query": "web framework", "topK": 5}'
+
+<span class="comment"># Get index stats</span>
+curl https://fleet-vector-api.casey-digennaro.workers.dev/stats</pre>
+
+<h2 id="troubleshooting">Troubleshooting</h2>
+<table>
+  <tr><th>Problem</th><th>Fix</th></tr>
+  <tr><td><code>Connection refused</code> on ws://localhost:8765</td><td>Dispatcher isn't running. Start it (Step 2).</td></tr>
+  <tr><td><code>npm install</code> fails with 404</td><td>Install from GitHub: <code>npm install SuperInstance/tminus-client</code>.</td></tr>
+  <tr><td><code>SyntaxError: Cannot use import statement</code></td><td>Use <code>.mjs</code> extension or add <code>"type": "module"</code> to package.json.</td></tr>
+  <tr><td>Docker ports already in use</td><td><code>docker compose down</code> then <code>docker compose up -d</code>.</td></tr>
+  <tr><td>Agent not receiving tasks</td><td>A cue goes to an agent's <code>id</code>, not its name. <code>curl localhost:8765/agents</code> lists both.</td></tr>
+</table>
+
+<h2 id="next">Next Steps</h2>
+<ul>
+  <li><a href="architecture.html">Architecture &amp; Core Concepts</a> — understand the t-minus protocol and conservation law</li>
+  <li><a href="api.html">Fleet Vector API</a> — semantic crate search and gap analysis</li>
+  <li><a href="hello-world.md">Hello World Tutorial</a> — build a two-agent system</li>
+  <li><strong>Python SDK</strong> — <code>pip install superinstance</code> for persistent memory and spectral balance</li>
+</ul>
+
+</main>
+
+<!-- Unified Footer -->
+<footer class="site-footer">
+  <span>© 2026 SuperInstance</span>
+  <a href="https://github.com/superinstance">GitHub</a>
+  <a href="/security.html">Security</a>
+  <a href="https://www.npmjs.com/~superinstance">npm</a>
+  <a href="status.html">API Status</a>
+</footer>
+
+</body>
+</html>
