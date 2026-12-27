@@ -270,3 +270,30 @@ New here. Read in this order:
 ## New crew, and the agents who join like crew
 
 **[GREENHORN.md](GREENHORN.md)** — the short page a minimal agent loads first: scan the catalog of parts, read a part's contract before its source, start from a recipe when one fits, and trust each part exactly as far as its maturity stamp. The catalog, contracts, and recipes live in [`parts/`](parts/README.md), [`contracts/`](contracts/README.md), and [`recipes/`](recipes/README.md). Nobody stops the boat to train you; this is how you become useful anyway.
+
+---
+
+## For a minimal agent: catalog, contract, recipe (landed 2026-12-27)
+
+New crew, human or agent, load in tiers and stop as soon as you can work
+(full page: [GREENHORN.md](GREENHORN.md)):
+
+1. **Tier 1 — catalog:** [`parts/PARTS.jsonl`](parts/PARTS.jsonl) — one line
+   per part (778 parts (381 canonical, 379 experimental, 18 deprecated); 16 ready_for_agent). Pick `canonical`, heed `when_NOT_to_use` and
+   `replaces`, trust `ready_for_agent` exactly as far as
+   [`parts/MATURITY.md`](parts/MATURITY.md) proves it. Near miss? The
+   `when_NOT_to_use` line names the part you actually want.
+2. **Tier 2 — contract:** [`contracts/`](contracts/README.md) — 20 verified
+   contract cards (exact signatures, compilable example, refusals,
+   invariants) plus the standard in [STANDARDS.md](STANDARDS.md). Enough to
+   wire a part in without reading its guts.
+3. **Tier 3 — source:** only when the contract is not enough: you are fixing
+   it, extending it, or it surprised you.
+
+Assembly kits that already compose: [`recipes/`](recipes/INDEX.md) — 15
+compile-and-run-verified recipes with their harness in `recipes/verify/`.
+Parts that go together are named there, brick by brick. Improve a recipe or
+prove a part further? Send it back better, with your mark on it — that is
+how the catalog grows. Regenerate, never hand-edit:
+`scripts/generate_parts.py` + `scripts/maturity_stamp.py` (see
+[`parts/PARTS-README.md`](parts/PARTS-README.md)).

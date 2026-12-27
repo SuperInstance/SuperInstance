@@ -15,3 +15,18 @@ outputs, freshness, dependencies, receipts.
 
 Until it lands, this file is a pointer. See
 [../GREENHORN.md](../GREENHORN.md).
+
+---
+
+## Landed 2026-12-27 (appended; pointer above kept as history)
+
+20 verified contract cards are here, one per canonical part:
+[bayesopt-core](bayesopt-core.md), [coboundary-core](coboundary-core.md), [conservation-core](conservation-core.md), [conservation-sheaf-flow](conservation-sheaf-flow.md), [constraint-diffusion](constraint-diffusion.md), [edge-conservation](edge-conservation.md), [entropy-codec](entropy-codec.md), [ergodic-transport](ergodic-transport.md), [evolving-state-ledger](evolving-state-ledger.md), [flux-algebra](flux-algebra.md), [flux-vm-core](flux-vm-core.md), [invariant-flow](invariant-flow.md), [plato-tile-core](plato-tile-core.md), [proof-carrying-decision](proof-carrying-decision.md), [sensor-geometry](sensor-geometry.md), [si-commitment-scheme](si-commitment-scheme.md), [si-homomorphic-hash](si-homomorphic-hash.md), [si-zero-knowledge](si-zero-knowledge.md), [splat-lattice](splat-lattice.md), [west-african-math](west-african-math.md).
+Each card: ~5-line compile-verified example, exact public signatures,
+refusal/error variants, invariants, when-NOT-to-use. The identical
+`CONTRACT.md` lives at each part's own repo root; the standard is
+[`../STANDARDS.md`](../STANDARDS.md), generator
+`../scripts/generate_contract.py`. Near miss: check the catalog line in
+[`../parts/PARTS.jsonl`](../parts/PARTS.jsonl) first — `when_NOT_to_use`
+routes you to the right part. Add a card for a part you prove; keep the
+example compiling.
