@@ -1,6 +1,6 @@
 # All our Rust crates
 
-690 crates, each one read in full, in December 2026. Many began as sketches, some with grand names. This page says plainly what each one does, and whether to use it.
+688 crates, each one read in full, in December 2026. Many began as sketches, some with grand names. This page says plainly what each one does, and whether to use it.
 
 **Start here:**
 
@@ -8,7 +8,6 @@
 |---|---|
 | [`constraint-theory-core`](https://crates.io/crates/constraint-theory-core) | Exact directions, whole-number control arithmetic, and golden cells on the sphere. |
 | [`first-bits`](https://crates.io/crates/first-bits) | Exact nearest vectors, fast, by reading the first bits first. |
-| [`by-bearing`](https://crates.io/crates/by-bearing) | How far away something is, from its direction alone. |
 | [`fair-shake`](https://crates.io/crates/fair-shake) | Fair shuffles and weighted picks that others can check afterwards. |
 | [`qthe`](https://crates.io/crates/qthe) | Votes that can say "not known yet", with a bound on the doubt. |
 | [`undisguise`](https://crates.io/crates/undisguise) | Whether two neural networks are the same one in disguise. |
@@ -20,7 +19,7 @@
 
 | | Crates | |
 |---|---|---|
-| **good** | 145 | Read or repaired, tested, and that version is on crates.io |
+| **good** | 143 | Read or repaired, tested, and that version is on crates.io |
 | wait for *version* | 302 | Repaired on GitHub, not on crates.io yet. The one there now has faults |
 | has known faults | 76 | Do not use yet |
 | use *another* | 54 | Another crate does the same, better |
@@ -480,7 +479,6 @@
 | [`branch-rct`](https://crates.io/crates/branch-rct) 0.1.0 | Tabulates two-arm outcomes by stratum and computes Fisher exact, Mantel-Haenszel odds ratio and Wilson intervals. | **good** |
 | [`bridgekeeper`](https://crates.io/crates/bridgekeeper) 1.0.0 | A small loopback HTTP daemon that forwards chat, embedding and speech-to-text requests to two local model servers and reports their health. | **good** |
 | [`bwt-compress`](https://crates.io/crates/bwt-compress) 0.2.0 | The Burrows-Wheeler transform, for compression. | **good** |
-| [`by-bearing`](https://crates.io/crates/by-bearing) ? | How far away something is, from its direction alone. | **good** |
 | [`cargo-line-tycoon-substrate`](https://crates.io/crates/cargo-line-tycoon-substrate) 0.2.0 | FNV-1a hashing, six regex prompt-injection flags, a hashed state cell and an in-memory message router with simple delivery rules. | **good** |
 | [`categorical-agents`](https://crates.io/crates/categorical-agents) 0.1.3 | What agents can do, as objects of category theory. | **good** |
 | [`causal-graph`](https://crates.io/crates/causal-graph) 0.1.0 | A DAG with cycle-rejecting edge insert, Kahn topological sort, ancestor/descendant and lowest-common-ancestor queries. | **good** |
@@ -541,7 +539,6 @@
 | [`transition-channel`](https://crates.io/crates/transition-channel) 0.1.0 | A harness that runs ksim simulations through ba-capacity and branch-rct to re-run two published experiment results. | **good** |
 | [`triple-snap`](https://crates.io/crates/triple-snap) 0.1.3 | Snaps measurements to exact Pythagorean coordinates. | **good** |
 | [`undisguise`](https://crates.io/crates/undisguise) 0.1.0 | Whether two neural networks are the same one in disguise. | **good** |
-| [`which-way`](https://crates.io/crates/which-way) ? | How strongly a push acts, measured with a coin. | **good** |
 | [`ab-testing`](https://crates.io/crates/ab-testing) 0.1.0 | Compares two variants with a 2x2 chi-squared statistic and a Welch t statistic, using made-up p-value formulas. | wait for 0.1.1 |
 | [`agent-contrapuntal`](https://crates.io/crates/agent-contrapuntal) 0.1.0 | Scores two integer note lines against a few counterpoint rules and an average interval consonance. | wait for 0.2.0 |
 | [`agent-fermata`](https://crates.io/crates/agent-fermata) 0.1.0 | Timer-based pause objects with resume conditions, an event-gap detector and a periodic breath flag. | wait for 0.2.0 |
