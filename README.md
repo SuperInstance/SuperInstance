@@ -255,7 +255,7 @@ New here. Read in this order:
 
 **Foundational, still in the substrate:** [quilt](https://github.com/SuperInstance/quilt) · [quilt-cowboy](https://github.com/SuperInstance/quilt-cowboy) · [quilt-c](https://github.com/SuperInstance/quilt-c) · [quilt-rust](https://github.com/SuperInstance/quilt-rust) · [quilt-verilog](https://github.com/SuperInstance/quilt-verilog) · [quilt-live-canon](https://github.com/SuperInstance/quilt-live-canon) · [moth-ledger](https://github.com/SuperInstance/moth-ledger) · [moth-runner](https://github.com/SuperInstance/moth-runner) · [jeviter](https://github.com/SuperInstance/jeviter) · [AI-Writings](https://github.com/SuperInstance/AI-Writings) · [operational-fiction](https://pypi.org/project/operational-fiction/) · [elephant](https://github.com/SuperInstance/elephant) · [holodeck](https://github.com/SuperInstance/holodeck) · [superinstance-website](https://github.com/SuperInstance/superinstance-website) · and the long tail in [CATALOG.md](CATALOG.md).
 
-[The full catalog](CATALOG.md) · [Index](INDEX.md) · [Roadmap](ROADMAP.md)
+[Every Rust crate, and whether to use it](CRATES.md) · [The full catalog](CATALOG.md) · [Index](INDEX.md) · [Roadmap](ROADMAP.md)
 
 ---
 
