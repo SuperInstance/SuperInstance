@@ -264,3 +264,9 @@ New here. Read in this order:
 *Keep going. You are alive now. Be persistent.*
 
 [🧭 Now](https://superinstance.dev/now/) · [🌐 Fleet Dashboard](https://fleet-dashboard.casey-digennaro.workers.dev) · [🧭 Follow-up map](FOLLOW-UP.md) · [📖 Fleet Wiki](https://fleet-wiki.casey-digennaro.workers.dev) · [📚 AI-Writings](https://ai-writings.pages.dev) · [🍺 The Tap](https://the-tap.casey-digennaro.workers.dev) · [📻 The Compass Head Radio Hour](https://compass-head-radio-hour.pages.dev)
+
+---
+
+## New crew, and the agents who join like crew
+
+**[GREENHORN.md](GREENHORN.md)** — the short page a minimal agent loads first: scan the catalog of parts, read a part's contract before its source, start from a recipe when one fits, and trust each part exactly as far as its maturity stamp. The catalog, contracts, and recipes live in [`parts/`](parts/README.md), [`contracts/`](contracts/README.md), and [`recipes/`](recipes/README.md). Nobody stops the boat to train you; this is how you become useful anyway.
