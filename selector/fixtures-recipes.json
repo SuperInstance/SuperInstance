@@ -1,0 +1,62 @@
+[
+ {
+  "file": "01-bounded-control-loop.md",
+  "text": "# Bounded Control Loop\nTask: Run a control/state loop that cannot blow up, wakes only on real change, and ledgers every write.\nBricks: deadband-primitive 0.1.1 (pending-registry); invariant-flow 0.1.1 (pending-registry); evolving-state-ledger 0.1.1 (pending-registry). Verified compile+run 2026-12-27 (verify/RESULTS.md).\nWhen NOT to use: the true budget genuinely grows/shrinks undeclared, or you need stiff/accuracy-first integration (invariant != accuracy).\n"
+ },
+ {
+  "file": "02-safe-multi-agent-delegation.md",
+  "text": "# Safe Multi-Agent Delegation\nTask: Delegate a shared budget to sub-agents so retries, partitions and late completions cannot double-spend.\nBricks: escrow-budget 0.1.0 (pending-registry); escrow-crdt 0.1.1 (pending-registry); conservation-core 0.1.3 (published). Verified compile+run 2026-12-27 (verify/RESULTS.md).\nWhen NOT to use: one process/one writer with no retries or partitions (a plain counter is cheaper), or Byzantine agents (needs signatures).\n"
+ },
+ {
+  "file": "03-peek-proof-monitoring.md",
+  "text": "# Peek-Proof Monitoring\nTask: Monitor a stream / many hypotheses, peek after every observation, and stop early without inflating error.\nBricks: e-process 0.1.0 (pending-registry); seqe-guard 0.1.0 (pending-registry); proof-carrying-decision 0.1.1 (pending-registry). Verified compile+run 2026-12-27 (verify/RESULTS.md).\nWhen NOT to use: a single fixed-horizon test with no peeking (a z-test is more powerful), or unbounded/heavy-tailed data outside [0,1].\n"
+ },
+ {
+  "file": "04-exact-compression-telemetry.md",
+  "text": "# Exact Compression & Telemetry\nTask: Send telemetry only on real change, price its entropy honestly, and compress with a measured-redundancy codec.\nBricks: harmonic-entropy 0.1.0 (pending-registry); entropy-codec 0.1.3 (published); deadband-filter 0.1.0 (published). Verified compile+run 2026-12-27 (verify/RESULTS.md).\nWhen NOT to use: already-compressed/encrypted bytes (entropy ~8 bits/byte, nothing to win) or lossy summaries are acceptable.\n"
+ },
+ {
+  "file": "05-conservation-audit-pipeline.md",
+  "text": "# Conservation Audit Pipeline\nTask: Audit any transform pipeline: declare the budget, run it, prove nothing leaked and price how mixed it is.\nBricks: conservation-core 0.1.3 (published); fuel-meter 0.1.0 (published). Verified compile+run 2026-12-27 (verify/RESULTS.md).\nWhen NOT to use: the quantity is not actually conserved (creation/destruction is the point) \u2014 declare spend explicitly instead.\n"
+ },
+ {
+  "file": "06-spectral-gap-certificate-check.md",
+  "text": "# Spectral Gap Certificate Check\nTask: Decide if a graph/gossip topology mixes fast enough, with a certificate a third party can re-check.\nBricks: spectral-gap 0.1.0 (published); spectral-gap-cert 0.1.2 (pending-registry, canonical certifier \u2014 certified-spectral-gap is the deprecated duplicate, do not use it); conservation-core 0.1.3 (published). Verified compile+run 2026-12-27 (verify/RESULTS.md).\nWhen NOT to use: directed/time-varying graphs, large graphs for the exact certificate (spectral-gap-cert refuses n > 24; use spectral-gap alone there), or you only need a rough eigenvalue (a float eigensolver is less code).\n"
+ },
+ {
+  "file": "07-exact-rotation-tracking.md",
+  "text": "# Exact Rotation Tracking\nTask: Track heading/tilt with zero norm drift using exact integer rotors (overflow is a typed error, not silent drift).\nBricks: sensor-geometry 0.1.1 (pending-registry); gaussian-eisenstein 0.1.1 (pending-registry). Verified compile+run 2026-12-27 (verify/RESULTS.md).\nWhen NOT to use: you need arbitrary float angles at sensor rate (exact rotors buy determinism, not accuracy), or full SO(3) quaternions.\n"
+ },
+ {
+  "file": "08-snap-sampled-sensor-loop.md",
+  "text": "# Snap-Sampled Sensor Loop\nTask: Sample a sensor on boundary crossings under a hard budget instead of polling on a fixed clock.\nBricks: sensor-geometry 0.1.1 (pending-registry); deadband-filter 0.1.0 (published). Verified compile+run 2026-12-27 (verify/RESULTS.md).\nWhen NOT to use: offline interpolation/reconstruction is the product, or noise sigma > delta/3 (snap becomes an outlier magnet).\n"
+ },
+ {
+  "file": "09-splat-mass-budget-pruning.md",
+  "text": "# Splat Mass-Budget Pruning\nTask: Prune/update a Gaussian-splat scene under a hard count/token budget, deterministically.\nBricks: splat-lattice 0.2.1 (pending-registry); conservation-core 0.1.3 (published). Verified compile+run 2026-12-27 (verify/RESULTS.md).\nWhen NOT to use: quality is judged perceptually with no hard budget, or splats carry view-dependent terms mass ignores.\n"
+ },
+ {
+  "file": "10-entropy-budget-codec-choice.md",
+  "text": "# Entropy-Budget Codec Choice\nTask: Choose a codec by measured redundancy against an honest entropy estimate that refuses when data is too thin.\nBricks: entropy-codec 0.1.3 (published); entropy-estimators 0.1.1 (pending-registry); harmonic-entropy 0.1.0 (pending-registry). Verified compile+run 2026-12-27 (verify/RESULTS.md).\nWhen NOT to use: streaming/unknown distribution (estimate goes stale), or a standard format (zstd) is required for interop.\n"
+ },
+ {
+  "file": "11-tile-pipeline.md",
+  "text": "# Tile Pipeline\nTask: Ingest knowledge tiles through validate -> score -> dedup -> store with identity/provenance conserved.\nBricks: plato-tile-core 0.1.3 (published). Verified compile+run 2026-12-27 (verify/RESULTS.md).\nWhen NOT to use: free-form documents with no identity/versioning, or semantic (embedding) dedup is required, not exact/Jaccard.\n"
+ },
+ {
+  "file": "12-fuel-metered-vm-job.md",
+  "text": "# Fuel-Metered VM Job\nTask: Run an untrusted job in a VM whose fuel is conserved and split/refunded like a budget.\nBricks: flux-vm-core 0.1.3 (published); fuel-meter 0.1.0 (published). Verified compile+run 2026-12-27 (verify/RESULTS.md).\nWhen NOT to use: you need host syscalls/network/GPU inside the job (effects belong to the host), or native speed.\n"
+ },
+ {
+  "file": "13-honest-uncertainty-estimate.md",
+  "text": "# Honest-Uncertainty Estimate\nTask: Estimate a position/quantity only when the geometry/data can support it; otherwise return a typed refusal.\nBricks: bearing-uncertainty 0.1.0 (published); e-process 0.1.0 (pending-registry). Verified compile+run 2026-12-27 (verify/RESULTS.md).\nWhen NOT to use: a point estimate is contractually required even when unobservable, or priors/Bayes already encode the geometry.\n"
+ },
+ {
+  "file": "14-perception-check-scheduling.md",
+  "text": "# Perception-Check Scheduling\nTask: Decide when an agent should pay to look at the world: deadband skip, tell snap-check, staleness deadline, budget.\nBricks: agent-perception 0.1.0 (pending-registry); deadband-filter 0.1.0 (published); fuel-meter 0.1.0 (published). Verified compile+run 2026-12-27 (verify/RESULTS.md).\nWhen NOT to use: looking is free (just look), or misses are catastrophic and unbounded checking is the correct policy.\n"
+ },
+ {
+  "file": "15-consensus-obstruction-check.md",
+  "text": "# Consensus Obstruction Check\nTask: Measure whether disagreement is a real cycle (no scores explain it) before running a consensus protocol.\nBricks: obstruction-consensus 0.1.0 (pending-registry); spectral-gap 0.1.0 (published). Verified compile+run 2026-12-27 (verify/RESULTS.md).\nWhen NOT to use: disagreement is just noise/lag (gossip will converge), or you need Byzantine agreement, not a measurement.\n"
+ }
+]
