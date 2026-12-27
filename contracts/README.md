@@ -38,3 +38,19 @@ example compiling.
 ## Landed 2026-12-27 lane B2 (appended)
 
 9 more verified contract cards: [bwt-compress](bwt-compress.md), [convex-hull-rs](convex-hull-rs.md), [cuda-assembler](cuda-assembler.md), [penrose-memory](penrose-memory.md), [plato-lab-guard](plato-lab-guard.md), [rigid-body](rigid-body.md), [ternary-lattice](ternary-lattice.md), [ternary-graph](ternary-graph.md), [freecps-core](freecps-core.md). 8 complete the near-ready set (forbid-unsafe + zero-dep + doctest + CONTRACT, now ready_for_agent; ternary-graph carries one flagged dep, ternary-types). Identical CONTRACT.md lives at each part's repo/crate root; examples compile-verified (`cargo test --example contract_example` + `--doc`, ProArt). Flagged, not done: constraint-theory-core and edge-conservation cannot take forbid(unsafe_code) yet (unsafe SIMD / unsafe in tests) - see maturity detail.
+
+## Landed 2026-12-27 catalog-next (appended)
+
+10 more verified contract cards, completing the ready_for_agent set
+lacking a flagship card: [arithmetic-code](arithmetic-code.md),
+[compress-huffman-rs](compress-huffman-rs.md),
+[fair-shake](fair-shake.md), [graph-coloring-rs](graph-coloring-rs.md),
+[plato-deploy-policy](plato-deploy-policy.md),
+[tack-and-tell](tack-and-tell.md),
+[ternary-consensus](ternary-consensus.md),
+[token-stream](token-stream.md), [tool-judge](tool-judge.md),
+[triple-snap](triple-snap.md). Identical CONTRACT.md lives at each
+part's repo root (fair-shake, tack-and-tell, tool-judge and
+triple-snap gained theirs this slice, patch bumps enqueued with the
+sequencer); examples compile-verified AND run
+(cargo run --example contract_example + cargo test --doc, Thor).

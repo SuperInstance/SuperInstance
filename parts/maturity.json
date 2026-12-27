@@ -1,7 +1,7 @@
 {
  "checks_executed": "fresh shallow clone; manifest/root scan; cargo test --doc (CARGO_BUILD_JOBS=2) unless --no-doctests",
  "generated_by": "scripts/maturity_stamp.py",
- "ready_for_agent": 48,
+ "ready_for_agent": 52,
  "ready_rule": "forbid_unsafe AND zero_deps AND doctest pass AND not deprecated; CONTRACT.md stamped, not gating v1",
  "results": {
   "ab-testing": {
@@ -18,6 +18,26 @@
    "id": "ab-testing",
    "ready_for_agent": false,
    "repo": "SuperInstance/ab-testing-rs",
+   "status": "canonical",
+   "zero_deps": false
+  },
+  "agent-to-agent": {
+   "basis": "executed: clone+manifest+root scan+cargo test --doc",
+   "contract_md": false,
+   "deps": [
+    "hex",
+    "hmac",
+    "serde",
+    "serde_json",
+    "sha2"
+   ],
+   "detail": "",
+   "doctest": true,
+   "doctest_secs": 6.8,
+   "forbid_unsafe": false,
+   "id": "agent-to-agent",
+   "ready_for_agent": false,
+   "repo": "SuperInstance/agent-to-agent",
    "status": "canonical",
    "zero_deps": false
   },
@@ -76,6 +96,23 @@
    "repo": "SuperInstance/bayesopt-core",
    "status": "experimental",
    "zero_deps": true
+  },
+  "bid-engine": {
+   "basis": "executed: clone+manifest+root scan+cargo test --doc",
+   "contract_md": false,
+   "deps": [
+    "serde",
+    "serde_json"
+   ],
+   "detail": "",
+   "doctest": true,
+   "doctest_secs": 5.3,
+   "forbid_unsafe": false,
+   "id": "bid-engine",
+   "ready_for_agent": false,
+   "repo": "SuperInstance/bid-engine-rs",
+   "status": "canonical",
+   "zero_deps": false
   },
   "bwt-compress": {
    "basis": "executed: clone+manifest+root scan+cargo test --doc",
@@ -155,6 +192,23 @@
    "repo": "SuperInstance/certified-spectral-gap",
    "status": "deprecated",
    "zero_deps": true
+  },
+  "cfd-sim": {
+   "basis": "executed: clone+manifest+root scan+cargo test --doc",
+   "contract_md": false,
+   "deps": [
+    "nalgebra",
+    "serde"
+   ],
+   "detail": "",
+   "doctest": true,
+   "doctest_secs": 21.9,
+   "forbid_unsafe": false,
+   "id": "cfd-sim",
+   "ready_for_agent": false,
+   "repo": "SuperInstance/cfd-rs",
+   "status": "canonical",
+   "zero_deps": false
   },
   "channel-capacity": {
    "basis": "executed: clone+manifest+root scan+cargo test --doc",
@@ -396,6 +450,20 @@
    "status": "experimental",
    "zero_deps": true
   },
+  "constraint-hamiltonian": {
+   "basis": "executed: clone+manifest+root scan+cargo test --doc",
+   "contract_md": false,
+   "deps": [],
+   "detail": "",
+   "doctest": true,
+   "doctest_secs": 0.5,
+   "forbid_unsafe": false,
+   "id": "constraint-hamiltonian",
+   "ready_for_agent": false,
+   "repo": "SuperInstance/constraint-hamiltonian",
+   "status": "canonical",
+   "zero_deps": true
+  },
   "constraint-theory-core": {
    "basis": "executed: clone+manifest+root scan+cargo test --doc",
    "contract_md": false,
@@ -567,6 +635,23 @@
    "id": "cudaclaw",
    "ready_for_agent": false,
    "repo": "SuperInstance/cudaclaw",
+   "status": "canonical",
+   "zero_deps": false
+  },
+  "db-internals": {
+   "basis": "executed: clone+manifest+root scan+cargo test --doc",
+   "contract_md": false,
+   "deps": [
+    "nalgebra",
+    "serde"
+   ],
+   "detail": "",
+   "doctest": true,
+   "doctest_secs": 12.4,
+   "forbid_unsafe": false,
+   "id": "db-internals",
+   "ready_for_agent": false,
+   "repo": "SuperInstance/db-internals",
    "status": "canonical",
    "zero_deps": false
   },
@@ -763,6 +848,26 @@
    "status": "canonical",
    "zero_deps": false
   },
+  "evo-rs": {
+   "basis": "executed: clone+manifest+root scan+cargo test --doc",
+   "contract_md": false,
+   "deps": [
+    "nalgebra",
+    "rand",
+    "rand_distr",
+    "serde",
+    "serde_json"
+   ],
+   "detail": "",
+   "doctest": true,
+   "doctest_secs": 14.4,
+   "forbid_unsafe": false,
+   "id": "evo-rs",
+   "ready_for_agent": false,
+   "repo": "SuperInstance/evo-rs",
+   "status": "canonical",
+   "zero_deps": false
+  },
   "evolving-state-ledger": {
    "basis": "executed: clone+manifest+root scan+cargo test --doc",
    "contract_md": true,
@@ -779,11 +884,11 @@
   },
   "fair-shake": {
    "basis": "executed: clone+manifest+root scan+cargo test --doc",
-   "contract_md": false,
+   "contract_md": true,
    "deps": [],
    "detail": "",
    "doctest": true,
-   "doctest_secs": 0.3,
+   "doctest_secs": 0.5,
    "forbid_unsafe": true,
    "id": "fair-shake",
    "ready_for_agent": true,
@@ -821,6 +926,58 @@
    "status": "canonical",
    "zero_deps": true
   },
+  "fleet-build": {
+   "basis": "executed: clone+manifest+root scan+cargo test --doc",
+   "contract_md": false,
+   "deps": [
+    "anyhow",
+    "chrono",
+    "clap",
+    "colored",
+    "regex",
+    "serde",
+    "serde_json"
+   ],
+   "detail": "",
+   "doctest": true,
+   "doctest_secs": 14.7,
+   "forbid_unsafe": false,
+   "id": "fleet-build",
+   "ready_for_agent": false,
+   "repo": "SuperInstance/fleet-build",
+   "status": "canonical",
+   "zero_deps": false
+  },
+  "fleet-math-c": {
+   "basis": "executed: clone+tree scan",
+   "contract_md": false,
+   "deps": null,
+   "detail": "no Cargo.toml with matching package name in repo",
+   "doctest": null,
+   "forbid_unsafe": null,
+   "id": "fleet-math-c",
+   "ready_for_agent": false,
+   "repo": "SuperInstance/fleet-math-c",
+   "status": "canonical",
+   "zero_deps": null
+  },
+  "fleet-midi-harmonizer": {
+   "basis": "executed: clone+manifest+root scan+cargo test --doc",
+   "contract_md": false,
+   "deps": [
+    "serde",
+    "thiserror"
+   ],
+   "detail": "",
+   "doctest": true,
+   "doctest_secs": 5.0,
+   "forbid_unsafe": false,
+   "id": "fleet-midi-harmonizer",
+   "ready_for_agent": false,
+   "repo": "SuperInstance/fleet-midi-harmonizer",
+   "status": "canonical",
+   "zero_deps": false
+  },
   "flux-algebra": {
    "basis": "executed: clone+manifest+root scan+cargo test --doc",
    "contract_md": true,
@@ -837,6 +994,33 @@
    "status": "canonical",
    "zero_deps": false
   },
+  "flux-ast": {
+   "basis": "executed: clone+manifest+root scan+cargo test --doc",
+   "contract_md": false,
+   "deps": [],
+   "detail": "",
+   "doctest": true,
+   "doctest_secs": 0.4,
+   "forbid_unsafe": false,
+   "id": "flux-ast",
+   "ready_for_agent": false,
+   "repo": "SuperInstance/flux-ast",
+   "status": "canonical",
+   "zero_deps": true
+  },
+  "flux-bridge": {
+   "basis": "executed: clone attempt",
+   "contract_md": null,
+   "deps": null,
+   "detail": "clone timeout >120s (large monorepo or network contention)",
+   "doctest": null,
+   "forbid_unsafe": null,
+   "id": "flux-bridge",
+   "ready_for_agent": false,
+   "repo": "SuperInstance/JetsonClaw1-vessel",
+   "status": "canonical",
+   "zero_deps": null
+  },
   "flux-isa": {
    "basis": "executed: clone attempt",
    "contract_md": null,
@@ -849,6 +1033,40 @@
    "repo": "SuperInstance/forgemaster",
    "status": "canonical",
    "zero_deps": null
+  },
+  "flux-isa-mini": {
+   "basis": "executed: clone+manifest+root scan+cargo test --doc",
+   "contract_md": false,
+   "deps": [
+    "libm"
+   ],
+   "detail": "",
+   "doctest": true,
+   "doctest_secs": 1.1,
+   "forbid_unsafe": false,
+   "id": "flux-isa-mini",
+   "ready_for_agent": false,
+   "repo": "SuperInstance/flux-isa-mini",
+   "status": "canonical",
+   "zero_deps": false
+  },
+  "flux-isa-std": {
+   "basis": "executed: clone+manifest+root scan+cargo test --doc",
+   "contract_md": false,
+   "deps": [
+    "serde",
+    "serde_json",
+    "thiserror"
+   ],
+   "detail": "",
+   "doctest": true,
+   "doctest_secs": 9.2,
+   "forbid_unsafe": false,
+   "id": "flux-isa-std",
+   "ready_for_agent": false,
+   "repo": "SuperInstance/flux-isa-std",
+   "status": "canonical",
+   "zero_deps": false
   },
   "flux-lucid": {
    "basis": "executed: clone+manifest+root scan+cargo test --doc",
@@ -890,6 +1108,28 @@
    "status": "canonical",
    "zero_deps": false
   },
+  "flux-registry-cli": {
+   "basis": "executed: clone+manifest+root scan+cargo test --doc",
+   "contract_md": false,
+   "deps": [
+    "anyhow",
+    "base64",
+    "clap",
+    "dirs",
+    "serde",
+    "serde_json",
+    "ureq"
+   ],
+   "detail": "",
+   "doctest": true,
+   "doctest_secs": 59.8,
+   "forbid_unsafe": false,
+   "id": "flux-registry-cli",
+   "ready_for_agent": false,
+   "repo": "SuperInstance/flux-registry-rs",
+   "status": "canonical",
+   "zero_deps": false
+  },
   "flux-tensor-midi": {
    "basis": "executed: clone attempt",
    "contract_md": null,
@@ -917,6 +1157,23 @@
    "status": "canonical",
    "zero_deps": true
   },
+  "flux-vm-v3": {
+   "basis": "executed: clone+manifest+root scan+cargo test --doc",
+   "contract_md": false,
+   "deps": [
+    "rayon",
+    "sha2"
+   ],
+   "detail": "doctest fail: For more information about this error, try `rustc --explain E0425`. | error: could not compile `flux-vm-v3` (lib) due to 1 previous error | warning: build failed, waiting for other jobs to finish...",
+   "doctest": false,
+   "doctest_secs": 17.5,
+   "forbid_unsafe": false,
+   "id": "flux-vm-v3",
+   "ready_for_agent": false,
+   "repo": "SuperInstance/flux-vm-v3",
+   "status": "canonical",
+   "zero_deps": false
+  },
   "fluxvm": {
    "basis": "executed: clone+manifest+root scan+cargo test --doc",
    "contract_md": false,
@@ -930,6 +1187,24 @@
    "id": "fluxvm",
    "ready_for_agent": false,
    "repo": "SuperInstance/flux-core",
+   "status": "canonical",
+   "zero_deps": false
+  },
+  "forge-subtitle": {
+   "basis": "executed: clone+manifest+root scan+cargo test --doc",
+   "contract_md": false,
+   "deps": [
+    "serde",
+    "serde_json",
+    "uuid"
+   ],
+   "detail": "",
+   "doctest": true,
+   "doctest_secs": 6.3,
+   "forbid_unsafe": false,
+   "id": "forge-subtitle",
+   "ready_for_agent": false,
+   "repo": "SuperInstance/forge-subtitle",
    "status": "canonical",
    "zero_deps": false
   },
@@ -1088,6 +1363,56 @@
    "status": "experimental",
    "zero_deps": true
   },
+  "lattice-crypto-rs": {
+   "basis": "executed: clone+manifest+root scan+cargo test --doc",
+   "contract_md": false,
+   "deps": [
+    "proptest"
+   ],
+   "detail": "",
+   "doctest": true,
+   "doctest_secs": 15.2,
+   "forbid_unsafe": false,
+   "id": "lattice-crypto-rs",
+   "ready_for_agent": false,
+   "repo": "SuperInstance/lattice-crypto-rs",
+   "status": "canonical",
+   "zero_deps": false
+  },
+  "lau-agent-thermodynamics": {
+   "basis": "executed: clone+manifest+root scan+cargo test --doc",
+   "contract_md": false,
+   "deps": [
+    "nalgebra",
+    "serde"
+   ],
+   "detail": "",
+   "doctest": true,
+   "doctest_secs": 13.9,
+   "forbid_unsafe": false,
+   "id": "lau-agent-thermodynamics",
+   "ready_for_agent": false,
+   "repo": "SuperInstance/lau-agent-thermodynamics",
+   "status": "canonical",
+   "zero_deps": false
+  },
+  "lau-algebraic-geometry": {
+   "basis": "executed: clone+manifest+root scan+cargo test --doc",
+   "contract_md": false,
+   "deps": [
+    "nalgebra",
+    "serde"
+   ],
+   "detail": "",
+   "doctest": true,
+   "doctest_secs": 12.9,
+   "forbid_unsafe": false,
+   "id": "lau-algebraic-geometry",
+   "ready_for_agent": false,
+   "repo": "SuperInstance/lau-algebraic-geometry",
+   "status": "canonical",
+   "zero_deps": false
+  },
   "lau-category-theory": {
    "basis": "executed: clone+manifest+root scan+cargo test --doc",
    "contract_md": false,
@@ -1121,6 +1446,77 @@
    "status": "canonical",
    "zero_deps": false
   },
+  "lau-electromagnetism": {
+   "basis": "executed: clone+manifest+root scan+cargo test --doc",
+   "contract_md": false,
+   "deps": [
+    "nalgebra",
+    "serde"
+   ],
+   "detail": "",
+   "doctest": true,
+   "doctest_secs": 14.8,
+   "forbid_unsafe": false,
+   "id": "lau-electromagnetism",
+   "ready_for_agent": false,
+   "repo": "SuperInstance/lau-electromagnetism",
+   "status": "canonical",
+   "zero_deps": false
+  },
+  "lau-free-probability-agents": {
+   "basis": "executed: clone+manifest+root scan+cargo test --doc",
+   "contract_md": false,
+   "deps": [
+    "nalgebra",
+    "num-complex",
+    "serde",
+    "serde_json"
+   ],
+   "detail": "",
+   "doctest": true,
+   "doctest_secs": 12.2,
+   "forbid_unsafe": false,
+   "id": "lau-free-probability-agents",
+   "ready_for_agent": false,
+   "repo": "SuperInstance/lau-free-probability-agents",
+   "status": "canonical",
+   "zero_deps": false
+  },
+  "lau-information-geometry": {
+   "basis": "executed: clone+manifest+root scan+cargo test --doc",
+   "contract_md": false,
+   "deps": [
+    "serde"
+   ],
+   "detail": "",
+   "doctest": true,
+   "doctest_secs": 5.6,
+   "forbid_unsafe": false,
+   "id": "lau-information-geometry",
+   "ready_for_agent": false,
+   "repo": "SuperInstance/lau-information-geometry",
+   "status": "canonical",
+   "zero_deps": false
+  },
+  "lau-information-geometry-agents": {
+   "basis": "executed: clone+manifest+root scan+cargo test --doc",
+   "contract_md": false,
+   "deps": [
+    "nalgebra",
+    "rand",
+    "serde",
+    "serde_json"
+   ],
+   "detail": "",
+   "doctest": true,
+   "doctest_secs": 15.8,
+   "forbid_unsafe": false,
+   "id": "lau-information-geometry-agents",
+   "ready_for_agent": false,
+   "repo": "SuperInstance/lau-information-geometry-agents",
+   "status": "canonical",
+   "zero_deps": false
+  },
   "lau-measure-agents": {
    "basis": "executed: clone+manifest+root scan+cargo test --doc",
    "contract_md": false,
@@ -1135,6 +1531,23 @@
    "id": "lau-measure-agents",
    "ready_for_agent": false,
    "repo": "SuperInstance/lau-measure-agents",
+   "status": "canonical",
+   "zero_deps": false
+  },
+  "lau-quantum-topology": {
+   "basis": "executed: clone+manifest+root scan+cargo test --doc",
+   "contract_md": false,
+   "deps": [
+    "nalgebra",
+    "serde"
+   ],
+   "detail": "",
+   "doctest": true,
+   "doctest_secs": 13.4,
+   "forbid_unsafe": false,
+   "id": "lau-quantum-topology",
+   "ready_for_agent": false,
+   "repo": "SuperInstance/lau-quantum-topology",
    "status": "canonical",
    "zero_deps": false
   },
@@ -1348,6 +1761,20 @@
    "status": "canonical",
    "zero_deps": null
   },
+  "plato-deadband": {
+   "basis": "executed: clone+manifest+root scan+cargo test --doc",
+   "contract_md": false,
+   "deps": [],
+   "detail": "",
+   "doctest": true,
+   "doctest_secs": 0.6,
+   "forbid_unsafe": true,
+   "id": "plato-deadband",
+   "ready_for_agent": true,
+   "repo": "SuperInstance/plato-deadband",
+   "status": "canonical",
+   "zero_deps": true
+  },
   "plato-deploy-policy": {
    "basis": "executed: clone+manifest+root scan+cargo test --doc",
    "contract_md": true,
@@ -1361,6 +1788,23 @@
    "repo": "SuperInstance/plato-deploy-policy",
    "status": "canonical",
    "zero_deps": true
+  },
+  "plato-engine-block": {
+   "basis": "executed: clone+manifest+root scan+cargo test --doc",
+   "contract_md": false,
+   "deps": [
+    "tokio",
+    "tokio-util"
+   ],
+   "detail": "",
+   "doctest": true,
+   "doctest_secs": 6.1,
+   "forbid_unsafe": false,
+   "id": "plato-engine-block",
+   "ready_for_agent": false,
+   "repo": "SuperInstance/plato-engine-block",
+   "status": "canonical",
+   "zero_deps": false
   },
   "plato-kernel": {
    "basis": "executed: clone+manifest+root scan+cargo test --doc",
@@ -1401,6 +1845,34 @@
    "status": "canonical",
    "zero_deps": true
   },
+  "plato-midi-bridge": {
+   "basis": "executed: clone+manifest+root scan+cargo test --doc",
+   "contract_md": false,
+   "deps": [],
+   "detail": "",
+   "doctest": true,
+   "doctest_secs": 0.4,
+   "forbid_unsafe": false,
+   "id": "plato-midi-bridge",
+   "ready_for_agent": false,
+   "repo": "SuperInstance/plato-midi-bridge-rs",
+   "status": "canonical",
+   "zero_deps": true
+  },
+  "plato-relay": {
+   "basis": "executed: clone+manifest+root scan+cargo test --doc",
+   "contract_md": false,
+   "deps": [],
+   "detail": "",
+   "doctest": true,
+   "doctest_secs": 0.8,
+   "forbid_unsafe": false,
+   "id": "plato-relay",
+   "ready_for_agent": false,
+   "repo": "SuperInstance/plato-relay",
+   "status": "canonical",
+   "zero_deps": true
+  },
   "plato-tile-core": {
    "basis": "executed: clone+manifest+root scan+cargo test --doc",
    "contract_md": true,
@@ -1412,6 +1884,20 @@
    "id": "plato-tile-core",
    "ready_for_agent": true,
    "repo": "SuperInstance/plato-tile-core",
+   "status": "canonical",
+   "zero_deps": true
+  },
+  "plato-tile-search": {
+   "basis": "executed: clone+manifest+root scan+cargo test --doc",
+   "contract_md": false,
+   "deps": [],
+   "detail": "",
+   "doctest": true,
+   "doctest_secs": 0.8,
+   "forbid_unsafe": true,
+   "id": "plato-tile-search",
+   "ready_for_agent": true,
+   "repo": "SuperInstance/plato-tile-search",
    "status": "canonical",
    "zero_deps": true
   },
@@ -1633,6 +2119,33 @@
    "status": "canonical",
    "zero_deps": false
   },
+  "si-conservation-enforcer": {
+   "basis": "executed: clone+tree scan",
+   "contract_md": false,
+   "deps": null,
+   "detail": "no Cargo.toml with matching package name in repo",
+   "doctest": null,
+   "forbid_unsafe": null,
+   "id": "si-conservation-enforcer",
+   "ready_for_agent": false,
+   "repo": "SuperInstance/conservation-enforcer-rs",
+   "status": "canonical",
+   "zero_deps": null
+  },
+  "si-exocortex": {
+   "basis": "executed: clone+manifest+root scan+cargo test --doc",
+   "contract_md": false,
+   "deps": [],
+   "detail": "",
+   "doctest": true,
+   "doctest_secs": 1.1,
+   "forbid_unsafe": false,
+   "id": "si-exocortex",
+   "ready_for_agent": false,
+   "repo": "SuperInstance/exocortex-rs",
+   "status": "canonical",
+   "zero_deps": true
+  },
   "si-homomorphic-hash": {
    "basis": "executed: clone+manifest+root scan+cargo test --doc",
    "contract_md": true,
@@ -1791,11 +2304,11 @@
   },
   "tack-and-tell": {
    "basis": "executed: clone+manifest+root scan+cargo test --doc",
-   "contract_md": false,
+   "contract_md": true,
    "deps": [],
    "detail": "",
    "doctest": true,
-   "doctest_secs": 0.3,
+   "doctest_secs": 0.6,
    "forbid_unsafe": true,
    "id": "tack-and-tell",
    "ready_for_agent": true,
@@ -1853,6 +2366,20 @@
    "status": "canonical",
    "zero_deps": true
   },
+  "ternary-causality": {
+   "basis": "executed: clone+manifest+root scan+cargo test --doc",
+   "contract_md": false,
+   "deps": [],
+   "detail": "",
+   "doctest": true,
+   "doctest_secs": 0.6,
+   "forbid_unsafe": false,
+   "id": "ternary-causality",
+   "ready_for_agent": false,
+   "repo": "SuperInstance/ternary-causality",
+   "status": "canonical",
+   "zero_deps": true
+  },
   "ternary-cell": {
    "basis": "executed: clone+manifest+root scan+cargo test --doc",
    "contract_md": false,
@@ -1906,6 +2433,20 @@
    "id": "ternary-entropy",
    "ready_for_agent": true,
    "repo": "SuperInstance/ternary-entropy",
+   "status": "canonical",
+   "zero_deps": true
+  },
+  "ternary-flux": {
+   "basis": "executed: clone+manifest+root scan+cargo test --doc",
+   "contract_md": false,
+   "deps": [],
+   "detail": "",
+   "doctest": true,
+   "doctest_secs": 0.9,
+   "forbid_unsafe": true,
+   "id": "ternary-flux",
+   "ready_for_agent": true,
+   "repo": "SuperInstance/ternary-flux",
    "status": "canonical",
    "zero_deps": true
   },
@@ -1981,6 +2522,34 @@
    "status": "canonical",
    "zero_deps": true
   },
+  "ternary-replay": {
+   "basis": "executed: clone+manifest+root scan+cargo test --doc",
+   "contract_md": false,
+   "deps": [],
+   "detail": "",
+   "doctest": true,
+   "doctest_secs": 0.8,
+   "forbid_unsafe": true,
+   "id": "ternary-replay",
+   "ready_for_agent": true,
+   "repo": "SuperInstance/ternary-replay",
+   "status": "canonical",
+   "zero_deps": true
+  },
+  "ternary-science": {
+   "basis": "executed: clone+manifest+root scan+cargo test --doc",
+   "contract_md": false,
+   "deps": [],
+   "detail": "",
+   "doctest": true,
+   "doctest_secs": 0.3,
+   "forbid_unsafe": false,
+   "id": "ternary-science",
+   "ready_for_agent": false,
+   "repo": "SuperInstance/ternary-science",
+   "status": "canonical",
+   "zero_deps": true
+  },
   "ternary-sketch": {
    "basis": "executed: clone+manifest+root scan+cargo test --doc",
    "contract_md": false,
@@ -2041,11 +2610,11 @@
   },
   "tool-judge": {
    "basis": "executed: clone+manifest+root scan+cargo test --doc",
-   "contract_md": false,
+   "contract_md": true,
    "deps": [],
    "detail": "",
    "doctest": true,
-   "doctest_secs": 0.5,
+   "doctest_secs": 0.8,
    "forbid_unsafe": true,
    "id": "tool-judge",
    "ready_for_agent": true,
@@ -2055,11 +2624,11 @@
   },
   "triple-snap": {
    "basis": "executed: clone+manifest+root scan+cargo test --doc",
-   "contract_md": false,
+   "contract_md": true,
    "deps": [],
    "detail": "",
    "doctest": true,
-   "doctest_secs": 0.4,
+   "doctest_secs": 0.7,
    "forbid_unsafe": true,
    "id": "triple-snap",
    "ready_for_agent": true,
@@ -2124,7 +2693,29 @@
    "repo": "SuperInstance/witness-topology",
    "status": "canonical",
    "zero_deps": false
+  },
+  "zword-receipts": {
+   "basis": "executed: clone+manifest+root scan+cargo test --doc",
+   "contract_md": false,
+   "deps": [
+    "ed25519-dalek",
+    "hmac",
+    "pkcs8",
+    "rand_core",
+    "serde",
+    "serde_json",
+    "sha2"
+   ],
+   "detail": "",
+   "doctest": true,
+   "doctest_secs": 171.8,
+   "forbid_unsafe": false,
+   "id": "zword-receipts",
+   "ready_for_agent": false,
+   "repo": "SuperInstance/zword-receipts",
+   "status": "canonical",
+   "zero_deps": false
   }
  },
- "stamped": 137
+ "stamped": 173
 }
