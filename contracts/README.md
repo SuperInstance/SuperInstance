@@ -30,3 +30,7 @@ refusal/error variants, invariants, when-NOT-to-use. The identical
 [`../parts/PARTS.jsonl`](../parts/PARTS.jsonl) first — `when_NOT_to_use`
 routes you to the right part. Add a card for a part you prove; keep the
 example compiling.
+
+## Landed 2026-12-27 lane A2 (appended)
+
+16 more verified contract cards: [conservation-verify](conservation-verify.md), [e-process](e-process.md), [spectral-gap](spectral-gap.md), [spectral-gap-cert](spectral-gap-cert.md), [ternary-cell](ternary-cell.md), [ternary-channel](ternary-channel.md), [ternary-entropy](ternary-entropy.md), [ternary-hash](ternary-hash.md), [fir-filter](fir-filter.md), [interval-tree-rs](interval-tree-rs.md), [graph-search-rs](graph-search-rs.md), [huffman-entropy](huffman-entropy.md), [spectral-est](spectral-est.md), [symplectic-opt](symplectic-opt.md), [decision-tree-rs](decision-tree-rs.md), [wave-conservation](wave-conservation.md). The first 8 complete the ready_for_agent set (3 already had CONTRACT.md upstream; near-miss/goes-with/help-improve sections appended); the last 8 are the next stamp slice (forbid-unsafe + zero-dep + doctest + CONTRACT, now ready_for_agent). Identical CONTRACT.md lives at each part's repo root; examples compile-verified (`cargo test --example contract_example` + `--doc`, ProArt).

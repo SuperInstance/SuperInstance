@@ -1,7 +1,7 @@
 {
  "checks_executed": "fresh shallow clone; manifest/root scan; cargo test --doc (CARGO_BUILD_JOBS=2) unless --no-doctests",
  "generated_by": "scripts/maturity_stamp.py",
- "ready_for_agent": 27,
+ "ready_for_agent": 35,
  "ready_rule": "forbid_unsafe AND zero_deps AND doctest pass AND not deprecated; CONTRACT.md stamped, not gating v1",
  "results": {
   "ab-testing": {
@@ -190,6 +190,22 @@
    "status": "canonical",
    "zero_deps": true
   },
+  "compression-algorithms": {
+   "basis": "executed: clone+manifest+root scan+cargo test --doc",
+   "contract_md": false,
+   "deps": [
+    "serde"
+   ],
+   "detail": "",
+   "doctest": true,
+   "doctest_secs": 4.1,
+   "forbid_unsafe": false,
+   "id": "compression-algorithms",
+   "ready_for_agent": false,
+   "repo": "SuperInstance/compression-algorithms",
+   "status": "canonical",
+   "zero_deps": false
+  },
   "conservation-checker": {
    "basis": "executed: clone+manifest+root scan+cargo test --doc",
    "contract_md": false,
@@ -369,6 +385,24 @@
    "status": "canonical",
    "zero_deps": true
   },
+  "convex-rs": {
+   "basis": "executed: clone+manifest+root scan+cargo test --doc",
+   "contract_md": false,
+   "deps": [
+    "nalgebra",
+    "num-traits",
+    "serde"
+   ],
+   "detail": "",
+   "doctest": true,
+   "doctest_secs": 11.5,
+   "forbid_unsafe": false,
+   "id": "convex-rs",
+   "ready_for_agent": false,
+   "repo": "SuperInstance/convex-rs",
+   "status": "canonical",
+   "zero_deps": false
+  },
   "crackle-runtime": {
    "basis": "executed: clone+manifest+root scan+cargo test --doc",
    "contract_md": false,
@@ -435,6 +469,36 @@
    "id": "cudaclaw",
    "ready_for_agent": false,
    "repo": "SuperInstance/cudaclaw",
+   "status": "canonical",
+   "zero_deps": false
+  },
+  "decision-tree-rs": {
+   "basis": "executed: clone+manifest+root scan+cargo test --doc",
+   "contract_md": true,
+   "deps": [],
+   "detail": "",
+   "doctest": true,
+   "doctest_secs": 0.6,
+   "forbid_unsafe": true,
+   "id": "decision-tree-rs",
+   "ready_for_agent": true,
+   "repo": "SuperInstance/decision-tree-rs",
+   "status": "canonical",
+   "zero_deps": true
+  },
+  "delaunay-triang-rs": {
+   "basis": "executed: clone+manifest+root scan+cargo test --doc",
+   "contract_md": false,
+   "deps": [
+    "robust"
+   ],
+   "detail": "",
+   "doctest": true,
+   "doctest_secs": 0.4,
+   "forbid_unsafe": false,
+   "id": "delaunay-triang-rs",
+   "ready_for_agent": false,
+   "repo": "SuperInstance/delaunay-triang-rs",
    "status": "canonical",
    "zero_deps": false
   },
@@ -548,6 +612,24 @@
    "status": "canonical",
    "zero_deps": false
   },
+  "ergodic-theory": {
+   "basis": "executed: clone+manifest+root scan+cargo test --doc",
+   "contract_md": false,
+   "deps": [
+    "approx",
+    "nalgebra",
+    "serde"
+   ],
+   "detail": "",
+   "doctest": true,
+   "doctest_secs": 9.4,
+   "forbid_unsafe": false,
+   "id": "ergodic-theory",
+   "ready_for_agent": false,
+   "repo": "SuperInstance/ergodic-theory",
+   "status": "canonical",
+   "zero_deps": false
+  },
   "ergodic-transport": {
    "basis": "executed: clone+manifest+root scan+cargo test --doc",
    "contract_md": true,
@@ -594,6 +676,20 @@
    "repo": "SuperInstance/fibration-timing",
    "status": "canonical",
    "zero_deps": false
+  },
+  "fir-filter": {
+   "basis": "executed: clone+manifest+root scan+cargo test --doc",
+   "contract_md": true,
+   "deps": [],
+   "detail": "",
+   "doctest": true,
+   "doctest_secs": 0.3,
+   "forbid_unsafe": true,
+   "id": "fir-filter",
+   "ready_for_agent": true,
+   "repo": "SuperInstance/fir-filter",
+   "status": "canonical",
+   "zero_deps": true
   },
   "flux-algebra": {
    "basis": "executed: clone+manifest+root scan+cargo test --doc",
@@ -735,6 +831,53 @@
    "status": "canonical",
    "zero_deps": true
   },
+  "graph-search-rs": {
+   "basis": "executed: clone+manifest+root scan+cargo test --doc",
+   "contract_md": true,
+   "deps": [],
+   "detail": "",
+   "doctest": true,
+   "doctest_secs": 0.3,
+   "forbid_unsafe": true,
+   "id": "graph-search-rs",
+   "ready_for_agent": true,
+   "repo": "SuperInstance/graph-search-rs",
+   "status": "canonical",
+   "zero_deps": true
+  },
+  "heat-spectral": {
+   "basis": "executed: clone+manifest+root scan+cargo test --doc",
+   "contract_md": false,
+   "deps": [
+    "serde",
+    "thiserror"
+   ],
+   "detail": "",
+   "doctest": true,
+   "doctest_secs": 4.6,
+   "forbid_unsafe": false,
+   "id": "heat-spectral",
+   "ready_for_agent": false,
+   "repo": "SuperInstance/heat-spectral",
+   "status": "canonical",
+   "zero_deps": false
+  },
+  "hodge-consensus": {
+   "basis": "executed: clone+manifest+root scan+cargo test --doc",
+   "contract_md": false,
+   "deps": [
+    "serde"
+   ],
+   "detail": "",
+   "doctest": true,
+   "doctest_secs": 4.3,
+   "forbid_unsafe": false,
+   "id": "hodge-consensus",
+   "ready_for_agent": false,
+   "repo": "SuperInstance/hodge-consensus",
+   "status": "canonical",
+   "zero_deps": false
+  },
   "holodeck-rust": {
    "basis": "executed: clone+manifest+root scan+cargo test --doc",
    "contract_md": false,
@@ -773,6 +916,34 @@
    "status": "canonical",
    "zero_deps": false
   },
+  "huffman-entropy": {
+   "basis": "executed: clone+manifest+root scan+cargo test --doc",
+   "contract_md": true,
+   "deps": [],
+   "detail": "",
+   "doctest": true,
+   "doctest_secs": 0.4,
+   "forbid_unsafe": true,
+   "id": "huffman-entropy",
+   "ready_for_agent": true,
+   "repo": "SuperInstance/huffman-entropy",
+   "status": "canonical",
+   "zero_deps": true
+  },
+  "interval-tree-rs": {
+   "basis": "executed: clone+manifest+root scan+cargo test --doc",
+   "contract_md": true,
+   "deps": [],
+   "detail": "",
+   "doctest": true,
+   "doctest_secs": 0.3,
+   "forbid_unsafe": true,
+   "id": "interval-tree-rs",
+   "ready_for_agent": true,
+   "repo": "SuperInstance/interval-tree-rs",
+   "status": "canonical",
+   "zero_deps": true
+  },
   "invariant-flow": {
    "basis": "executed: clone+manifest+root scan+cargo test --doc",
    "contract_md": true,
@@ -800,6 +971,40 @@
    "id": "lau-category-theory",
    "ready_for_agent": false,
    "repo": "SuperInstance/lau-category-theory",
+   "status": "canonical",
+   "zero_deps": false
+  },
+  "lau-conservation-laws": {
+   "basis": "executed: clone+manifest+root scan+cargo test --doc",
+   "contract_md": false,
+   "deps": [
+    "nalgebra",
+    "serde"
+   ],
+   "detail": "",
+   "doctest": true,
+   "doctest_secs": 11.8,
+   "forbid_unsafe": false,
+   "id": "lau-conservation-laws",
+   "ready_for_agent": false,
+   "repo": "SuperInstance/lau-conservation-laws",
+   "status": "canonical",
+   "zero_deps": false
+  },
+  "lau-measure-agents": {
+   "basis": "executed: clone+manifest+root scan+cargo test --doc",
+   "contract_md": false,
+   "deps": [
+    "nalgebra",
+    "serde"
+   ],
+   "detail": "",
+   "doctest": true,
+   "doctest_secs": 10.3,
+   "forbid_unsafe": false,
+   "id": "lau-measure-agents",
+   "ready_for_agent": false,
+   "repo": "SuperInstance/lau-measure-agents",
    "status": "canonical",
    "zero_deps": false
   },
@@ -855,6 +1060,19 @@
    "status": "canonical",
    "zero_deps": false
   },
+  "numerics-ode": {
+   "basis": "executed: clone attempt",
+   "contract_md": null,
+   "deps": null,
+   "detail": "clone timeout >120s (large monorepo or network contention)",
+   "doctest": null,
+   "forbid_unsafe": null,
+   "id": "numerics-ode",
+   "ready_for_agent": false,
+   "repo": "SuperInstance/numerics-ode",
+   "status": "canonical",
+   "zero_deps": null
+  },
   "observation-primitive": {
    "basis": "executed: clone+manifest+root scan+cargo test --doc",
    "contract_md": false,
@@ -904,6 +1122,22 @@
    "repo": "SuperInstance/penrose-memory",
    "status": "canonical",
    "zero_deps": true
+  },
+  "persistence-agent": {
+   "basis": "executed: clone+manifest+root scan+cargo test --doc",
+   "contract_md": false,
+   "deps": [
+    "serde"
+   ],
+   "detail": "",
+   "doctest": true,
+   "doctest_secs": 4.5,
+   "forbid_unsafe": false,
+   "id": "persistence-agent",
+   "ready_for_agent": false,
+   "repo": "SuperInstance/persistence-agent",
+   "status": "canonical",
+   "zero_deps": false
   },
   "phi-address": {
    "basis": "executed: clone+manifest+root scan+cargo test --doc",
@@ -1047,6 +1281,23 @@
    "status": "canonical",
    "zero_deps": false
   },
+  "queueing-theory": {
+   "basis": "executed: clone+manifest+root scan+cargo test --doc",
+   "contract_md": false,
+   "deps": [
+    "nalgebra",
+    "serde"
+   ],
+   "detail": "",
+   "doctest": true,
+   "doctest_secs": 11.2,
+   "forbid_unsafe": false,
+   "id": "queueing-theory",
+   "ready_for_agent": false,
+   "repo": "SuperInstance/queueing-theory",
+   "status": "canonical",
+   "zero_deps": false
+  },
   "quilt-cell": {
    "basis": "executed: clone attempt",
    "contract_md": null,
@@ -1074,6 +1325,52 @@
    "status": "canonical",
    "zero_deps": true
   },
+  "robo-kalman-filter": {
+   "basis": "executed: clone+tree scan",
+   "contract_md": false,
+   "deps": null,
+   "detail": "no Cargo.toml with matching package name in repo",
+   "doctest": null,
+   "forbid_unsafe": null,
+   "id": "robo-kalman-filter",
+   "ready_for_agent": false,
+   "repo": "SuperInstance/kalman-filter",
+   "status": "canonical",
+   "zero_deps": null
+  },
+  "rusty-series": {
+   "basis": "executed: clone+manifest+root scan+cargo test --doc",
+   "contract_md": false,
+   "deps": [
+    "rand",
+    "serde"
+   ],
+   "detail": "",
+   "doctest": true,
+   "doctest_secs": 5.4,
+   "forbid_unsafe": false,
+   "id": "rusty-series",
+   "ready_for_agent": false,
+   "repo": "SuperInstance/rusty-series",
+   "status": "canonical",
+   "zero_deps": false
+  },
+  "scheduling-rs": {
+   "basis": "executed: clone+manifest+root scan+cargo test --doc",
+   "contract_md": false,
+   "deps": [
+    "serde"
+   ],
+   "detail": "",
+   "doctest": true,
+   "doctest_secs": 4.4,
+   "forbid_unsafe": false,
+   "id": "scheduling-rs",
+   "ready_for_agent": false,
+   "repo": "SuperInstance/scheduling-rs",
+   "status": "canonical",
+   "zero_deps": false
+  },
   "sensor-geometry": {
    "basis": "executed: clone+manifest+root scan+cargo test --doc",
    "contract_md": true,
@@ -1087,6 +1384,22 @@
    "repo": "SuperInstance/sensor-geometry",
    "status": "experimental",
    "zero_deps": true
+  },
+  "sheaf-coherence": {
+   "basis": "executed: clone+manifest+root scan+cargo test --doc",
+   "contract_md": false,
+   "deps": [
+    "serde"
+   ],
+   "detail": "",
+   "doctest": true,
+   "doctest_secs": 4.2,
+   "forbid_unsafe": false,
+   "id": "sheaf-coherence",
+   "ready_for_agent": false,
+   "repo": "SuperInstance/sheaf-coherence",
+   "status": "canonical",
+   "zero_deps": false
   },
   "sheaf-cohomology": {
    "basis": "executed: clone+manifest+root scan+cargo test --doc",
@@ -1176,6 +1489,20 @@
    "status": "canonical",
    "zero_deps": false
   },
+  "spectral-est": {
+   "basis": "executed: clone+manifest+root scan+cargo test --doc",
+   "contract_md": true,
+   "deps": [],
+   "detail": "",
+   "doctest": true,
+   "doctest_secs": 0.3,
+   "forbid_unsafe": true,
+   "id": "spectral-est",
+   "ready_for_agent": true,
+   "repo": "SuperInstance/spectral-est",
+   "status": "canonical",
+   "zero_deps": true
+  },
   "spectral-gap": {
    "basis": "executed: clone+manifest+root scan+cargo test --doc",
    "contract_md": false,
@@ -1233,6 +1560,20 @@
    "ready_for_agent": true,
    "repo": "SuperInstance/splat-lattice",
    "status": "experimental",
+   "zero_deps": true
+  },
+  "symplectic-opt": {
+   "basis": "executed: clone+manifest+root scan+cargo test --doc",
+   "contract_md": true,
+   "deps": [],
+   "detail": "",
+   "doctest": true,
+   "doctest_secs": 0.3,
+   "forbid_unsafe": true,
+   "id": "symplectic-opt",
+   "ready_for_agent": true,
+   "repo": "SuperInstance/symplectic-opt",
+   "status": "canonical",
    "zero_deps": true
   },
   "tda-rs": {
@@ -1311,6 +1652,22 @@
    "status": "canonical",
    "zero_deps": true
   },
+  "ternary-graph": {
+   "basis": "executed: clone+manifest+root scan+cargo test --doc",
+   "contract_md": false,
+   "deps": [
+    "ternary-types"
+   ],
+   "detail": "",
+   "doctest": true,
+   "doctest_secs": 1.6,
+   "forbid_unsafe": true,
+   "id": "ternary-graph",
+   "ready_for_agent": false,
+   "repo": "SuperInstance/ternary-graph",
+   "status": "canonical",
+   "zero_deps": false
+  },
   "ternary-hash": {
    "basis": "executed: clone+manifest+root scan+cargo test --doc",
    "contract_md": false,
@@ -1369,6 +1726,20 @@
    "status": "canonical",
    "zero_deps": true
   },
+  "wave-conservation": {
+   "basis": "executed: clone+manifest+root scan+cargo test --doc",
+   "contract_md": true,
+   "deps": [],
+   "detail": "",
+   "doctest": true,
+   "doctest_secs": 0.4,
+   "forbid_unsafe": true,
+   "id": "wave-conservation",
+   "ready_for_agent": true,
+   "repo": "SuperInstance/wave-conservation",
+   "status": "canonical",
+   "zero_deps": true
+  },
   "west-african-math": {
    "basis": "executed: clone+manifest+root scan+cargo test --doc",
    "contract_md": true,
@@ -1400,5 +1771,5 @@
    "zero_deps": false
   }
  },
- "stamped": 89
+ "stamped": 113
 }

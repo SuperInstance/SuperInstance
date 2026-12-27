@@ -5,7 +5,7 @@ Executed checks only (fresh shallow clones; `cargo test --doc`,
 doctest pass. CONTRACT.md is stamped, not gating v1. Unstamped parts
 have `ready_for_agent:false` in PARTS.jsonl meaning *unknown*, not failed.
 
-Stamped: 89 · ready_for_agent: 27 · CONTRACT.md present: 28
+Stamped: 113 · ready_for_agent: 35 · CONTRACT.md present: 36
 
 | id | status | forbid unsafe | zero deps | doctest | CONTRACT.md | ready | detail |
 |---|---|---|---|---|---|---|---|
@@ -99,6 +99,30 @@ fatal: repository 'https://github.com/SuperInstance/constraint-theory-metrics.gi
 | token-stream | canonical | yes | yes | yes | yes | **yes** |  |
 | west-african-math | canonical | yes | yes | yes | yes | **yes** |  |
 | witness-topology | canonical | no | no (serde) | yes | no | no |  |
+| fir-filter | canonical | yes | yes | yes | yes | **yes** |  |
+| interval-tree-rs | canonical | yes | yes | yes | yes | **yes** |  |
+| graph-search-rs | canonical | yes | yes | yes | yes | **yes** |  |
+| scheduling-rs | canonical | no | no (serde) | yes | no | no |  |
+| queueing-theory | canonical | no | no (nalgebra, serde) | yes | no | no |  |
+| ergodic-theory | canonical | no | no (approx, nalgebra, serde) | yes | no | no |  |
+| huffman-entropy | canonical | yes | yes | yes | yes | **yes** |  |
+| heat-spectral | canonical | no | no (serde, thiserror) | yes | no | no |  |
+| spectral-est | canonical | yes | yes | yes | yes | **yes** |  |
+| symplectic-opt | canonical | yes | yes | yes | yes | **yes** |  |
+| convex-rs | canonical | no | no (nalgebra, num-traits, serde) | yes | no | no |  |
+| decision-tree-rs | canonical | yes | yes | yes | yes | **yes** |  |
+| delaunay-triang-rs | canonical | no | no (robust) | yes | no | no |  |
+| robo-kalman-filter | canonical | — | — | — | no | no | no Cargo.toml with matching package name in repo |
+| rusty-series | canonical | no | no (rand, serde) | yes | no | no |  |
+| numerics-ode | canonical | — | — | — | — | no | clone timeout >120s (large monorepo or network contention) |
+| lau-conservation-laws | canonical | no | no (nalgebra, serde) | yes | no | no |  |
+| lau-measure-agents | canonical | no | no (nalgebra, serde) | yes | no | no |  |
+| ternary-graph | canonical | yes | no (ternary-types) | yes | no | no |  |
+| wave-conservation | canonical | yes | yes | yes | yes | **yes** |  |
+| hodge-consensus | canonical | no | no (serde) | yes | no | no |  |
+| sheaf-coherence | canonical | no | no (serde) | yes | no | no |  |
+| persistence-agent | canonical | no | no (serde) | yes | no | no |  |
+| compression-algorithms | canonical | no | no (serde) | yes | no | no |  |
 
 Regenerate: `python3 scripts/maturity_stamp.py --top 20` then
 `python3 scripts/generate_parts.py` (merges ready flags).

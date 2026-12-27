@@ -79,3 +79,5 @@ contract crates (45 stamped, 16 ready_for_agent at 2026-12-27 landing). It does 
 unstamped is not unready.
 
 MIT. Public by default; the push history is the timestamp.
+
+Lane A2 2026-12-27 (appended): stamp slice +24 canonical (113 stamped), ready_for_agent 27 -> 35 (fir-filter, interval-tree-rs, graph-search-rs, huffman-entropy, spectral-est, symplectic-opt, decision-tree-rs, wave-conservation: forbid-unsafe + zero-dep + doctest + CONTRACT.md). Real when_NOT_to_use +168 (218 -> 386). Contract cards +16 in flagship contracts/ (the 8 ready parts that lacked cards, plus the 8 newly ready).
