@@ -79,18 +79,22 @@ def stamp(part, workdir, run_doctests, timeout):
               "forbid_unsafe": None, "zero_deps": None, "deps": None,
               "doctest": None, "contract_md": None, "ready_for_agent": False,
               "basis": "not-run", "detail": ""}
-    dest = os.path.join(workdir, pid.replace("/", "_"))
-    try:
-        clone = subprocess.run(["git", "clone", "--depth", "1", "--quiet",
-                                f"https://github.com/{slug}.git", dest],
-                               capture_output=True, text=True, timeout=180)
-    except subprocess.TimeoutExpired:
-        result["detail"] = "clone timeout >180s (large monorepo or network contention)"
-        result["basis"] = "executed: clone attempt"
-        return result
-    if clone.returncode != 0:
-        result["detail"] = f"clone failed: {clone.stderr.strip()[:160]}"
-        return result
+    # Clone once per repo slug: monorepo parts (quilt-*) share one clone.
+    dest = os.path.join(workdir, slug.replace("/", "_"))
+    if not os.path.isdir(os.path.join(dest, ".git")):
+        shutil.rmtree(dest, ignore_errors=True)
+        env = dict(os.environ, GIT_TERMINAL_PROMPT="0")
+        try:
+            clone = subprocess.run(["git", "clone", "--depth", "1", "--quiet",
+                                    f"https://github.com/{slug}.git", dest],
+                                   capture_output=True, text=True, timeout=120, env=env)
+        except subprocess.TimeoutExpired:
+            result["detail"] = "clone timeout >120s (large monorepo or network contention)"
+            result["basis"] = "executed: clone attempt"
+            return result
+        if clone.returncode != 0:
+            result["detail"] = f"clone failed: {clone.stderr.strip()[:160]}"
+            return result
     manifest, toml = find_manifest(dest, pid)
     result["contract_md"] = os.path.exists(os.path.join(dest, "CONTRACT.md")) or \
         (manifest is not None and os.path.exists(os.path.join(os.path.dirname(manifest), "CONTRACT.md")))
