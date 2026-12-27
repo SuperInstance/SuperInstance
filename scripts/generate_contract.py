@@ -166,6 +166,13 @@ def main():
                 or "- TODO: state invariants this crate guarantees (verified by tests).")
     when_not = (meta.get("when_not") or preserved(old, "When NOT to use")
                 or "TODO: name the neighbouring tool / case this crate is wrong for.")
+    # Agent-facing routing sections (STANDARDS.md, exact headings).
+    near_miss = (meta.get("near_miss") or preserved(old, "Not this? Look next")
+                 or "TODO: at least two near-misses: if you need X, not Y, use <crate> because ...")
+    goes_with = (meta.get("goes_with") or preserved(old, "Goes with")
+                 or "TODO: upstream producers, downstream consumers, one A -> this -> B recipe with exact handoff types.")
+    help_improve = (meta.get("help_improve") or preserved(old, "Help improve / expand")
+                    or "TODO: one-sitting invitations: file/function to touch, invariant a test must pin, done = command + expected result.")
     refusals = meta.get("refusals") or preserved(old, "Refusals / errors")
     if not refusals:
         if err_enums:
@@ -203,6 +210,18 @@ def main():
 ## When NOT to use
 
 {when_not}
+
+## Not this? Look next
+
+{near_miss}
+
+## Goes with
+
+{goes_with}
+
+## Help improve / expand
+
+{help_improve}
 """
     if a.write:
         (crate / "CONTRACT.md").write_text(out)
