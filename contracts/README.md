@@ -54,3 +54,24 @@ part's repo root (fair-shake, tack-and-tell, tool-judge and
 triple-snap gained theirs this slice, patch bumps enqueued with the
 sequencer); examples compile-verified AND run
 (cargo run --example contract_example + cargo test --doc, Thor).
+
+## Landed 2026-12-27 catalog slice2 (appended)
+
+12 more verified contract cards (67 total): ready-but-cardless
+[plato-deadband](plato-deadband.md),
+[plato-tile-search](plato-tile-search.md),
+[ternary-flux](ternary-flux.md), [ternary-replay](ternary-replay.md),
+plus near-ready canonicals gaining `#![forbid(unsafe_code)]` + CONTRACT
+(now ready_for_agent): [b-tree-rs](b-tree-rs.md),
+[cellular-automata-rs](cellular-automata-rs.md),
+[channel-capacity](channel-capacity.md),
+[collision-detect](collision-detect.md),
+[compress-lz77-rs](compress-lz77-rs.md),
+[compress-rle-rs](compress-rle-rs.md), [flux-ast](flux-ast.md),
+[line-sweep-rs](line-sweep-rs.md). Identical CONTRACT.md lives at each
+part's repo root (flux-ast via PR #4, protected master); examples
+compile-verified AND run (`cargo run --example contract_example` +
+`cargo test --doc`, ProArt, CARGO_BUILD_JOBS=2); patch bumps enqueued
+with the sequencer only. Maturity: stamped 173 -> 221,
+ready_for_agent 52 -> 65, CONTRACT.md present 49 -> 61; generic
+when_NOT_to_use 265 -> 245 (outside-role now 0).
