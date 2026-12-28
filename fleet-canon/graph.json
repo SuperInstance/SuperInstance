@@ -1,14 +1,14 @@
 {
- "generated": "2026-12-21T00:44:06Z",
+ "generated": "2026-12-28T01:43:37Z",
  "source": "CATALOG.md",
- "catalogGenerated": "2026-12-20",
- "catalogTotal": 5352,
- "parsed": 5352,
+ "catalogGenerated": "2026-12-27",
+ "catalogTotal": 5444,
+ "parsed": 5444,
  "catalogMissing": [],
  "tier3Note": "tier-3 (orphan+stale) populates once the CATALOG generator fetches pushedAt/isArchived (meta repo PR #19, catalog-v2); until then every row reads active",
  "tiers": {
   "1": 27,
-  "2": 5325,
+  "2": 5417,
   "3": 0
  },
  "vessels": [
@@ -206,6 +206,15 @@
    "family": "other-uncategorized",
    "vessel": "Various",
    "mission": "The Middle Way — decompose ideas to their optimal abstraction plane, not all the way to bytecode",
+   "state": "active",
+   "bornFrom": [],
+   "tier": 2
+  },
+  {
+   "name": "acausal-core",
+   "family": "other-uncategorized",
+   "vessel": "Various",
+   "mission": "acausal-core",
    "state": "active",
    "bornFrom": [],
    "tier": 2
@@ -967,6 +976,15 @@
    "tier": 2
   },
   {
+   "name": "agent-perception",
+   "family": "other-uncategorized",
+   "vessel": "Various",
+   "mission": "agent-perception",
+   "state": "active",
+   "bornFrom": [],
+   "tier": 2
+  },
+  {
    "name": "agent-personal-space",
    "family": "other-uncategorized",
    "vessel": "Various",
@@ -1687,6 +1705,15 @@
    "tier": 2
   },
   {
+   "name": "anytime-valid",
+   "family": "other-uncategorized",
+   "vessel": "Various",
+   "mission": "anytime-valid",
+   "state": "active",
+   "bornFrom": [],
+   "tier": 2
+  },
+  {
    "name": "ap-compiler",
    "family": "other-uncategorized",
    "vessel": "Various",
@@ -2227,6 +2254,15 @@
    "tier": 2
   },
   {
+   "name": "ba-capacity",
+   "family": "other-uncategorized",
+   "vessel": "Various",
+   "mission": "State-conditioned Blahut-Arimoto channel-capacity estimation with prior-fraction diagnostics and per",
+   "state": "active",
+   "bornFrom": [],
+   "tier": 2
+  },
+  {
    "name": "babel-vessel",
    "family": "constraint-theory",
    "vessel": "Forgemaster",
@@ -2497,6 +2533,15 @@
    "tier": 2
   },
   {
+   "name": "bayesopt-core",
+   "family": "other-uncategorized",
+   "vessel": "Various",
+   "mission": "bayesopt-core",
+   "state": "active",
+   "bornFrom": [],
+   "tier": 2
+  },
+  {
    "name": "bc-thor",
    "family": "other-uncategorized",
    "vessel": "Various",
@@ -2528,6 +2573,15 @@
    "family": "other-uncategorized",
    "vessel": "Various",
    "mission": "State, transmission, algorithm — a patchwork architecture for distributed, self-coordinating intelli",
+   "state": "active",
+   "bornFrom": [],
+   "tier": 2
+  },
+  {
+   "name": "bearing-uncertainty",
+   "family": "other-uncategorized",
+   "vessel": "Various",
+   "mission": "Honest uncertainty for bearing-only estimation: observability verdicts, covariance ellipse, weak-geo",
    "state": "active",
    "bornFrom": [],
    "tier": 2
@@ -2947,6 +3001,15 @@
    "tier": 2
   },
   {
+   "name": "branch-rct",
+   "family": "other-uncategorized",
+   "vessel": "Various",
+   "mission": "Stratified randomized branch experiments for driven dynamical systems. Fisher-exact / Mantel-Haensze",
+   "state": "active",
+   "bornFrom": [],
+   "tier": 2
+  },
+  {
    "name": "branch-sandbox",
    "family": "other-uncategorized",
    "vessel": "Various",
@@ -3122,6 +3185,15 @@
    "family": "other-uncategorized",
    "vessel": "Various",
    "mission": "Burrows-Wheeler Transform with suffix array construction — Rust compression library",
+   "state": "active",
+   "bornFrom": [],
+   "tier": 2
+  },
+  {
+   "name": "by-bearing",
+   "family": "other-uncategorized",
+   "vessel": "Various",
+   "mission": "by-bearing",
    "state": "active",
    "bornFrom": [],
    "tier": 2
@@ -3793,6 +3865,15 @@
    "tier": 2
   },
   {
+   "name": "certified-spectral-gap",
+   "family": "other-uncategorized",
+   "vessel": "Various",
+   "mission": "certified-spectral-gap",
+   "state": "active",
+   "bornFrom": [],
+   "tier": 2
+  },
+  {
    "name": "cf-deployments",
    "family": "hardware-edge",
    "vessel": "JetsonClaw1",
@@ -4436,6 +4517,15 @@
    "family": "other-uncategorized",
    "vessel": "Various",
    "mission": "Cooperative game theory in Rust — Shapley value, core, nucleolus, and stable coalition analysis for",
+   "state": "active",
+   "bornFrom": [],
+   "tier": 2
+  },
+  {
+   "name": "coboundary-core",
+   "family": "other-uncategorized",
+   "vessel": "Various",
+   "mission": "One operator L = delta^T delta: graph, sheaf, and connection Laplacians as stalk choices. Cohomology",
    "state": "active",
    "bornFrom": [],
    "tier": 2
@@ -5944,6 +6034,15 @@
    "tier": 2
   },
   {
+   "name": "conservation-core",
+   "family": "other-uncategorized",
+   "vessel": "Various",
+   "mission": "conservation-core",
+   "state": "active",
+   "bornFrom": [],
+   "tier": 2
+  },
+  {
    "name": "conservation-docs",
    "family": "other-uncategorized",
    "vessel": "Various",
@@ -6475,6 +6574,15 @@
    "tier": 2
   },
   {
+   "name": "constraint-diffusion",
+   "family": "constraint-theory",
+   "vessel": "Forgemaster",
+   "mission": "Constraint-native diffusion sampling: exact floored-simplex projection, tangent-space noise, armed d",
+   "state": "active",
+   "bornFrom": [],
+   "tier": 2
+  },
+  {
    "name": "constraint-dsl",
    "family": "constraint-theory",
    "vessel": "Forgemaster",
@@ -6830,6 +6938,15 @@
    "family": "constraint-theory",
    "vessel": "Forgemaster",
    "mission": "Constraint space analysis toolkit — lattice plots, dial positions, tradition clusters, and export",
+   "state": "active",
+   "bornFrom": [],
+   "tier": 2
+  },
+  {
+   "name": "constraint-traces",
+   "family": "constraint-theory",
+   "vessel": "Forgemaster",
+   "mission": "Verified constraint-reasoning SFT traces generated by running published SuperInstance crates (2400 t",
    "state": "active",
    "bornFrom": [],
    "tier": 2
@@ -9202,6 +9319,15 @@
    "tier": 2
   },
   {
+   "name": "dcp-core",
+   "family": "other-uncategorized",
+   "vessel": "Various",
+   "mission": "dcp-core",
+   "state": "active",
+   "bornFrom": [],
+   "tier": 2
+  },
+  {
    "name": "dead-reckoning-engine",
    "family": "agent-coordination",
    "vessel": "Forgemaster",
@@ -9215,6 +9341,24 @@
    "family": "other-uncategorized",
    "vessel": "Various",
    "mission": "Preserved workspace artifact",
+   "state": "active",
+   "bornFrom": [],
+   "tier": 2
+  },
+  {
+   "name": "deadband-filter",
+   "family": "other-uncategorized",
+   "vessel": "Various",
+   "mission": "Exact-semantics deadband filters for telemetry and control: strict boundary, bounded suppressed erro",
+   "state": "active",
+   "bornFrom": [],
+   "tier": 2
+  },
+  {
+   "name": "deadband-primitive",
+   "family": "other-uncategorized",
+   "vessel": "Various",
+   "mission": "deadband-primitive",
    "state": "active",
    "bornFrom": [],
    "tier": 2
@@ -10318,6 +10462,15 @@
    "tier": 2
   },
   {
+   "name": "e-process",
+   "family": "other-uncategorized",
+   "vessel": "Various",
+   "mission": "Anytime-valid inference in Rust: e-values, betting e-processes, confidence sequences. Peek-proof seq",
+   "state": "active",
+   "bornFrom": [],
+   "tier": 2
+  },
+  {
    "name": "ec2mud",
    "family": "other-uncategorized",
    "vessel": "Various",
@@ -10930,6 +11083,15 @@
    "tier": 2
   },
   {
+   "name": "entropy-codec",
+   "family": "other-uncategorized",
+   "vessel": "Various",
+   "mission": "Entropy as budget, codecs as transforms ranked by measured redundancy R = L - H(X) — one Huffman, RL",
+   "state": "active",
+   "bornFrom": [],
+   "tier": 2
+  },
+  {
    "name": "entropy-conservation",
    "family": "other-uncategorized",
    "vessel": "Various",
@@ -10943,6 +11105,15 @@
    "family": "other-uncategorized",
    "vessel": "Various",
    "mission": "Entropy conservation tracking with Hodge decomposition — gradient, curl, and harmonic components for",
+   "state": "active",
+   "bornFrom": [],
+   "tier": 2
+  },
+  {
+   "name": "entropy-estimators",
+   "family": "other-uncategorized",
+   "vessel": "Various",
+   "mission": "entropy-estimators",
    "state": "active",
    "bornFrom": [],
    "tier": 2
@@ -11290,6 +11461,24 @@
    "tier": 2
   },
   {
+   "name": "escrow-budget",
+   "family": "other-uncategorized",
+   "vessel": "Various",
+   "mission": "Fault-tolerant budget conservation in distributed multi-agent delegation (Zhu & Wang 2026, arXiv:261",
+   "state": "active",
+   "bornFrom": [],
+   "tier": 2
+  },
+  {
+   "name": "escrow-crdt",
+   "family": "other-uncategorized",
+   "vessel": "Various",
+   "mission": "escrow-crdt",
+   "state": "active",
+   "bornFrom": [],
+   "tier": 2
+  },
+  {
    "name": "ESP-Flasher",
    "family": "other-uncategorized",
    "vessel": "Various",
@@ -11429,6 +11618,24 @@
    "family": "other-uncategorized",
    "vessel": "Various",
    "mission": "Evolving sheaf structures in Rust — part of the SuperInstance fleet for distributed cognitive agent",
+   "state": "active",
+   "bornFrom": [],
+   "tier": 2
+  },
+  {
+   "name": "evolving-state-ledger",
+   "family": "constraint-theory",
+   "vessel": "Forgemaster",
+   "mission": "Constraint-native evolving state ledger: gamma+H=C budget, floor, deadband-with-carry writes, snap-t",
+   "state": "active",
+   "bornFrom": [],
+   "tier": 2
+  },
+  {
+   "name": "exact-int-linalg",
+   "family": "other-uncategorized",
+   "vessel": "Various",
+   "mission": "exact-int-linalg",
    "state": "active",
    "bornFrom": [],
    "tier": 2
@@ -11762,6 +11969,15 @@
    "family": "other-uncategorized",
    "vessel": "Various",
    "mission": "Phi accrual failure detector for distributed systems — statistical heartbeat analysis used in Cassan",
+   "state": "active",
+   "bornFrom": [],
+   "tier": 2
+  },
+  {
+   "name": "fair-shake",
+   "family": "other-uncategorized",
+   "vessel": "Various",
+   "mission": "Fair, auditable selection: unbiased shuffling and integer-weighted picks, verifiable with commit-rev",
    "state": "active",
    "bornFrom": [],
    "tier": 2
@@ -12149,6 +12365,15 @@
    "family": "other-uncategorized",
    "vessel": "Various",
    "mission": "fir-filter",
+   "state": "active",
+   "bornFrom": [],
+   "tier": 2
+  },
+  {
+   "name": "first-bits",
+   "family": "other-uncategorized",
+   "vessel": "Various",
+   "mission": "first-bits",
    "state": "active",
    "bornFrom": [],
    "tier": 2
@@ -17311,6 +17536,15 @@
    "tier": 2
   },
   {
+   "name": "flux-vm-core",
+   "family": "constraint-theory",
+   "vessel": "Forgemaster",
+   "mission": "One FLUX constraint VM: mini/std/edge/thor are resource profiles of a single step function",
+   "state": "active",
+   "bornFrom": [],
+   "tier": 2
+  },
+  {
    "name": "flux-vm-dispatch",
    "family": "constraint-theory",
    "vessel": "Forgemaster",
@@ -18130,6 +18364,24 @@
    "tier": 2
   },
   {
+   "name": "freecps",
+   "family": "other-uncategorized",
+   "vessel": "Various",
+   "mission": "Research workbench: free probability x cyber-physical control loops",
+   "state": "active",
+   "bornFrom": [],
+   "tier": 2
+  },
+  {
+   "name": "freecps-rs",
+   "family": "other-uncategorized",
+   "vessel": "Various",
+   "mission": "Free-probability numerics, Monte-Carlo cross-validation and control experiments (Rust edition of the",
+   "state": "active",
+   "bornFrom": [],
+   "tier": 2
+  },
+  {
    "name": "freefall-thor",
    "family": "other-uncategorized",
    "vessel": "Various",
@@ -18215,6 +18467,15 @@
    "family": "other-uncategorized",
    "vessel": "Various",
    "mission": "Filesystem layout simulator — inodes, directory trees, block allocation bitmaps, and path resolution",
+   "state": "active",
+   "bornFrom": [],
+   "tier": 2
+  },
+  {
+   "name": "fuel-meter",
+   "family": "other-uncategorized",
+   "vessel": "Various",
+   "mission": "Fuel-metered execution primitives: atomic charge-before-work, hierarchical split/refund budgets, det",
    "state": "active",
    "bornFrom": [],
    "tier": 2
@@ -18431,6 +18692,15 @@
    "family": "other-uncategorized",
    "vessel": "Various",
    "mission": "A Rust library for Gauss Markov",
+   "state": "active",
+   "bornFrom": [],
+   "tier": 2
+  },
+  {
+   "name": "gaussian-eisenstein",
+   "family": "constraint-theory",
+   "vessel": "Forgemaster",
+   "mission": "gaussian-eisenstein",
    "state": "active",
    "bornFrom": [],
    "tier": 2
@@ -20209,6 +20479,15 @@
    "tier": 2
   },
   {
+   "name": "harmonic-entropy",
+   "family": "other-uncategorized",
+   "vessel": "Various",
+   "mission": "Harmonic-number entropy estimator for infinite alphabets (Mesner 2025, arXiv:2505.20153) — Rust crat",
+   "state": "active",
+   "bornFrom": [],
+   "tier": 2
+  },
+  {
    "name": "harmonic-plr-rs",
    "family": "other-uncategorized",
    "vessel": "Various",
@@ -21442,6 +21721,15 @@
    "tier": 2
   },
   {
+   "name": "invariant-flow",
+   "family": "constraint-theory",
+   "vessel": "Forgemaster",
+   "mission": "Constraint-native continuous-time dynamics: budget-conserving liquid fields, invariant-preserving in",
+   "state": "active",
+   "bornFrom": [],
+   "tier": 2
+  },
+  {
    "name": "ipc-equipment",
    "family": "other-uncategorized",
    "vessel": "Various",
@@ -21527,6 +21815,15 @@
    "family": "other-uncategorized",
    "vessel": "Various",
    "mission": "Jazz piano voicing, comping, and walking bass line generation",
+   "state": "active",
+   "bornFrom": [],
+   "tier": 2
+  },
+  {
+   "name": "jazz-voicing-engine-rs",
+   "family": "other-uncategorized",
+   "vessel": "Various",
+   "mission": "Jazz piano voicing, comping and walking bass generation in Rust — port of SuperInstance/jazz-voicing",
    "state": "active",
    "bornFrom": [],
    "tier": 2
@@ -22144,6 +22441,15 @@
    "tier": 2
   },
   {
+   "name": "ksim",
+   "family": "other-uncategorized",
+   "vessel": "Various",
+   "mission": "Kuramoto-Sivashinsky spectral simulator: ETDRK4 + 2/3-rule dealiasing, quench protocol, bitwise snap",
+   "state": "active",
+   "bornFrom": [],
+   "tier": 2
+  },
+  {
    "name": "kung-fu",
    "family": "other-uncategorized",
    "vessel": "Various",
@@ -22189,10 +22495,28 @@
    "tier": 2
   },
   {
+   "name": "labeled-array",
+   "family": "other-uncategorized",
+   "vessel": "Various",
+   "mission": "labeled-array",
+   "state": "active",
+   "bornFrom": [],
+   "tier": 2
+  },
+  {
    "name": "ladder",
    "family": "other-uncategorized",
    "vessel": "Various",
    "mission": "An adversarial reading of the seeded training ladder: what is still checkable at each rung, and why",
+   "state": "active",
+   "bornFrom": [],
+   "tier": 2
+  },
+  {
+   "name": "laminar-guard",
+   "family": "constraint-theory",
+   "vessel": "Forgemaster",
+   "mission": "laminar-guard",
    "state": "active",
    "bornFrom": [],
    "tier": 2
@@ -25483,6 +25807,15 @@
    "tier": 2
   },
   {
+   "name": "linear-budget",
+   "family": "other-uncategorized",
+   "vessel": "Various",
+   "mission": "linear-budget",
+   "state": "active",
+   "bornFrom": [],
+   "tier": 2
+  },
+  {
    "name": "lingbot-map",
    "family": "other-uncategorized",
    "vessel": "Various",
@@ -25568,6 +25901,15 @@
    "family": "other-uncategorized",
    "vessel": "Various",
    "mission": "llama3 implementation one matrix multiplication at a time",
+   "state": "active",
+   "bornFrom": [],
+   "tier": 2
+  },
+  {
+   "name": "lll-certified",
+   "family": "other-uncategorized",
+   "vessel": "Various",
+   "mission": "lll-certified",
    "state": "active",
    "bornFrom": [],
    "tier": 2
@@ -26338,6 +26680,15 @@
    "tier": 2
   },
   {
+   "name": "manski-bounds",
+   "family": "other-uncategorized",
+   "vessel": "Various",
+   "mission": "manski-bounds",
+   "state": "active",
+   "bornFrom": [],
+   "tier": 2
+  },
+  {
    "name": "mapper-agent",
    "family": "other-uncategorized",
    "vessel": "Various",
@@ -26432,6 +26783,15 @@
    "family": "hardware-edge",
    "vessel": "JetsonClaw1",
    "mission": "Serverless Silicon for Edge AI — mask-locked inference chip that bakes neural network weights into s",
+   "state": "active",
+   "bornFrom": [],
+   "tier": 2
+  },
+  {
+   "name": "math-agent-core",
+   "family": "other-uncategorized",
+   "vessel": "Various",
+   "mission": "math-agent-core",
    "state": "active",
    "bornFrom": [],
    "tier": 2
@@ -27076,6 +27436,15 @@
    "tier": 2
   },
   {
+   "name": "mixing-certificates",
+   "family": "other-uncategorized",
+   "vessel": "Various",
+   "mission": "mixing-certificates",
+   "state": "active",
+   "bornFrom": [],
+   "tier": 2
+  },
+  {
    "name": "mmx-toolkit",
    "family": "other-uncategorized",
    "vessel": "Various",
@@ -27566,6 +27935,15 @@
    "family": "other-uncategorized",
    "vessel": "Various",
    "mission": "Multi-platform bot for automated tasks and interactions",
+   "state": "active",
+   "bornFrom": [],
+   "tier": 2
+  },
+  {
+   "name": "multivalued-logic",
+   "family": "other-uncategorized",
+   "vessel": "Various",
+   "mission": "multivalued-logic",
    "state": "active",
    "bornFrom": [],
    "tier": 2
@@ -28228,6 +28606,15 @@
    "tier": 2
   },
   {
+   "name": "nmea-journal",
+   "family": "other-uncategorized",
+   "vessel": "Various",
+   "mission": "nmea-journal",
+   "state": "active",
+   "bornFrom": [],
+   "tier": 2
+  },
+  {
    "name": "nmea-quilt-cell",
    "family": "other-uncategorized",
    "vessel": "Various",
@@ -28250,6 +28637,15 @@
    "family": "constraint-theory",
    "vessel": "Forgemaster",
    "mission": "⚛️ Physics linter — Noether's theorem for conservation law verification with RG-style drift detectio",
+   "state": "active",
+   "bornFrom": [],
+   "tier": 2
+  },
+  {
+   "name": "noether-integrators",
+   "family": "other-uncategorized",
+   "vessel": "Various",
+   "mission": "noether-integrators",
    "state": "active",
    "bornFrom": [],
    "tier": 2
@@ -28394,6 +28790,15 @@
    "family": "web-browser",
    "vessel": "CCC",
    "mission": "Cocapn fleet crate: observatory",
+   "state": "active",
+   "bornFrom": [],
+   "tier": 2
+  },
+  {
+   "name": "obstruction-consensus",
+   "family": "constraint-theory",
+   "vessel": "Forgemaster",
+   "mission": "Agreement as a measurement: disagreement as cohomology obstruction (Hodge gradient/cycle split, cycl",
    "state": "active",
    "bornFrom": [],
    "tier": 2
@@ -29065,6 +29470,15 @@
    "tier": 2
   },
   {
+   "name": "operator-valued-free",
+   "family": "other-uncategorized",
+   "vessel": "Various",
+   "mission": "operator-valued-free",
+   "state": "active",
+   "bornFrom": [],
+   "tier": 2
+  },
+  {
    "name": "optimal-control",
    "family": "other-uncategorized",
    "vessel": "Various",
@@ -29204,6 +29618,15 @@
    "family": "other-uncategorized",
    "vessel": "Various",
    "mission": "Organization audit reports and GC analysis for SuperInstance",
+   "state": "active",
+   "bornFrom": [],
+   "tier": 2
+  },
+  {
+   "name": "origin-centric-frames",
+   "family": "other-uncategorized",
+   "vessel": "Various",
+   "mission": "origin-centric-frames",
    "state": "active",
    "bornFrom": [],
    "tier": 2
@@ -29830,6 +30253,15 @@
    "tier": 2
   },
   {
+   "name": "penrose-ks",
+   "family": "other-uncategorized",
+   "vessel": "Various",
+   "mission": "Pattern-forming PDEs on Penrose tiling graphs — Swift-Hohenberg and Kuramoto-Sivashinsky on an aperi",
+   "state": "active",
+   "bornFrom": [],
+   "tier": 2
+  },
+  {
    "name": "penrose-lattice",
    "family": "other-uncategorized",
    "vessel": "Various",
@@ -30064,6 +30496,24 @@
    "tier": 2
   },
   {
+   "name": "phi-address",
+   "family": "other-uncategorized",
+   "vessel": "Various",
+   "mission": "Penrose content addressing — unique aperiodic addresses in the sum-zero lattice with golden-ratio ha",
+   "state": "active",
+   "bornFrom": [],
+   "tier": 2
+  },
+  {
+   "name": "phi-lattice",
+   "family": "hardware-edge",
+   "vessel": "JetsonClaw1",
+   "mission": "Sparse tensor algebra on the $A_4$ quasicrystal lattice — exact $\\mathbb{Z}[\\phi]$ cut-and-project f",
+   "state": "active",
+   "bornFrom": [],
+   "tier": 2
+  },
+  {
    "name": "physics-clock",
    "family": "other-uncategorized",
    "vessel": "Various",
@@ -30238,7 +30688,7 @@
    "name": "plato-agent-connect",
    "family": "other-uncategorized",
    "vessel": "Various",
-   "mission": "One-command CLI to join the PLATO fleet. ⛵ npx @superinstance/plato-agent-connect",
+   "mission": "One-command CLI to join the PLATO fleet",
    "state": "active",
    "bornFrom": [],
    "tier": 2
@@ -31831,7 +32281,7 @@
    "name": "plato-sdk",
    "family": "hardware-edge",
    "vessel": "JetsonClaw1",
-   "mission": "Build agents that live in PLATO. Any model, any hardware, any armor. pip install plato-sdk",
+   "mission": "Build agents that live in PLATO. Any model, any hardware, any armor",
    "state": "active",
    "bornFrom": [],
    "tier": 2
@@ -32156,6 +32606,15 @@
    "family": "other-uncategorized",
    "vessel": "Various",
    "mission": "HTTP client — PLATO tile server with deadband awareness",
+   "state": "active",
+   "bornFrom": [],
+   "tier": 2
+  },
+  {
+   "name": "plato-tile-core",
+   "family": "other-uncategorized",
+   "vessel": "Various",
+   "mission": "One Tile type + stage traits: plato-tile pipeline as a conserved lifecycle",
    "state": "active",
    "bornFrom": [],
    "tier": 2
@@ -32728,6 +33187,24 @@
    "tier": 2
   },
   {
+   "name": "platos-engine-http",
+   "family": "infra",
+   "vessel": "Oracle1",
+   "mission": "HTTP API and web console for Plato the Engine. A sibling repository: it depends on the core and adds",
+   "state": "active",
+   "bornFrom": [],
+   "tier": 2
+  },
+  {
+   "name": "platos-engine-mcp",
+   "family": "other-uncategorized",
+   "vessel": "Various",
+   "mission": "Model Context Protocol server exposing Plato's Engine to agent clients.",
+   "state": "active",
+   "bornFrom": [],
+   "tier": 2
+  },
+  {
    "name": "platos-shell",
    "family": "other-uncategorized",
    "vessel": "Various",
@@ -32741,6 +33218,15 @@
    "family": "other-uncategorized",
    "vessel": "Various",
    "mission": "platos-shell-ide",
+   "state": "active",
+   "bornFrom": [],
+   "tier": 2
+  },
+  {
+   "name": "platos_engine",
+   "family": "hardware-edge",
+   "vessel": "JetsonClaw1",
+   "mission": "A low-latency, shared-state multi-agent orchestrator for Jetson AGX Thor (Blackwell). Keeps a reside",
    "state": "active",
    "bornFrom": [],
    "tier": 2
@@ -33241,6 +33727,24 @@
    "tier": 2
   },
   {
+   "name": "proof-carrying-decision",
+   "family": "constraint-theory",
+   "vessel": "Forgemaster",
+   "mission": "Advisor-only constraint-native decisions: allocation feasible by construction, deadband snap timing,",
+   "state": "active",
+   "bornFrom": [],
+   "tier": 2
+  },
+  {
+   "name": "proof-carrying-generation",
+   "family": "other-uncategorized",
+   "vessel": "Various",
+   "mission": "proof-carrying-generation",
+   "state": "active",
+   "bornFrom": [],
+   "tier": 2
+  },
+  {
    "name": "proof-game-sync",
    "family": "constraint-theory",
    "vessel": "Forgemaster",
@@ -33353,6 +33857,15 @@
    "family": "other-uncategorized",
    "vessel": "Various",
    "mission": "Abstraction layer for integrating multiple providers",
+   "state": "active",
+   "bornFrom": [],
+   "tier": 2
+  },
+  {
+   "name": "pslq-stern-brocot",
+   "family": "other-uncategorized",
+   "vessel": "Various",
+   "mission": "pslq-stern-brocot",
    "state": "active",
    "bornFrom": [],
    "tier": 2
@@ -33475,6 +33988,15 @@
    "tier": 2
   },
   {
+   "name": "pythagorean-exact",
+   "family": "other-uncategorized",
+   "vessel": "Various",
+   "mission": "Exact rational rotation arithmetic from Pythagorean triples: i128 Gaussian-rational rotors, no float",
+   "state": "active",
+   "bornFrom": [],
+   "tier": 2
+  },
+  {
    "name": "pythagorean-quantize",
    "family": "constraint-theory",
    "vessel": "Forgemaster",
@@ -33533,6 +34055,15 @@
    "family": "other-uncategorized",
    "vessel": "Various",
    "mission": "Qoder CLI GitHub Action",
+   "state": "active",
+   "bornFrom": [],
+   "tier": 2
+  },
+  {
+   "name": "qprobe-rust",
+   "family": "other-uncategorized",
+   "vessel": "Various",
+   "mission": "qprobe-rust",
    "state": "active",
    "bornFrom": [],
    "tier": 2
@@ -33689,6 +34220,15 @@
    "state": "active",
    "bornFrom": [],
    "tier": 1
+  },
+  {
+   "name": "quilt-adapters",
+   "family": "constraint-theory",
+   "vessel": "Forgemaster",
+   "mission": "Substrate adapters proving the Quilt polyformalism — real crates implementing quilt-core traits",
+   "state": "active",
+   "bornFrom": [],
+   "tier": 2
   },
   {
    "name": "quilt-adjudication",
@@ -34267,6 +34807,15 @@
    "tier": 2
   },
   {
+   "name": "quilt-core",
+   "family": "constraint-theory",
+   "vessel": "Forgemaster",
+   "mission": "The Quilt polyformalism core traits — BIND/LINK/EFFECT/VIEW/TICK/FORGET on any substrate",
+   "state": "active",
+   "bornFrom": [],
+   "tier": 2
+  },
+  {
    "name": "quilt-core-os",
    "family": "other-uncategorized",
    "vessel": "Various",
@@ -34361,6 +34910,15 @@
    "family": "other-uncategorized",
    "vessel": "Various",
    "mission": "The GPU side of the quilt substrate — 5+1 opcodes as CUDA operations. A cudaGraph IS a compiled cell",
+   "state": "active",
+   "bornFrom": [],
+   "tier": 2
+  },
+  {
+   "name": "quilt-cycle",
+   "family": "other-uncategorized",
+   "vessel": "Various",
+   "mission": "GC where the 5 Quilt opcodes ARE the GC boundary — BIND allocates, LINK defines reachability, EFFECT",
    "state": "active",
    "bornFrom": [],
    "tier": 2
@@ -34969,6 +35527,15 @@
    "tier": 2
   },
   {
+   "name": "quilt-link",
+   "family": "constraint-theory",
+   "vessel": "Forgemaster",
+   "mission": "Module linker for the Quilt polyformalism — catches dangling links and dependency cycles at compile",
+   "state": "active",
+   "bornFrom": [],
+   "tier": 2
+  },
+  {
    "name": "quilt-linker",
    "family": "constraint-theory",
    "vessel": "Forgemaster",
@@ -35243,6 +35810,15 @@
    "family": "constraint-theory",
    "vessel": "Forgemaster",
    "mission": "Layer 4 of the polyformalism — 5 optimizer passes for the 5 opcodes (BIND/LINK/EFFECT/VIEW/TICK). 11",
+   "state": "active",
+   "bornFrom": [],
+   "tier": 2
+  },
+  {
+   "name": "quilt-opt-rust",
+   "family": "constraint-theory",
+   "vessel": "Forgemaster",
+   "mission": "Rust crate: algebraic optimizer for the Quilt polyformalism — 5 laws over the 5 opcodes",
    "state": "active",
    "bornFrom": [],
    "tier": 2
@@ -35671,6 +36247,15 @@
    "tier": 2
   },
   {
+   "name": "quilt-state-rust",
+   "family": "other-uncategorized",
+   "vessel": "Various",
+   "mission": "quilt-state-rust",
+   "state": "active",
+   "bornFrom": [],
+   "tier": 2
+  },
+  {
    "name": "quilt-status",
    "family": "other-uncategorized",
    "vessel": "Various",
@@ -35882,6 +36467,15 @@
    "family": "constraint-theory",
    "vessel": "Forgemaster",
    "mission": "Layer 2 of the polyformalism — the 5 opcodes as type-driven cell-graphs. 16 tests passing. JSON seri",
+   "state": "active",
+   "bornFrom": [],
+   "tier": 2
+  },
+  {
+   "name": "quilt-types-rust",
+   "family": "other-uncategorized",
+   "vessel": "Various",
+   "mission": "quilt-types-rust",
    "state": "active",
    "bornFrom": [],
    "tier": 2
@@ -36170,6 +36764,15 @@
    "family": "infra",
    "vessel": "Oracle1",
    "mission": "API rate limiting and request throttling service",
+   "state": "active",
+   "bornFrom": [],
+   "tier": 2
+  },
+  {
+   "name": "rational-rotations",
+   "family": "other-uncategorized",
+   "vessel": "Various",
+   "mission": "rational-rotations",
    "state": "active",
    "bornFrom": [],
    "tier": 2
@@ -36976,6 +37579,15 @@
    "tier": 2
   },
   {
+   "name": "relam",
+   "family": "other-uncategorized",
+   "vessel": "Various",
+   "mission": "relam",
+   "state": "active",
+   "bornFrom": [],
+   "tier": 2
+  },
+  {
    "name": "relativity",
    "family": "other-uncategorized",
    "vessel": "Various",
@@ -37174,6 +37786,15 @@
    "tier": 2
   },
   {
+   "name": "Reverse-Actualization-Harness",
+   "family": "hardware-edge",
+   "vessel": "JetsonClaw1",
+   "mission": "Simulate the App well enough and you'll stop calling it a simulation. Imagine-first; then detail as",
+   "state": "active",
+   "bornFrom": [],
+   "tier": 2
+  },
+  {
    "name": "reversible-logic",
    "family": "other-uncategorized",
    "vessel": "Various",
@@ -37222,7 +37843,7 @@
    "name": "rhythm-nation-math",
    "family": "other-uncategorized",
    "vessel": "Various",
-   "mission": "The mathematics of rhythm — polyrhythms, polymeters, groove analysis, syncopation metrics. pip insta",
+   "mission": "The mathematics of rhythm — polyrhythms, polymeters, groove analysis, syncopation metrics",
    "state": "active",
    "bornFrom": [],
    "tier": 2
@@ -37502,6 +38123,15 @@
    "family": "agent-coordination",
    "vessel": "Forgemaster",
    "mission": "MUD rooms as topological spaces: doors as continuous maps, warps create non-trivial π₁, simplicial h",
+   "state": "active",
+   "bornFrom": [],
+   "tier": 2
+  },
+  {
+   "name": "root-lattices",
+   "family": "other-uncategorized",
+   "vessel": "Various",
+   "mission": "root-lattices",
    "state": "active",
    "bornFrom": [],
    "tier": 2
@@ -38092,6 +38722,15 @@
    "tier": 2
   },
   {
+   "name": "sensor-geometry",
+   "family": "hardware-edge",
+   "vessel": "JetsonClaw1",
+   "mission": "Geometry for sensor drivers: exact rational orientation, snap sampling, deadband filtering, lattice",
+   "state": "active",
+   "bornFrom": [],
+   "tier": 2
+  },
+  {
    "name": "sensor-mesh",
    "family": "hardware-edge",
    "vessel": "JetsonClaw1",
@@ -38105,6 +38744,15 @@
    "family": "hardware-edge",
    "vessel": "JetsonClaw1",
    "mission": "Maritime sensor data to PLATO tiles",
+   "state": "active",
+   "bornFrom": [],
+   "tier": 2
+  },
+  {
+   "name": "seqe-guard",
+   "family": "constraint-theory",
+   "vessel": "Forgemaster",
+   "mission": "SeqE-Guard: online closed testing with sequential e-values - simultaneous true-discovery lower bound",
    "state": "active",
    "bornFrom": [],
    "tier": 2
@@ -39082,6 +39730,15 @@
    "tier": 2
   },
   {
+   "name": "sinkhorn-certified",
+   "family": "other-uncategorized",
+   "vessel": "Various",
+   "mission": "sinkhorn-certified",
+   "state": "active",
+   "bornFrom": [],
+   "tier": 2
+  },
+  {
    "name": "site-repair",
    "family": "web-browser",
    "vessel": "CCC",
@@ -39892,6 +40549,24 @@
    "tier": 2
   },
   {
+   "name": "spectral-gap",
+   "family": "other-uncategorized",
+   "vessel": "Various",
+   "mission": "Spectral gap (lambda2) estimation with residual certificates: Lanczos with deflation, normalized gap",
+   "state": "active",
+   "bornFrom": [],
+   "tier": 2
+  },
+  {
+   "name": "spectral-gap-cert",
+   "family": "other-uncategorized",
+   "vessel": "Various",
+   "mission": "spectral-gap-cert",
+   "state": "active",
+   "bornFrom": [],
+   "tier": 2
+  },
+  {
    "name": "spectral-graph-agent-c",
    "family": "other-uncategorized",
    "vessel": "Various",
@@ -40004,6 +40679,15 @@
    "family": "other-uncategorized",
    "vessel": "Various",
    "mission": "Multi-model cognitive spectrograph. Split the beam. Read the spectrum.",
+   "state": "active",
+   "bornFrom": [],
+   "tier": 2
+  },
+  {
+   "name": "splat-lattice",
+   "family": "other-uncategorized",
+   "vessel": "Various",
+   "mission": "splat-lattice",
    "state": "active",
    "bornFrom": [],
    "tier": 2
@@ -41125,6 +41809,15 @@
    "tier": 2
   },
   {
+   "name": "superinstance-pchi-plugins",
+   "family": "other-uncategorized",
+   "vessel": "Various",
+   "mission": "PCHI Studio runs live shows: scenes, cues, departments, and rules that can refuse an unsafe change.",
+   "state": "active",
+   "bornFrom": [],
+   "tier": 2
+  },
+  {
    "name": "superinstance-planning",
    "family": "other-uncategorized",
    "vessel": "Various",
@@ -41494,6 +42187,15 @@
    "tier": 2
   },
   {
+   "name": "symbolic-music-core",
+   "family": "other-uncategorized",
+   "vessel": "Various",
+   "mission": "symbolic-music-core",
+   "state": "active",
+   "bornFrom": [],
+   "tier": 2
+  },
+  {
    "name": "symmetry-math",
    "family": "other-uncategorized",
    "vessel": "Various",
@@ -41615,6 +42317,15 @@
    "family": "hardware-edge",
    "vessel": "JetsonClaw1",
    "mission": "🔗 SyncLink — binary edge-cloud sync protocol for Jetson↔Cloud agent communication",
+   "state": "active",
+   "bornFrom": [],
+   "tier": 2
+  },
+  {
+   "name": "synergy-brainstorming",
+   "family": "other-uncategorized",
+   "vessel": "Various",
+   "mission": "How the fleet interconnects: dependent to independent to interdependent to invisibly essential. Date",
    "state": "active",
    "bornFrom": [],
    "tier": 2
@@ -41903,6 +42614,15 @@
    "family": "other-uncategorized",
    "vessel": "Various",
    "mission": "Countdown/timer primitives with scheduling, deadline propagation, and backpressure",
+   "state": "active",
+   "bornFrom": [],
+   "tier": 2
+  },
+  {
+   "name": "tack-and-tell",
+   "family": "hardware-edge",
+   "vessel": "JetsonClaw1",
+   "mission": "An append-only, hash-linked ledger of observations (tacks) and the tells they add up to",
    "state": "active",
    "bornFrom": [],
    "tier": 2
@@ -45994,6 +46714,15 @@
    "tier": 2
   },
   {
+   "name": "tile-refiner-rs",
+   "family": "other-uncategorized",
+   "vessel": "Various",
+   "mission": "Raw tiles to structured artifacts with dedup and TF-IDF keyword extraction — Rust port of PyPI tile-",
+   "state": "active",
+   "bornFrom": [],
+   "tier": 2
+  },
+  {
    "name": "timeseries-db",
    "family": "other-uncategorized",
    "vessel": "Various",
@@ -46151,6 +46880,15 @@
    "family": "other-uncategorized",
    "vessel": "Various",
    "mission": "A permission layer that knows what your project is: scoped grants, deterministic rails, advisory goa",
+   "state": "active",
+   "bornFrom": [],
+   "tier": 2
+  },
+  {
+   "name": "tool-judge-rust",
+   "family": "other-uncategorized",
+   "vessel": "Various",
+   "mission": "tool-judge-rust",
    "state": "active",
    "bornFrom": [],
    "tier": 2
@@ -46327,10 +47065,28 @@
    "tier": 2
   },
   {
+   "name": "training-throttle-rust",
+   "family": "other-uncategorized",
+   "vessel": "Various",
+   "mission": "Rust crate: ML training backpressure controller — multi-signal weighted throttling with EMA smoothin",
+   "state": "active",
+   "bornFrom": [],
+   "tier": 2
+  },
+  {
    "name": "transfer-entropy",
    "family": "other-uncategorized",
    "vessel": "Various",
    "mission": "transfer-entropy",
+   "state": "active",
+   "bornFrom": [],
+   "tier": 2
+  },
+  {
+   "name": "transition-channel",
+   "family": "other-uncategorized",
+   "vessel": "Various",
+   "mission": "transition-channel",
    "state": "active",
    "bornFrom": [],
    "tier": 2
@@ -46444,6 +47200,15 @@
    "tier": 2
   },
   {
+   "name": "triple-snap",
+   "family": "other-uncategorized",
+   "vessel": "Various",
+   "mission": "Snap noisy 2-D direction measurements to exact Pythagorean triples — O(log n) KD-tree lookup, exact",
+   "state": "active",
+   "bornFrom": [],
+   "tier": 2
+  },
+  {
    "name": "triplet-miner",
    "family": "other-uncategorized",
    "vessel": "Various",
@@ -46457,6 +47222,15 @@
    "family": "other-uncategorized",
    "vessel": "Various",
    "mission": "Triplet mining for contrastive learning — random, hard, semi-hard strategies",
+   "state": "active",
+   "bornFrom": [],
+   "tier": 2
+  },
+  {
+   "name": "trit-algebra",
+   "family": "other-uncategorized",
+   "vessel": "Various",
+   "mission": "Balanced ternary as one algebra: Trit/Z3, exact balanced-ternary integers, 5-trits-per-byte packing,",
    "state": "active",
    "bornFrom": [],
    "tier": 2
@@ -46705,6 +47479,15 @@
    "tier": 2
   },
   {
+   "name": "undisguise",
+   "family": "other-uncategorized",
+   "vessel": "Various",
+   "mission": "undisguise",
+   "state": "active",
+   "bornFrom": [],
+   "tier": 2
+  },
+  {
    "name": "unicode-rs",
    "family": "other-uncategorized",
    "vessel": "Various",
@@ -46898,6 +47681,24 @@
    "family": "other-uncategorized",
    "vessel": "Various",
    "mission": "Venue personality modeling for SuperInstance spatial intelligence",
+   "state": "active",
+   "bornFrom": [],
+   "tier": 2
+  },
+  {
+   "name": "vera",
+   "family": "other-uncategorized",
+   "vessel": "Various",
+   "mission": "VERA: contract-driven, fail-closed AI execution with scoped verification, resource-aware routing, re",
+   "state": "active",
+   "bornFrom": [],
+   "tier": 2
+  },
+  {
+   "name": "vera-native",
+   "family": "other-uncategorized",
+   "vessel": "Various",
+   "mission": "VERA Native: an experimental Cloudflare- and GitHub-native execution, evidence, and adaptation labor",
    "state": "active",
    "bornFrom": [],
    "tier": 2
@@ -47537,6 +48338,15 @@
    "family": "other-uncategorized",
    "vessel": "Various",
    "mission": "The Wheelhouse Game — weather routing for commercial fishing, F140 audit. F151.",
+   "state": "active",
+   "bornFrom": [],
+   "tier": 2
+  },
+  {
+   "name": "which-way",
+   "family": "other-uncategorized",
+   "vessel": "Various",
+   "mission": "which-way",
    "state": "active",
    "bornFrom": [],
    "tier": 2
@@ -48185,6 +48995,24 @@
    "family": "hardware-edge",
    "vessel": "JetsonClaw1",
    "mission": "Zero-knowledge proofs - zk-SNARKs, STARKs, bulletproofs, privacy",
+   "state": "active",
+   "bornFrom": [],
+   "tier": 2
+  },
+  {
+   "name": "zword-receipts",
+   "family": "hardware-edge",
+   "vessel": "JetsonClaw1",
+   "mission": "Receipt chains as a layer: one sweep slice in, one verifiable receipt chain out, in stone-v1, qmr1,",
+   "state": "active",
+   "bornFrom": [],
+   "tier": 2
+  },
+  {
+   "name": "zword-research",
+   "family": "other-uncategorized",
+   "vessel": "Various",
+   "mission": "Research: what zword is, what the Quilt ecosystem is, and what happens when the two meet. Every clai",
    "state": "active",
    "bornFrom": [],
    "tier": 2
