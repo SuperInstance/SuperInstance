@@ -1,7 +1,7 @@
 # Index by Language
 
-**Generated:** 2027-01-01 13:30 UTC
-**Total repos:** 5738
+**Generated:** 2027-01-02 12:02 UTC
+**Total repos:** 5744
 
 ## C
 
@@ -552,6 +552,7 @@
 - **[reflex-arc](https://github.com/SuperInstance/reflex-arc)** — Automatic cognitive reflexes — stimulus→response mapping with priority chains, monitoring, and suppr
 - **[reg-alloc](https://github.com/SuperInstance/reg-alloc)** — Register allocation algorithms for SuperInstance compiler toolchain
 - **[renormalization-learning-c](https://github.com/SuperInstance/renormalization-learning-c)** — Wilsonian RG as model for agent skill acquisition. C11 library.
+- **[repertoire](https://github.com/SuperInstance/repertoire)** — REPERTOIRE L1: the deterministic core of the SuperInstance swarm runtime - role manifests, wardrobe,
 - **[reversible-logic](https://github.com/SuperInstance/reversible-logic)** — Reversible computing: logic gates and circuits that preserve information
 - **[rhythm-math-c](https://github.com/SuperInstance/rhythm-math-c)** — The mathematics of rhythm — C99 edition. Polyrhythms, meters, groove analysis, syncopation for hardw
 - **[roblox-audio-suite](https://github.com/SuperInstance/roblox-audio-suite)** — A drop-in layered audio engine for immersive Roblox games — music direction, dynamic ambient layers,
@@ -1527,6 +1528,7 @@
 - **[solid-mechanics](https://github.com/SuperInstance/solid-mechanics)** — Solid mechanics in Rust — stress/strain tensors, beam theory, FEM basics, yield criteria, energy met
 - **[sort-algo-rs](https://github.com/SuperInstance/sort-algo-rs)** — Sorting algorithm benchmarks and implementations in Rust
 - **[sparse-matrix](https://github.com/SuperInstance/sparse-matrix)** — A Rust library for Sparse Matrix
+- **[spasim](https://github.com/SuperInstance/spasim)** — SPASIM (1974, PLATO/TUTOR) reverse-engineered into a dependency-free, agent-native Rust training gro
 - **[spectral-control](https://github.com/SuperInstance/spectral-control)** — Spectral controllability analysis for graphs in Rust
 - **[spectral-deadband](https://github.com/SuperInstance/spectral-deadband)** — Deadband as spectral gap. Spin as time abstraction. Fractal conservation. Analog dial computation. P
 - **[spectral-graph-agent-rs](https://github.com/SuperInstance/spectral-graph-agent-rs)** — Spectral graph analysis for agent reasoning, in Rust
@@ -3088,6 +3090,7 @@
 - **[gesture-kit](https://github.com/SuperInstance/gesture-kit)**
 - **[gettysburg-sim](https://github.com/SuperInstance/gettysburg-sim)** — Historically-grounded Gettysburg simulation — blocking test: real DEM terrain, one regiment, puppet-
 - **[gguf-mmap](https://github.com/SuperInstance/gguf-mmap)**
+- **[gh-dependents](https://github.com/SuperInstance/gh-dependents)** — Append-only git.pp dependency telemetry for GitHub and crates.io. Planning and insight documentation
 - **[gh-dungeons](https://github.com/SuperInstance/gh-dungeons)** — PLATO-powered dungeon crawler — gh extension that turns knowledge rooms into playable roguelike leve
 - **[Ghost-tiles](https://github.com/SuperInstance/Ghost-tiles)** — Ghost tiles puzzle game or visual effect library.
 - **[ghost-tiles-1](https://github.com/SuperInstance/ghost-tiles-1)** — Invisible computational tiles that influence visible state — dark matter for tile systems, temporal 
@@ -3903,6 +3906,7 @@
 - **[neural-conservation](https://github.com/SuperInstance/neural-conservation)** — Conservation spectral experiment: neural-conservation
 - **[neural-crest](https://github.com/SuperInstance/neural-crest)** — Neural crest cell differentiation simulator for developmental biology
 - **[neural-quilt](https://github.com/SuperInstance/neural-quilt)** — Wearable neural device + Quilt = signaling-as-play. F139. Try the live demo.
+- **[newest-only](https://github.com/SuperInstance/newest-only)** — Keep each instrument's newest reading and stop using it once it is too old.
 - **[next-evolution](https://github.com/SuperInstance/next-evolution)** — NEXT-EVOLUTION.md: Design document for Flux Consciousness Engine Phase II
 - **[nexus-aab-protocol](https://github.com/SuperInstance/nexus-aab-protocol)** — Agent Architecture Behavior — behavior codec, roles, capability negotiation (Cocapn fleet vessel)
 - **[nexus-comms](https://github.com/SuperInstance/nexus-comms)** — Communications — MQTT bridge, mesh networking, relay routing (Cocapn fleet vessel)
@@ -3942,6 +3946,7 @@
 - **[nmea-quantity](https://github.com/SuperInstance/nmea-quantity)** — Map one lifted NMEA integer onto an exact quantity record without changing the stored integer.
 - **[nmea-quilt-cell](https://github.com/SuperInstance/nmea-quilt-cell)** — NMEA 0183 gateway -> append-only journal cell. Byte-exact replay, kill -9 crash canary, receipts inc
 - **[nmea-rot](https://github.com/SuperInstance/nmea-rot)** — Lift NMEA 0183 ROT rate-of-turn sentences into integer facts with source identity.
+- **[nmea-route](https://github.com/SuperInstance/nmea-route)** — Send each NMEA 0183 sentence to the lifter that reads it, with one id counter and one fact type.
 - **[nmea-rsa](https://github.com/SuperInstance/nmea-rsa)** — Lift NMEA 0183 RSA rudder-angle sentences into integer facts with source identity.
 - **[nmea-scale](https://github.com/SuperInstance/nmea-scale)** — Name closed integer latitude and longitude dialects and refuse a mix.
 - **[nmea-vbw](https://github.com/SuperInstance/nmea-vbw)** — Lift NMEA 0183 VBW water and ground speed sentences into integer facts with source identity.
@@ -4722,7 +4727,7 @@
 - **[renormalization-agent](https://github.com/SuperInstance/renormalization-agent)** — Renormalization group for multi-scale agent behavior
 - **[renormalization-group](https://github.com/SuperInstance/renormalization-group)** — Renormalization group framework for multi-scale fleet analysis
 - **[renormalization-group-rs](https://github.com/SuperInstance/renormalization-group-rs)** — Renormalization group for multi-scale analysis of agent systems
-- **[repertory-bridge](https://github.com/SuperInstance/repertory-bridge)** — The REPERTORY L2 constitutive bridge: scene-thermo and seam-ledger
+- **[repertoire-bridge](https://github.com/SuperInstance/repertoire-bridge)** — The REPERTORY L2 constitutive bridge: scene-thermo and seam-ledger
 - **[repo-consolidation-plan](https://github.com/SuperInstance/repo-consolidation-plan)** — SuperInstance repo consolidation analysis and roadmap (2026-05-05)
 - **[repo-docs](https://github.com/SuperInstance/repo-docs)** — Comprehensive documentation index of the SuperInstance ecosystem — 4,098 repos analyzed
 - **[repo-publication-log](https://github.com/SuperInstance/repo-publication-log)** — The log of going through the 201 private SuperInstance repos: what each one is, what was wrong, what
@@ -4734,6 +4739,7 @@
 - **[research-ct-sensor-fusion](https://github.com/SuperInstance/research-ct-sensor-fusion)** — ⚒️ Research: CT-snapped Kalman filtering for zero-drift sensor fusion
 - **[research-lab](https://github.com/SuperInstance/research-lab)**
 - **[researchlocal-backup](https://github.com/SuperInstance/researchlocal-backup)**
+- **[residency-heat](https://github.com/SuperInstance/residency-heat)** — Residency heat — the Warm/Cooling/Cold temperature sense, extracted from OpenConstruct with the acti
 - **[resolve](https://github.com/SuperInstance/resolve)** — Resolve — A2A deliberative compilation system. Transmutes intention into computation through multi-a
 - **[resonance-engine](https://github.com/SuperInstance/resonance-engine)** — Resonance physics engine for SuperInstance simulations
 - **[resonant-consensus](https://github.com/SuperInstance/resonant-consensus)** — Edge-Native concept: Resonant Consensus Protocol

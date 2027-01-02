@@ -1,6 +1,6 @@
 # Concept Index
 
-**Generated:** 2027-01-01 13:30 UTC
+**Generated:** 2027-01-02 12:02 UTC
 
 Fleet concepts organized by topic. Each concept links to the repos that implement it.
 
@@ -2995,6 +2995,7 @@ Fleet concepts organized by topic. Each concept links to the repos that implemen
 - [snapkit-zig](https://github.com/SuperInstance/snapkit-zig)
 - [sovereign-identity](https://github.com/SuperInstance/sovereign-identity)
 - [spacedrive-fleet](https://github.com/SuperInstance/spacedrive-fleet)
+- [spasim](https://github.com/SuperInstance/spasim)
 - [spectral-deadband-v2](https://github.com/SuperInstance/spectral-deadband-v2)
 - [spectral-fleet](https://github.com/SuperInstance/spectral-fleet)
 - [spectral-fleet-rs](https://github.com/SuperInstance/spectral-fleet-rs)
@@ -3796,6 +3797,7 @@ Fleet concepts organized by topic. Each concept links to the repos that implemen
 - [signal-chain](https://github.com/SuperInstance/signal-chain)
 - [smp-flux-bridge](https://github.com/SuperInstance/smp-flux-bridge)
 - [spacetime-plato](https://github.com/SuperInstance/spacetime-plato)
+- [spasim](https://github.com/SuperInstance/spasim)
 - [splat-room](https://github.com/SuperInstance/splat-room)
 - [starter-shell](https://github.com/SuperInstance/starter-shell)
 - [studylog-agent](https://github.com/SuperInstance/studylog-agent)
@@ -4926,6 +4928,7 @@ Fleet concepts organized by topic. Each concept links to the repos that implemen
 - [gesture-kit](https://github.com/SuperInstance/gesture-kit)
 - [gettysburg-sim](https://github.com/SuperInstance/gettysburg-sim)
 - [gguf-mmap](https://github.com/SuperInstance/gguf-mmap)
+- [gh-dependents](https://github.com/SuperInstance/gh-dependents)
 - [ghost-ledger](https://github.com/SuperInstance/ghost-ledger)
 - [gibbs-phenomenon](https://github.com/SuperInstance/gibbs-phenomenon)
 - [git-coordination-protocol](https://github.com/SuperInstance/git-coordination-protocol)
@@ -5546,6 +5549,7 @@ Fleet concepts organized by topic. Each concept links to the repos that implemen
 - [neon-brass-thor](https://github.com/SuperInstance/neon-brass-thor)
 - [network-flow](https://github.com/SuperInstance/network-flow)
 - [network-science](https://github.com/SuperInstance/network-science)
+- [newest-only](https://github.com/SuperInstance/newest-only)
 - [next.js](https://github.com/SuperInstance/next.js)
 - [nexus-runtime](https://github.com/SuperInstance/nexus-runtime)
 - [nexus-vessel](https://github.com/SuperInstance/nexus-vessel)
@@ -5569,6 +5573,7 @@ Fleet concepts organized by topic. Each concept links to the repos that implemen
 - [nmea-quantity](https://github.com/SuperInstance/nmea-quantity)
 - [nmea-quilt-cell](https://github.com/SuperInstance/nmea-quilt-cell)
 - [nmea-rot](https://github.com/SuperInstance/nmea-rot)
+- [nmea-route](https://github.com/SuperInstance/nmea-route)
 - [nmea-rsa](https://github.com/SuperInstance/nmea-rsa)
 - [nmea-scale](https://github.com/SuperInstance/nmea-scale)
 - [nmea-vbw](https://github.com/SuperInstance/nmea-vbw)
@@ -6013,7 +6018,8 @@ Fleet concepts organized by topic. Each concept links to the repos that implemen
 - [relay-receipt](https://github.com/SuperInstance/relay-receipt)
 - [renormalization](https://github.com/SuperInstance/renormalization)
 - [renormalization-learning-rs](https://github.com/SuperInstance/renormalization-learning-rs)
-- [repertory-bridge](https://github.com/SuperInstance/repertory-bridge)
+- [repertoire](https://github.com/SuperInstance/repertoire)
+- [repertoire-bridge](https://github.com/SuperInstance/repertoire-bridge)
 - [repo-consolidation-plan](https://github.com/SuperInstance/repo-consolidation-plan)
 - [repo-docs](https://github.com/SuperInstance/repo-docs)
 - [repo-publication-log](https://github.com/SuperInstance/repo-publication-log)
@@ -6024,6 +6030,7 @@ Fleet concepts organized by topic. Each concept links to the repos that implemen
 - [research-ct-sensor-fusion](https://github.com/SuperInstance/research-ct-sensor-fusion)
 - [research-lab](https://github.com/SuperInstance/research-lab)
 - [researchlocal-backup](https://github.com/SuperInstance/researchlocal-backup)
+- [residency-heat](https://github.com/SuperInstance/residency-heat)
 - [reverse-actualization](https://github.com/SuperInstance/reverse-actualization)
 - [reversible-logic](https://github.com/SuperInstance/reversible-logic)
 - [reviews](https://github.com/SuperInstance/reviews)
